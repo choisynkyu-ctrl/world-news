@@ -1,0 +1,442 @@
+{
+  "headline_of_day": "스페인 조기 총선에서 우파 연합이 압승을 거두며 정권 교체가 가시화된 가운데, 이스라엘 연정 협상 결렬과 앤비디아를 둘러싼 미 의회의 공방 등 글로벌 정치·경제 지각변화가 이어지고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "스페인 조기 총선 우파 연합 우세",
+      "short_title": "스페인 총선 우파",
+      "summary": "스페인 조기 총선 개표가 진행 중인 가운데, 국민당(PP)과 극우 성향의 복스(Vox) 등 우파 연합이 과반 의석 확보를 향해 나아가며 페드로 산체스 총리의 8년 집권이 막을 내릴 위기에 처했습니다. 이번 선거는 극우 세력의 정권 참여 여부와 유럽 정치 지형 변화의 분수령이 되고 있습니다.",
+      "why_it_matters": "유럽 내 대표적 좌파 정권의 몰락과 극우 세력의 약진은 향후 유럽연합(EU)의 정책 방향과 외교 노선에 큰 파장을 미칠 것입니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why Spain's election is so important",
+          "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Spain’s rightwing parties closing on parliamentary majority, partial results show – Europe live",
+          "link": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Spanish general election 2026: live results",
+          "link": "https://www.theguardian.com/world/ng-interactive/2026/nov/29/spanish-general-election-2026-live-results"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Spain voting in election that could put far right in power for first time since Franco",
+          "link": "https://www.theguardian.com/world/2026/nov/28/spain-vote-election-could-far-right-power-first-time-franco"
+        },
+        {
+          "name": "NYT",
+          "title": "Live Updates: Right-Wing Bloc’s Lead Grows in Spanish Election",
+          "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results"
+        },
+        {
+          "name": "NYT",
+          "title": "Spain’s Far Right Could Break Through in Elections on Sunday: What to Know",
+          "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-what-to-know.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Spain’s Election Could Oust Sánchez, a Left-Wing Hero Abroad",
+          "link": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Vote counting underway after polls close across Spain",
+          "link": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Spain election results live: Early count indicates tight race",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "What voters in Madrid say they want from Spain’s election",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/what-voters-in-madrid-say-they-want-from-spains-election?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Spaniards vote in contentious election that could see far-right gains",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+        },
+        {
+          "name": "NPR",
+          "title": "Why Spain's upcoming election matters to the world",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6053057-e1/why-spains-upcoming-election-matters-to-the-world"
+        },
+        {
+          "name": "CNBC",
+          "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+          "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Spain Election Live Updates: Early Results Show Right-Wing Bloc Ahead",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1obm5idE84MnZhcEo2ZjhPWkZLMDNWSDMtSVRQVmZwQ2lFbTRueTZCT3VQdm9EaExaaXNKTDV1WWJuLTcwWFJaQWJXZHExT0JHX2JrN1Ryem42bG5ZcmhZMWppVDVQbjIteXRRVlVJS3BaZ1c0NWtF?oc=5"
+        },
+        {
+          "name": "EL PAÍS English",
+          "title": "Right-wing bloc projected to secure majority in Spain election with 178 seats",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWGhfcWNqSGhpZmJvNldwbFVDS1BOOGc4ZmtmMTIwWUVrTzBFRXRwSE9xRnZfNGhnMTBna0dSUzlRU2RLb2N1aWJBRnBDS2NpQ1lkZ1VOdUZDbFBuRzFybzA3YTdHOFh3cDFuckR6Z3E5dHhSOE9QdnNhdmtSLWNZSXR6YnhQNG8ybnprRVNHVk4zVHhyQ1laaE9qSHdTN0huN1JXUWpueXXSAbwBQVVfeXFMTkdHTUZYTjdKQ0dub1YtY0gyMUpoYVRWazlNbnhnT24xb2p4aW9zdzF1eTZmMnBsZDNzc2dUbzhETFg0TUZCMDgyM2NhZ1RtMWRqWG56dmRINGxrOS0yaGJmaF9yU1Q5elhBeFhyY0MzR3N2MFVpMnBFR0dmZnNaYzROaHB3VktWT1F4OEQ3bi1RTVRWY3dOUS1Jcy0yRDlaem91dzBHT2VLckpLazRwRloteWxPNk83Snk1bXo?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 6,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이스라엘 네타냐후-아이젠코트 연정 결렬",
+      "short_title": "이스라엘 연정 무산",
+      "summary": "베냐민 네타냐후 이스라엘 총리와 야당 지도자인 간디 아이젠코트 간의 전시 내각 및 연정 구성 협상이 뚜렷한 합의점 없이 최종 결렬되었습니다. 양측은 상당한 입장 차이를 좁히지 못했으며, 추가 회동 계획도 없는 것으로 알려졌습니다.",
+      "why_it_matters": "이스라엘 정치권의 내부 갈등 심화는 가자지구 정책과 중동 정세 전반에 불안정성을 가중시키고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
+          "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Eisenkot appears to reject Netanyahu’s push for unity government deal",
+          "link": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
+        },
+        {
+          "name": "NYT",
+          "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
+          "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+          "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+          "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Israel's Netanyahu and Eisenkot met to discuss forming 'national unity government'",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057115/israels-netanyahu-and-eisenkot-meet-to-discuss-forming-unity-government"
+        },
+        {
+          "name": "CNBC",
+          "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+          "link": "https://www.cnbc.com/2026/11/28/netanyahu-eisenkot-israel.html"
+        },
+        {
+          "name": "AP",
+          "title": "Israel unity government prospect fizzles as Netanyahu-Eisenkot talks end without agreement",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeU40SW9paDl3QkZ4dldVNHJFVW1SRFo3N195cUJzQlFuYXRqWGU0eW1LSFNENmgydmZWZ3g2QWhpbnNtcU81ZE9JeG5uWEl3aEktNGFScE1kX0NKMlhnWFBucmJjT0RGS1JzUTRwVzQxMVNwcUVxR05saG9rSjlLQWo4d3FlZHFUNlVJTU41QlpLc0RYQ2EzMHo4bw?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 7,
+      "score": 0.957
+    },
+    {
+      "rank": 3,
+      "category": "정치/외교",
+      "region": "글로벌",
+      "title": "필리핀 두테르테 ICC 반인도범죄 재판 개시",
+      "short_title": "두테르테 ICC 재판",
+      "summary": "수천 명의 사망자를 낸 이른바 '마약과의 전쟁'을 지휘했던 로드리고 두테르테 전 필리핀 대통령이 국제형사재판소(ICC)에서 반인도범죄 혐의로 첫 재판을 받게 됩니다. 이는 아시아 전직 국가 지도자로서 국제법정에 서는 이례적인 사건입니다.",
+      "why_it_matters": "인권 침해에 대한 국제사회의 책임 추구와 사법적 단죄의 선례로서 전 세계 독재 및 권위주의 지도자들에게 경종을 울릴 수 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+          "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Rodrigo Duterte’s ICC trial to begin with former Philippine president facing crimes against humanity charges",
+          "link": "https://www.theguardian.com/world/2026/nov/29/ex-president-philippines-rodrigo-duterte-icc-trial-crimes-against-humanity-war-on-drugs"
+        },
+        {
+          "name": "NYT",
+          "title": "What to Know About Rodrigo Duterte’s Trial at the I.C.C.",
+          "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcW9vZUJIdFp1aVNPc3FudEZ2N2VpQkxyeUpBSDhtN1pZNUIwZl82UHFUVHl3NUM1NU5Ic2hBQ3EyRFhwSDRxWklxSEVFQnhJNzJZeXA0dGJfOGRobEtjYkV1TEVXN3RlVlNneU5rcE5UTjhzYktVTFNtcGhsOVlBNFRGR3BfMVhnaWVKTXVxN1hfazFIY2JkZEtUVG40UzI0aWpDZ09xRTllRndn0gGyAUFVX3lxTE9OUjg0Wlp3NGJ4eThGYU1GYkVzZjdjQktIWl9ESFNoMzFSenlLQXBtZ09VcHdLZ191RllVWWFNYUp0a0lxWHBWc19nbTBaSm8xOFQyODM0WG95V05fWFRka1VGdzNtQlJEVkpyT3pVNEhpT0JDbEg0VmNzeDY4WEJnVHpkZlNLbUsxT1Zib1pidWR1Ykk2ZnRvZldZeXdNaGdud19mZ3VPa3RyVzVkOWtJNVE?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 4,
+      "score": 0.754
+    },
+    {
+      "rank": 4,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "엔비디아 젠슨 황, 미 의회 청문회 출석 예정",
+      "short_title": "엔비디아 청문회",
+      "summary": "미 하원 정보위원회는 젠슨 황 엔비디아 최고경영자(CEO)를 상대로 중국의 첨단 AI 반도체 접근 경위 등에 대한 집중적인 질의를 예고했습니다. 최근 불거진 사생활 논란과 맞물려 미·중 기술 패권 경쟁의 핵심 쟁점으로 떠올랐습니다.",
+      "why_it_matters": "글로벌 AI 반도체 공급망과 미국의 대중국 수출 통제 실효성에 직결되는 중대 사안입니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Democrats to question Jensen Huang on what information he gave Alice Huang",
+          "link": "https://www.theguardian.com/us-news/2026/nov/29/democrats-jensen-huang-alice-huang"
+        },
+        {
+          "name": "CNBC",
+          "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
+          "link": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "title": "'I don't think it was': House Republican says Trump intervention in Jensen Huang Nvidia reinstatement not appropriate",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWDItNkZxdFRZc3F6T284WldqMktadGJJcW12d0kwSEdRQU96Q2tZa3owTmF2LWdaem91ZW44Tkl6ZFA0UWZJZEs3a21mM2dfOS1JRTZnZGlXZmVYVi00MWxMb3pUT0twemljeEhtM3JnMTdreFpRSnBtdzQ3aWM5TGJtV3AybWx1RVByU0VJbHZkWDhlbXpTMlB0RjZnMnF0M05iZmRXdWRnN3ozUkI5WW9GeEtkME500gG-AUFVX3lxTFBlNnQ2clFHRkN5LWl5YjhsTXg4anFIaDEtQXJYQUNkVHF5MmwtYWdRek9qNFdja0JzWTRmVFNlRkdWRjhSdnVqblNBZGRHbWNTSi1YZkcweTNDZ3hXcDNYamFxTjdZbGVISFljM09Nc3BSckxCYWZXa3FPbTVPRV9GbDFoN3F4MExMZldsNG1ZejAzajAzQkZJMTFCbDduUVlIaXluc1loMXlrb1UzY19hOHZ3MnRtVDRxWWdtUEE?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Rep. Ro Khanna says he plans to press Nvidia CEO on how China acquired AI chips during Congressional hearings",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOclE5WEE1WmQyd09ld054RHJoTFg5T0dOejRuN3BfV0xlRVhpTjJHc2NfRWJ4WG9zSGdxc2d5bUg1SUpUOHRja0lSU1BKcHQ1NkZyS1QzYnY0Zjc1VS1RRlFBYkV2Y3hhR19relhESUVRVFg0d0VySEtPclFxNkp3VzZidDV1QTB6Qy1HTkNBVTREOHhRYmgwM3pGNWh1TThXZk9sNUFMY2FuWkxRR0NhNERKZVFTX3RpMEIw?oc=5"
+        },
+        {
+          "name": "Axios",
+          "title": "Jensen Huang and the \"cult of the founder\"",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ER083SERRY1c4OV83ZzdJN29fZUxDb3NnR0FDR1dOYjQ1WUxDSmZHTWc1UFZkeXJoQTFhTERZUzJFOVpNQjR5VHpoRkpwMDJra18tMW9JQ2VVa1lWUmdwTW4zNHdwN01PejAxcEdSa0xYa1BDVjdUdGpTdTJ0UQ?oc=5"
+        },
+        {
+          "name": "CNN",
+          "title": "Incoming House intel chair says investigation into Nvidia scandal should focus on Alice Huang",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ2cwVjZzMFJyMXNHMUNmQU5QbjlnVF91Sm5FWGhtYmFfUm9jT1RxZnBocHhMVVZlcjZ2OGZxbFJHaGdZS0NtNFFNUmtEcGR5bHMyckFaS0NxU0puQ3lXcVpuR0d5YURCdTdzNE9BX2RwUHN4S2tRSjc1enRsNEJoY2hzaGxxZ2s2bFNnVHRmOA?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 4,
+      "score": 0.711
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "파키스탄, 후티 반군 대응해 사우디에 파병",
+      "short_title": "파키스탄 사우디 파병",
+      "summary": "예멘의 친이란 후티 반군의 공세가 거세지는 가운데, 파키스탄 군 당국은 사우디아라비아의 방위 강화를 지원하기 위해 군대를 파견하기로 결정했습니다. 사우디 주도 연합군은 후티 측에 평화 협상 복귀를 거듭 촉구하고 있습니다.",
+      "why_it_matters": "예멘 내전을 둘러싼 중동 지역의 군사적 동맹 관계 재편과 안보 지형 변화를 보여줍니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
+          "link": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+          "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Saudi-led coalition urges Houthis to return to negotiations",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houthi attacks",
+          "link": "https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks"
+        },
+        {
+          "name": "Euronews",
+          "title": "Pakistan sends troops for Saudi Arabia's defence amid Houthi strikes",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZElzblBrUkdNTEpQUzNhSGhYUS1IMmRVTDB3dTFXSHZlNVJPc3VfRmNXbXhBU0lSSUdLMkNhY0xVWG90S3pHblNSS05xUFdnaU45SFlPVnNLZFZFN1RlelZfUHAteXRVbE5ZeVBOZ2g0OHZxaFIzekh6NW5qbXpBbm9MaVdiMHJvaUNtNU43ZXI2UTREbHRmcUR6OUNpY3dZenUzdUFsYWNwUG1JbGlmTjRwWWh6M2M?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPV21PbzhmclNPajRGeHd3Rk9BekIwOHMzREY2RERTT3V5d0JOZmdsM0NXVzM5YWljUXJvaHFLbG5Eck1hc1RjUUtrVGpWb3Fqei1RTmJ3RlgtR21zZFhaZUJhR01oRVBSVUNCXzZwQkd6MFhnWTRkbXdqNUlWS3ppVjdLQmZTZHFRcF90bDBNaXlHMU5SeTZnUkU4M25aT3RKWE9Wc3RrdlE1anVNUU9fMEFaaElnRWR5NFRLYWJNcG9QeFNRWUR1dDNMMA?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 4,
+      "score": 0.669
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "동아시아",
+      "title": "대만 지방선거 여당 선전… 베이징 반발",
+      "short_title": "대만 지방선거 여당",
+      "summary": "대만 지방선거에서 집권 민주진보당(DPP)이 선전하며 지난 10년래 최고의 성적을 거두었습니다. 중국은 이번 결과에 대해 강한 불만을 드러내며 '통일' 원칙을 거듭 강조하고 있어 양안 관계 긴장이 고조되고 있습니다.",
+      "why_it_matters": "향후 대만 정치 지형과 다가올 대선 구도, 그리고 미·중 간 대만 해협 긴장 수위에 직접적인 영향을 미칩니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+          "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade",
+          "link": "https://www.theguardian.com/world/2026/nov/28/taiwan-ruling-party-dpp-secures-best-result-in-decade-china"
+        },
+        {
+          "name": "NPR",
+          "title": "Taiwan's local elections could have big impact on geopolitics across the region",
+          "link": "https://www.npr.org/2026/11/28/nx-s1-6055631/taiwans-local-elections-could-have-big-impact-on-geopolitics-across-the-region"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGpaZkl5enl3ZUpWS2FpbVB2ZXVSVmIyYXduY3ZiUXhuTXVUUUV3SEJNUndreXByTUhMYkkwbnpNT05rS1BOVEJQbTNfdjZlNm1WajhnLU5VOVhBVHhMa1JzN0J5dzVOVVNCNDRTTHhHOE9VZTRfaDJFd1dZU1ZlTkw1OV85TG9sOVFrTVRaa1dvajRSekF1SmNnODJQNjZIUVJuYkhNQUVlQVJsdmVMdW85c9IBuAFBVV95cUxQdmlrWGczazR4UHZSaEkySllTTUs4c2tDN2xlbFBmODFlRFo1N0VUUHVWSktySVNjbXM3dVRiaDlsY1VYOHhyd1h3TGd2ZFNnclhoLU9EV2pxdFlYOVc1aDQ1MmE4RnRzVXJBa3UzNHd2YjhBa3VvWWNiODQ4OVZ0QnRlazdkNUIyT1ZMNkxhdmdUT0w4aU1VWGc0Wk5LNkhpalRad0o4SlpwdnE1cTVqOVQzQTg2cWVo?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 4,
+      "score": 0.626
+    },
+    {
+      "rank": 7,
+      "category": "사회",
+      "region": "유럽",
+      "title": "그리스 크레타섬 사상 최대 난민 유입",
+      "short_title": "그리스 난민 급증",
+      "summary": "최근 며칠간 보트를 타고 그리스 크레타섬 등에 도착한 이주민과 난민이 2,000여 명에 달해 올해 들어 가장 심각한 유입 사태를 기록했습니다. 당국은 구조 작업과 함께 급증하는 난민 수용에 어려움을 겪고 있습니다.",
+      "why_it_matters": "지중해를 통한 유럽행 불법 이주민 문제가 여전히 해결되지 않은 채 유럽 각국의 정치·사회적 부담으로 작용하고 있음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Over 1,000 migrants rescued off Greek coast",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
+          "link": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Greece faces 'most difficult' migrant influx as hundreds rescued or arrive on Crete",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 3,
+      "score": 0.503
+    },
+    {
+      "rank": 8,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "스위스, 엄격한 무기 수출 규제 완화 가결",
+      "short_title": "스위스 무기수출 완화",
+      "summary": "스위스 국민투표에서 전통적인 중립국 기조를 일부 수정하여 분쟁 중인 국가를 포함한 36개 서구권 국가에 무기를 수출할 수 있도록 규제를 완화하는 법안이 통과되었습니다. 반대파들은 국가의 오랜 중립 전통이 훼손될 것이라고 경고했습니다.",
+      "why_it_matters": "우크라이나 전쟁 등 급변하는 국제 안보 환경 속에서 전통 중립국들의 안보 정책이 실리적 변화를 겪고 있음을 시사합니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Switzerland votes to ease strict arms export rules",
+          "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Switzerland votes to ease strict restrictions on arms exports",
+          "link": "https://www.theguardian.com/world/2026/nov/29/switzerland-votes-to-ease-strict-restrictions-on-arms-exports"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 2,
+      "score": 0.38
+    },
+    {
+      "rank": 9,
+      "category": "분쟁/안보",
+      "region": "동남아시아",
+      "title": "미얀마 군부 공습으로 결혼식장 등 참사",
+      "short_title": "미얀마 군부 공습",
+      "summary": "미얀마 군사정권의 공습이 결혼식장과 학교 등을 타격하면서 어린이들을 포함해 수십 명의 민간인 희생자가 발생했습니다. 국제사회의 비판에도 불구하고 내전 속 민간인 대상 폭격은 지속되고 있습니다.",
+      "why_it_matters": "미얀마 내전의 참혹성이 심화되는 가운데 민간인 보호를 위한 국제사회의 실효적 개입 부재를 드러냅니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+          "link": "https://www.theguardian.com/world/2026/nov/28/myanmar-military-airstrikes-on-wedding-and-market-kill-dozens"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Myanmar air raids kill at least 70 civilians, including children",
+          "link": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Pcl8yN0dfMFIwUzFXdmNFTDI1b2J1TEdyd3U5c0Q0RXJ6ejkxQkNURkF0UHlzdmNkRlhXZG8tUXJBN3hQcU41d3k3SjRtRUpLUGFWUUlZZy0zWGM?oc=5"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 3,
+      "score": 0.374
+    },
+    {
+      "rank": 10,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "미국 유나이티드 피델리티 은행 파산 폐쇄",
+      "short_title": "미국 지역은행 파산",
+      "summary": "미 금융 규제 당국이 자산 건전성 악화를 이유로 유나이티드 피델리티 은행의 영업을 정지하고 폐쇄 조치했습니다. 이는 2024년 이후 미국 내 최대 규모의 은행 파산 사례로 기록되었습니다.",
+      "why_it_matters": "고금리 장기화 여파로 취약한 일부 지역 중소형 은행들의 부실 위험이 여전히 해소되지 않았음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+          "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized"
+        },
+        {
+          "name": "NPR",
+          "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX3hCbjBXZThOZm1DZlNJa2MwZ0VDMFJFUXkwbDBNc2RlTmUtY1B5N0t0MlVPM0wySDh6TkxuY2daN0hHOWVyREdvTjhaWmcyRVpYcHdFc29adU1LRFRLS3R2aUEtcjVEdXBISUVDUXFsemdXa1ZpQXFjY3ZtSnhVeHdsR1NpMUN5elVtY21hNEZBUQ?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 2,
+      "score": 0.337
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "text": "최근 일주일 동안 미국이 중국과 EU 등 14개국을 겨냥한 신규 관세를 발표하고 첨단 AI 반도체 규제를 대폭 강화한 가운데, 엔비디아의 젠슨 황 CEO가 복귀 논란 및 미 의회 청문회와 조사를 앞두게 되며 미·중 기술 패권 갈등이 심화되었습니다. 중동 지역에서는 예멘 후티 반군의 사우디 빌딩 및 호르무즈 해협 공격으로 유가와 물류가 불안정해졌고, 우크라이나 전선에서는 양측이 에너지 시설을 상호 폭격하며 혹한 속 피해가 가중되었습니다. 또한 스페인 조기 총선에서 우파 연합이 우세를 보이며 유럽 정치 지형의 변화 조짐이 나타났고, 대만 지방선거에서는 집권 민진당이 선전해 양안 관계에 긴장감이 더해졌습니다.",
+      "days": 6
+    }
+  },
+  "date": "2026-11-30"
+}
