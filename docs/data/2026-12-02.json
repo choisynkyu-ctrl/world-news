@@ -1,0 +1,396 @@
+{
+  "headline_of_day": "엔비디아 CEO의 의회 청문회 출석과 북·중 정상회담 등 지정학적·기술적 격변이 세계 정세의 중심을 흔들고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "정치/외교",
+      "region": "동아시아",
+      "title": "북한 김정은, 베이징 방문해 시진핑과 정상회담… 북·중 관계 밀착",
+      "short_title": "북중 정상회담",
+      "summary": "김정은 북한 국무위원장이 중국 베이징을 전격 방문해 시진핑 중국 국가주석과 정상회담을 가졌다. 양국 정상은 공통 관심사와 전략적 협력 강화 방안을 논의하며 양국 관계를 강조했다.",
+      "why_it_matters": "북러 밀착 속에서도 북·중 양국이 전략적 소통을 재확인하면서 한반도를 둘러싼 동북아 안보 지형에 중대한 변수로 작용하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+          "link": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+        },
+        {
+          "name": "NYT",
+          "title": "Xi Signals Closer Ties With Kim Amid North Korea’s Tilt Toward Russia",
+          "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html"
+        },
+        {
+          "name": "NPR",
+          "title": "Xi gives North Korea's Kim lavish welcome in Beijing, pledges closer ties",
+          "link": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+        },
+        {
+          "name": "CNBC",
+          "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
+          "link": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "North Korea’s Kim Jong Un arrives in China on his first state visit",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaXBlSU1FRmZRUl9VdkR5MTlXdGU2SHQtMVY5OVVtUzBkSmw2dEFCOUk3cWdvMU9uU3dWNXV4RU1pVjNRY04xc01mNXFNS2s1eDVoTWtHWGRfNVBTcXpEZ254eW5heWczYkZLNmk4cjV4RmtDWEM5b2twcDRPT2NfODVXT3djeGQxVmU3UkpNM2hqcDNrblNycXBKcmM2UEo0ZU1sdk41aw?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 6,
+      "score": 0.957
+    },
+    {
+      "rank": 2,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "엔비디아 젠슨 황 CEO, 의회 출석해 대중국 반도체 관련 논란 해명",
+      "short_title": "젠슨 황 청문회",
+      "summary": "엔비디아의 젠슨 황 CEO가 미 의회 상·하원 위원회에 출석해 민감한 기술 정보 유출 및 중국 스파이 연루설 등에 대해 의혹을 부인했다. 그는 관련 혐의가 없음을 강조하며 의원들의 질의에 직접 답변했다.",
+      "why_it_matters": "미·중 기술 패권 경쟁의 핵심에 있는 엔비디아의 최고경영자가 직접 의회에 출석한 사건으로, 글로벌 반도체 공급망과 대중국 규제에 큰 파장을 미치고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Nvidia CEO tells Congress he did nothing wrong",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+          "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia CEO testifies live updates: Jensen Huang testifies before members of Congress while company hosts GTC conference across town",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOV3F1eTBfY3ZueGM5SjZsRGZzYjVuUzdWZjJBN09yQ25yb2Y4Rno4WmlfWmtXTXhmbENuaWM0MGtQdjRMZGdvTlZ0Y0hRLWI3aHJVT0w5ZVhLb0ZHUEZ2RUJpS2lmbzNhYWdZSXc5VnE5NVd3aC1zSmozWEFPNVpMQ2ZLVE94UUZlT3hWV3Z2ZmVpSmVNNUxwbEtMU2JQbmNPQ2hyN2UxTTg0S2d5R2VRLVhXbHVQY1VuUW9WM20zMldTNkp6M1R3Sk1mUFY?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 3,
+      "score": 0.76
+    },
+    {
+      "rank": 3,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이스라엘 야당 지도자 간츠 아이젠코트, 연립정부 구성 임박",
+      "short_title": "아이젠코트 연정",
+      "summary": "이스라엘 야당 지도자인 가디 아이젠코트가 베냐민 네타냐후 총리를 배제한 새로운 연립정부 구성에 합의했다고 밝혔다. 이에 따라 조만간 투표와 정권 교체가 이뤄질 가능성이 높아졌다.",
+      "why_it_matters": "중동 정세의 핵심 인물인 네타냐후 총리의 실권 가능성이 대두되면서 가자 전쟁 및 대외 정책 변화에 대한 기대와 우려가 교차하고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump hails talks with Eisenkot as Israeli opposition leader closes in on coalition deal",
+          "link": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+        },
+        {
+          "name": "NYT",
+          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+          "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Will Israel Get a New Prime Minister, or Will There Be New Strikes on Iran?",
+          "link": "https://www.nytimes.com/2026/12/01/world/middleeast/netanyahu-eisenkot-iran.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "Israel's Eisenkot nears government deal that could oust Netanyahu",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObUQ3QkVoZ1lRa2FEOVV5MHBkaUJaWGZYUFB5TkVqdVA4VUNQQ2lJZzBtckFGSklFeUVmbFpFdGc5TnBFaGk4YXhyeF9SX0tFdE83azBQUjQzYlFfdkZ5LWNCOHkyU01FdUlxTHZaTzZ0WFZlVVFvLVNzZldnWkJJZkNSMml1cU9yNnN2aFliOWxEQS1GVnExWmVBaUJPbDNIdmt4ZVFELVBuWS1LcjdqeEQ4VTlYU1pYRHZMNA?oc=5"
+        },
+        {
+          "name": "Axios",
+          "title": "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IbTVPU2FtaHJrSzhmQXFaeXhudzJiNlJTMl9pOGZuTlJBNzZUc2JSMWluYjBXN3RZa0l4eUQwUUs5Qlhta2h5MlpmY3RWNWl1RHFTMjJ4eWxhaVpXY1gyUHUyRjZidDNqSEx2YTZObFVwM1h1aEJwTg?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 4,
+      "score": 0.754
+    },
+    {
+      "rank": 4,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "유엔 인권고등판무관실 \"이스라엘, 레바논서 전쟁범죄 정황 있다\"",
+      "short_title": "UN 이스라엘 조사",
+      "summary": "유엔 인권최고대표사무소는 레바논과의 분쟁 과정에서 이스라엘이 강제 이주와 민간인 고의 살해 등 전쟁범죄 및 반인도적 범죄를 저지른 합리적 근거가 있다고 밝혔다. 이스라엘 측은 이 보고서가 편향되었다며 강력히 반발했다.",
+      "why_it_matters": "국제사회의 사법적 압박이 거세지는 가운데, 중동 내 인도주의적 위기와 국제법 위반 논란이 더욱 가중되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+          "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Israel Likely Committed War Crimes in Lebanon During War With Hezbollah, U.N. Investigation Says",
+          "link": "https://www.nytimes.com/2026/12/01/world/middleeast/israel-war-crimes-lebanon-un.html"
+        },
+        {
+          "name": "NPR",
+          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        },
+        {
+          "name": "DW",
+          "title": "Israel might have committed war crimes in Lebanon — UN",
+          "link": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Washington Post",
+          "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0RDOUk0NEdxOGdZcFNZS1ctTlFhM1JiOUlnQW5MN2tSVTVYSjNRXzNVcTBTVDNnRFVMaWtDZlpiNVc3NDE2N3ZMLVBEcy1maEw4TGpsTDFQMEt1N0hvQTl2MXVDNXhtdG9VWk5jOGF1bTFVU0pWX0h4bXlKQ1RfNHI4akgwZWozZ05iemZGb2JYanRTQUhTeXR5YmFPQUJBeVRJQmRQTU5sTHBNZ0lSNG5WcjE5MXZzb2ZRYw?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 5,
+      "score": 0.749
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러시아군의 주간 미사일 공습으로 우크라이나 키이우서 5명 사망",
+      "short_title": "키이우 미사일 공습",
+      "summary": "러시아군이 키이우를 겨냥해 탄도 및 순항미사일 등 대규모 주간 공습을 감행해 최소 5명이 숨지고 50명 이상이 다쳤다. 이 과정에서 주요 교량과 병원, 영국 대사관저 등도 피해를 입었다.",
+      "why_it_matters": "민간 시설과 외교관저까지 타격당한 이번 공습은 전쟁 장기화 속에서 우크라이나의 핵심 인프라를 무너뜨리려는 러시아의 공세가 한층 격화되었음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+          "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "British ambassador’s Kyiv residence damaged by ‘reckless Russian attack’, UK PM says – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+        },
+        {
+          "name": "The Guardian",
+          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "link": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
+        },
+        {
+          "name": "EUobserver",
+          "title": "Russian shrapnel hits UK embassy in Kyiv, as Russia suffers its potentially worst-yet fuel crisis (Ukraine Battlefield update, Day 1,741)",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS0tuUm45N0t4YjdrR1Z0Z0NtaEtvazlYQVdfTlZuakcyNml6eDFGX05GVEtBa1FlV2pkck4zRDYyWXF5alg4c1R6MWlqRVZjQ0tMRFVNcFRGQkk4VDRrUnRVWXZ0TXAwa0d0NF9KSnVvLVQtYXlXVmRuS09xbUN2aGFxVFd2aV83QWRrYVdzTXBHX3EzY19HRGducU5GcG9hWkVScF85aWI5U1RDM0pBRzhFUVNkMkpxa0pIX3ZnLWs4ZDBkNlIwRnoyeEZyMW5MNWgtbVY5NnpjUlE1VVlZdjVBTXlrdG1pbkFSbWFESUJ6Zi1JbXc?oc=5"
+        },
+        {
+          "name": "Kyiv Post",
+          "title": "Russian Attack Kills 5 in Kyiv, Damages Hospital and University",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vQld5MU9ISnNaMmVubnlJZ0J0UTUwZ3E1UDc3U0dNQUxpT1UtTWJRWDZfaDEyV0cyS2lGTUkyMG1Pcmw1N2JIUVZBdw?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 2,
+      "score": 0.551
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "스페인 총선 보수 국민당 승리… 극우 정당 연대 가능성에 주목",
+      "short_title": "스페인 총선 승리",
+      "summary": "스페인 조기 총선에서 알베르토 누녜스 페이호가 이끄는 보수 야당 국민당이 승리했으나 과반 확보에는 실패했다. 반이민 성향의 극우 정당 Vox와의 연대 여부가 향후 정국 운영의 최대 관건으로 떠올랐다.",
+      "why_it_matters": "유럽 전역에서 우파 및 극우 세력의 약진 흐름 속에서 스페인 정치 지형 변화가 유럽연합(EU) 전반에 미칠 파장에 관심이 쏠리고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+          "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Who are Spain's People's Party and what do they stand for?",
+          "link": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "What Spain's election means for Europe",
+          "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Feijóo omits mention of Vox as he vows to govern for all Spaniards",
+          "link": "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox"
+        },
+        {
+          "name": "NYT",
+          "title": "The Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+          "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Another Step Toward a Changed Europe?",
+          "link": "https://www.nytimes.com/2026/11/30/world/spain-election-europe-right.html"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 3,
+      "score": 0.546
+    },
+    {
+      "rank": 7,
+      "category": "기술/과학",
+      "region": "북미",
+      "title": "캐나다 정부, AI 기반 사이버 공격 감지… 공공 서비스 중단 경고",
+      "short_title": "캐나다 AI 해킹",
+      "summary": "캐나다 정부는 인공지능 도구를 활용한 무단 네트워크 침입 정황을 수주간 포착했다고 밝혔다. 당국은 이로 인해 일부 공공 웹사이트와 온라인 서비스가 일시적으로 오프라인 상태가 될 수 있다고 경고했다.",
+      "why_it_matters": "국가 주요 디지털 인프라를 겨냥한 고도화된 AI 기반 사이버 위협이 현실화되고 있음을 보여주는 대표적 사례입니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        },
+        {
+          "name": "NYT",
+          "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+          "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html"
+        },
+        {
+          "name": "NPR",
+          "title": "Canadian government detects suspected AI-assisted cyberattack",
+          "link": "https://www.npr.org/2026/12/01/g-s1-156298/canada-suspected-ai-assisted-cyberattack"
+        },
+        {
+          "name": "BBC",
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJYjF5RlVpZUNwTXI0OGQ5bHY3TTdQR3dyLWV4Q3ZIR0J6Z0RMeVFZMTNyd0ZYZGVBa05mQ3Y0SFRnOXZib0Z3WHVFZTBvbFA5UjY4NHdDVVk2MTg?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 4,
+      "score": 0.54
+    },
+    {
+      "rank": 8,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "앤스로픽, 양자 암호화 기술의 잠재적 취약점 발견 경고",
+      "short_title": "암호화 취약점 경고",
+      "summary": "AI 기업 앤스로픽이 현재의 온라인 보안 시스템에 당장 위협이 되지는 않지만 미래의 양자 컴퓨터 기반 암호화 기술에 잠재적인 이론적 허점을 발견했다고 발표했다. 다만 보안 표준의 전면적 붕괴는 아니라고 설명했다.",
+      "why_it_matters": "급성장하는 AI 기술이 미래의 사이버 보안 및 암호 체계에 미칠 잠재적 위험성을 환기하는 중요한 기술적 경고로 평가받습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Anthropic says it has found potential flaws in encryption technology",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "A.I. Hasn’t Cracked Encryption Yet. But It’s Getting Closer.",
+          "link": "https://www.nytimes.com/2026/12/01/science/ai-encryption-anthorpic-crack-code.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+          "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        },
+        {
+          "name": "Ars Technica",
+          "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObENmUHhrLVktdlpMYzFsYmZjRldYcm9EUFNKMXVyU3h1TWJUX0JXMFpUS2hSb3NQM2xzamY3SXUzaXhxUDE4U1VsM3ZuRUtwMTdtTnNtck10bDVQWUxXaWQ3eHpxdlN4NU5MR1JhREJmb0xtcVhkU0Y2MUo1YzVfVEpYbE9ZSzNwWi16UGtneWRjajNpc25OaHZPS0RBTVhrUzc4T0dmVzZPcjcwaklyTEtvWS0?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 3,
+      "score": 0.503
+    },
+    {
+      "rank": 9,
+      "category": "경제/금융",
+      "region": "유럽",
+      "title": "미국 완성차 업체 포드, 독일 쾰른 공장 자동차 생산 100년 만에 중단",
+      "short_title": "포드 쾰른 공장 폐쇄",
+      "summary": "미국 포드 자동차가 수익성 악화와 중국 브랜드의 공세, 전기차 전환 지연 등을 이유로 100년 이상 가동해 온 독일 쾰른 공장의 자동차 생산을 중단하기로 했다. 이로 인해 수천 명의 일자리가 타격을 입게 됐다.",
+      "why_it_matters": "유럽 자동차 산업의 상징과도 같은 전통 제조업체가 중국산 저가 공세와 EV 전환의 파고를 넘지 못하고 구조조정에 직면했음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ford to end car production in Germany after more than 100 years",
+          "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Ford to end car production in Germany after nearly a century",
+          "link": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+        },
+        {
+          "name": "NYT",
+          "title": "Ford Plans to Stop Making Cars in Germany After Almost a Century",
+          "link": "https://www.nytimes.com/2026/12/01/business/ford-germany-automobiles-cologne.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+          "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 4,
+      "score": 0.497
+    },
+    {
+      "rank": 10,
+      "category": "정치/외교",
+      "region": "아시아",
+      "title": "인도 하원, 의원 수 확대 및 선거구 재조정 담은 법안 통과",
+      "short_title": "인도 의회 개편안 통과",
+      "summary": "나렌드라 모디 정부가 추진해 온 인도 의회 하원의원 수 대폭 확대 및 선거구 재조정을 위한 논란의 법안이 하원을 통과했다. 야당의 반발 속에서도 여당은 개편안의 첫 관문을 넘어서며 상원 승인을 앞두게 됐다.",
+      "why_it_matters": "인도의 정치 지형과 권력 구도를 근본적으로 바꿀 수 있는 대규모 입법으로, 향후 민주주의와 권력 분산에 미칠 영향이 큽니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Modi government's bills to expand parliament clear first hurdle",
+          "link": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
+          "link": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
+        },
+        {
+          "name": "NYT",
+          "title": "Plan to Transform India’s Parliament Passes Its First Test",
+          "link": "https://www.nytimes.com/2026/12/01/world/asia/modi-india-parliament-womens-quota-delimitation.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Why is Modi expanding India’s parliament?",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/why-is-modi-expanding-indias-parliament?traffic_source=rss"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 4,
+      "score": 0.454
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "text": "스페인 조기 총선에서 보수 야당이 승리하고 산체스 총리가 사퇴하면서 극우 정당의 연립정부 참여 여부가 유럽 정가의 핵심 쟁점으로 떠올랐습니다. 한편 미국의 대중국 반도체 규제 강화 속에서 복귀한 엔비디아 젠슨 황 CEO가 의회 청문회에 출석해 의혹을 해명했으며, 김정은 북한 국무위원장은 베이징을 방문해 시진핑 주석과 정상회담을 가졌습니다. 아울러 러시아의 키이우 공습과 중동 분쟁이 지속되는 가운데 이스라엘에서는 네타냐후 총리를 배제한 야당 주도의 연립정부 구성이 가시화되었습니다.",
+      "days": 7
+    },
+    "monthly": {
+      "text": "미국의 주요 교역국 상대 신규 관세 발표와 대중국 AI 반도체 규제 강화, 화웨이 유죄 판결 및 엔비디아 젠슨 황 CEO의 복귀와 의회 출석이 맞물리며 글로벌 기술·통상 갈등이 고조되었습니다. 유럽에서는 스페인 총선에서 보수 야당이 승리해 극우 정당과의 연정 가능성이 대두되었고, 동북아에서는 김정은 북한 국무위원장이 방중해 시진핑 국가주석과 회담하며 연대를 과시했습니다. 동시에 우크라이나와 러시아의 상호 에너지 시설 타격, 중동 호르무즈 해협 충돌 등 지정학적 분쟁이 격화하는 가운데 이스라엘의 정권 교체 추진으로 불안정한 정세가 이어졌습니다.",
+      "days": 8
+    }
+  },
+  "date": "2026-12-02"
+}
