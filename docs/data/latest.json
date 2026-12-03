@@ -1,29 +1,237 @@
 {
-  "headline_of_day": "우크라이나 전면 공습과 미·러 긴장이 고조되는 가운데, 전설적 투자자 워런 버핏의 별세와 엔비디아 청문회 등 글로벌 경제·기술계의 대변화가 이어지고 있습니다.",
+  "headline_of_day": "미국 의회의 엔비디아 청문회와 AI 보안 위협 경고가 전 세계 기술 및 금융 시장을 뒤흔들었습니다.",
   "stories": [
     {
       "rank": 1,
-      "category": "분쟁/안보",
-      "region": "유럽",
-      "title": "러시아, 키이우 등 대규모 공습… 오페라·대사관 피해",
-      "short_title": "우크라이나 공습",
-      "summary": "러시아의 우크라이나 전역 드론 및 미사일 공습으로 키이우의 오페라하우스와 독일 대사관 건물이 파손되고 다수의 민간인 사상자가 발생했습니다. 우크라이나는 이에 대한 강경 대응을 예고했습니다.",
-      "why_it_matters": "전황이 격화되면서 수도 핵심 시설까지 타격을 입어 인명 피해와 외교적 긴장이 최고조에 달하고 있습니다.",
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "미 의회 청문회 선 젠슨 황 엔비디아 CEO",
+      "short_title": "젠슨 황 청문회",
+      "summary": "젠슨 황 엔비디아 CEO가 미국 의회 청문회에 출석해 AI 칩 밀반출 의혹과 중국 간첩 연루설 등에 대해 강도 높은 추궁을 받았습니다. 황 CEO는 공급망 누출 가능성을 일부 인정하며 의원들로부터 거센 비판을 받았습니다.",
+      "why_it_matters": "AI 반도체 패권을 둘러싼 미·중 갈등과 빅테크 수장에 대한 정치권의 압박이 최고조에 달했음을 보여줍니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-          "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "BBC",
-          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-          "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
+          "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+          "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
+          "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Huang's Nvidia comeback sends troubling message to women, tech leaders say",
+          "link": "https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html"
+        },
+        {
+          "name": "NYT",
+          "title": "New timeline discrepancies emerge during Jensen Huang’s testimony.",
+          "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/new-timeline-discrepancies-emerge-during-jensen-huangs-testimony"
+        },
+        {
+          "name": "NYT",
+          "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+          "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html"
+        },
+        {
+          "name": "NYT",
+          "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+          "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Nvidia’s general counsel suggests Chinese military companies helped shape U.S. chip rules, lawmakers say.",
+          "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-general-counsel-suggests-chinese-military-companies-helped-shape-us-chip-rules-lawmakers-say"
+        },
+        {
+          "name": "NYT",
+          "title": "Nvidia’s top lawyer suggests Huang had more knowledge about Megaspeed, House lawmakers say.",
+          "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/nvidias-top-lawyer-suggests-huang-had-more-knowledge-about-megaspeed-house-lawmakers-say"
+        },
+        {
+          "name": "NYT",
+          "title": "In prepared remarks, Jensen Huang says he and Nvidia broke no laws.",
+          "link": "https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress/in-prepared-remarks-jensen-huang-says-he-and-nvidia-broke-no-laws"
+        },
+        {
+          "name": "NYT",
+          "title": "Round 2 in Washington for Jensen Huang",
+          "link": "https://www.nytimes.com/2026/12/03/business/dealbook/round-2-in-washington-for-jensen-huang.html"
+        },
+        {
+          "name": "NYT",
+          "title": "The Woman at the Center of the Nvidia Spy Saga",
+          "link": "https://www.nytimes.com/2026/12/03/podcasts/the-daily/alice-huang-nvidia-spy.html"
+        },
+        {
+          "name": "NYT",
+          "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Deal Maker",
+          "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia.html"
+        },
+        {
+          "name": "NYT",
+          "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
+          "link": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Nvidia CEO apologises for affair amid Chinese chip-smuggling Senate probe",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-apologises-for-affair-amid-chinese-chip-smuggling-senate-probe?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
+          "link": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Nvidia CEO: ‘I don’t believe’ Alice Huang is Chinese spy",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+          "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC",
+          "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        },
+        {
+          "name": "Washington Post",
+          "title": "Nvidia’s Huang faces a blistering Senate grilling: ‘You sold out your country’",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdDRObTNjeWZTS29Qa2luQlhQVXJkZzlNRk42R0hwYXdidmJnanp1LXB6U2VLdFhVSV9MY19kWTZUbzRIMTM0UXU0bmZhUzBvb2ZVY1hWYktSX1J5X21kaHp5cGUxeTVLSWEtU0Q3X0wtcWoxVlB6VEVqVW1SWmtfc1RKZmJlbjdFOGs2dDZQRGFnMFFBdjQ5YVNoeEw5My04TGtUZnA5SEEyVDFoMUgtVVlubjh0anFocUpvVXVxTEVXd3dZ?oc=5"
+        },
+        {
+          "name": "Politico",
+          "title": "Senators look to subpoena Nvidia board",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYkhXMXI1WUtlLTJybERoV0FYcDhCWU8teC1mU3lUWFpiY1BBUUtiMXY0dWVySHNndm5acThvLVZTWXY5YzFXNkw3My1OelhzS2c0SEJJSm4yTVVSbDdSMkdERmNvNmpxQUJobWNsRlpyTkNOZ0pjd1VCaFRKQV90cXBQSHlOdTZzRmJTTHB1MFNaTDgxX2ZtbDdiM01hR2FFUWZnVmlXNA?oc=5"
+        },
+        {
+          "name": "NYT",
+          "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMVB0VExkcU93d2M1M1ctaE91LUxfZUNvbndVWTRDNDJ4WXdQZmk1ejdQRDQweHBOVUJSQWFCQjF1M3Y1aXhQLUNzRVlXQ0ZscVd1N25mSjJselBSTjhnTjluUk12N1lLS3YzRFJRQzZHdmt0RFJXaWRWMG56QVNrVmQ2MA?oc=5"
+        },
+        {
+          "name": "NYT",
+          "title": "How Jensen Huang Operates as Silicon Valley’s Most Powerful Dealmaker",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9sSkc2OUo4bDhERXdORU5Ub2U3cEJDbHdRLS04bnpma0VnQ2ltYWdGUHYyOUpMeFJETUNGWk1pMV9ieDRWTGExVUZONy1wU1pma0Y3UkpQUWVEVHlZWVRYUmR6VW9EOGxmSXlEQ3dfMXhod2Q0dndxd2JR?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 7,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "미 NSA와 빅테크 기업, AI 시대 암호화 보안 위협 경고",
+      "short_title": "AI 암호화 위협",
+      "summary": "미국 NSA와 주요 빅테크 기업들이 AI와 양자컴퓨팅 발전으로 기존 데이터 암호화 시스템이 붕괴될 위험이 있다며 긴급 보안 업그레이드를 촉구했습니다. 이 여파로 비트코인 등 암호화폐 가격이 급락했습니다.",
+      "why_it_matters": "차세대 기술 발전이 전 세계 금융 및 디지털 자산의 근간이 되는 보안 체계를 위협할 수 있다는 우려를 증폭시켰습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tech companies issue urgent call for advanced security over AI threat",
+          "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+          "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Bitcoin plunges on encryption warnings",
+          "link": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Tech companies give markets a scare about encryption. What investors need to know",
+          "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Bitcoin drops 12% as quantum security worries grow",
+          "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+          "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "AI, quantum computing and encryption security explained",
+          "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+          "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "NSA and Big Tech sound alarm over AI threat to encryption",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Stock Market Today: Bitcoin Tumbles on Fears AI Could Crack Crypto, Dow Drops 400 Points — Live Updates",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSEtiVmN4SXNSSW5vLTRCMnBzT1V5bjUzRzl2SXg1Q3B3SmkzNzlLWG0yLTdDZHlhYnluczZ3TTF3LWZmdUdKRmFqVURwNFg3cEZZU2o1U25FR1BJSzNIa2VLUlJQcGQtOUZsTHA1NjhHOHZHUzdESU5US1lpdEN1eG1la084Vkk?oc=5"
+        },
+        {
+          "name": "CoinDesk",
+          "title": "Bitcoin (BTC) under pressure as U.S. issues AI cryptography warning. A deep dive",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcjFLYWVIWVQ0RkliMFdMaDhXcExWN0tjU3FvUV9UNWptMVRkQS0yRGlDRjNyQk10VUpXRUdwdThHSnpLdU1jdUY0TmdsNnZDTUVxa3p0dEJOR2I3ZDc0eDFXX29mck0xYnRBRDZLT25CLVJmMEd5NjcwV2w4UEgzWDVFYl9EYWZhazVqNW1ySEtXenJDampzWUdnUkFuOGNhRjRaU3FCRWxFMEt1S1pUMzhNcnFyTzhq?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 6,
+      "score": 0.914
+    },
+    {
+      "rank": 3,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러시아군의 키이우 쇼핑센터 공습으로 사상자 발생",
+      "short_title": "키이우 공습",
+      "summary": "러시아군이 우크라이나 수도 키이우의 쇼핑센터 등을 사흘 연속으로 공습하여 최소 5명이 숨지고 다수가 부상당했습니다. 거센 드론과 미사일 공격에 방공망이 압박을 받으며 피해가 커지고 있습니다.",
+      "why_it_matters": "러시아의 공세가 민간 시설까지 확대되면서 우크라이나 전쟁의 인명피해와 안보 불안이 가중되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "title": "German embassy and Ukrainian opera house damaged in Russian attacks on Kyiv",
-          "link": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+          "title": "Russia strikes shopping centre as it bombs Kyiv for third consecutive day",
+          "link": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
         },
         {
           "name": "NYT",
@@ -37,23 +245,13 @@
         },
         {
           "name": "Al Jazeera",
-          "title": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9meThBYm1lUk16b3haRUlkNEV1UmlVbHBBNzM4aWVQUmVzRl9zWTZUMHlXYXBaUWxqeVFYOTlIOGU1Q0xwOWVvRGxvN1dwOHlLbFVKcGNzVWR5cDg?oc=5"
-        },
-        {
-          "name": "Ukrinform",
-          "title": "Zelensky orders escalation of strikes against Russia",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeldiWC1DM1pHMGRBUXN2MW5IMF92bXYxMkZmV3pCQ2ZEMUYzb0U4Tmt0ajhBLW82ek9PX1dSbUJHYzZJRm9XdEg3SHQzMnozLU9rQlpDWFA3Q1QwOHRNaGZONThDb2RYWXZWTTd4ZlFtVjhjZEhlbjhJU2dfN2s4dFNJNnkxeHhWNXhocXpmYkdQYkNkb1lFMTdRWkZhcHBBSFkxWtIBqgFBVV95cUxQandGQzFzeEl1cF9pVXZObW1lSmVfRTdIUW5XREN5enVCWHFJLXhPMXBMTWE4bHVOSVpCOEQ2cU5vcWFNT1ZtaFBfeEpUQTRNTmY4OElNRVJDdnlSNlp1X25SOUtWdmdRQllyOVdNQ2xJRS1MVUxfMVFldnJudHN4dWFua085cXZjSEJCanpTLTVvOGlfQWZPaEpJVkpfUHE5a09jNmxvQS03Zw?oc=5"
+          "title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss"
         },
         {
           "name": "AP",
-          "title": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMHZHdDVrM05jN3JUZ0pncVJma3JpV0xDS2dMSU5xQzNFLVY0U2tvUWtXeXVVYk5zNExTelpMdzgyQ1p0YnhOUXVWT1dFR1NKR3lQVWRMREl4cEJFandlem9oSUFfd19US2lWaFg3R3ZkWW1BX1dyV3NUS3oxc2NmYnpybEJwWE9KYklCVldsREtVcDQxNG9oUw?oc=5"
+          "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5"
         }
       ],
       "llm_rank": 2,
@@ -61,290 +259,33 @@
       "score": 0.877
     },
     {
-      "rank": 2,
-      "category": "경제/금융",
-      "region": "미국",
-      "title": "투자의 귀재 워런 버핏 별세, 향년 96세",
-      "short_title": "워런 버핏 별세",
-      "summary": "세계적인 투자자이자 버크셔 해서웨이의 회장인 워런 버핏이 96세를 일기로 별세했습니다. 평생 가치 투자 철학과 막대한 자선 기부로 전 세계 금융계와 대중의 존경을 받아왔습니다.",
-      "why_it_matters": "현대 자본주의와 투자 문화에 지대한 업적을 남긴 거인의 타계로 글로벌 금융 시장과 자선계에 큰 공백이 생겼습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-          "link": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Watch: How Warren Buffett became a billionaire through investing",
-          "link": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Where will Warren Buffett's billions go?",
-          "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-          "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Warren Buffett: Not your average billionaire",
-          "link": "https://www.bbc.co.uk/news/videos/cj20qgwxv429o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYT",
-          "title": "What Are Warren Buffett’s Berkshire Hathaway Brands? Heinz, Duracell and More",
-          "link": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-deals.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Warren Buffett Didn’t Need His Name on a Building",
-          "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-philanthropy.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Warren Buffett and Bill Gates: Mismatched Billionaires, Fast Friends",
-          "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-bill-gates.html"
-        },
-        {
-          "name": "NYT",
-          "title": "At a Lunch With Warren Buffett, Lessons About Index Funds",
-          "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-investing-lessons.html"
-        },
-        {
-          "name": "NYT",
-          "title": "What Warren Buffett Meant for Business, Markets and More",
-          "link": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-impact-markets.html"
-        },
-        {
-          "name": "NYT",
-          "title": "For Decades, Warren Buffett Hosted ‘Woodstock for Capitalists’",
-          "link": "https://www.nytimes.com/2026/12/02/business/dealbook/warren-buffett-berkshire-hathaway-meeting.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Warren Buffett Had a Taste for Junk Food. So Did His Portfolio.",
-          "link": "https://www.nytimes.com/2026/12/02/business/warren-buffett-diet-mcdonalds-coca-cola.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Warren Buffett Remembered by Bill Gates, Tim Cook and More Business Leaders",
-          "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-death-reaction.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Warren Buffett Wanted Most People Investing in Index Funds",
-          "link": "https://www.nytimes.com/2026/12/01/your-money/warren-buffett-investing-index-funds.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Warren Buffett, Billionaire Investor of Berkshire Hathaway, Dies at 96",
-          "link": "https://www.nytimes.com/2026/12/01/business/warren-buffett-dead.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-          "link": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-          "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Warren Buffett: 3 investing lessons I learned from covering the 'Oracle of Omaha'",
-          "link": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-dead-investing-lessons.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
-          "link": "https://www.cnbc.com/2026/12/02/warren-buffett-berkshire-japan-trading-houses-.html"
-        },
-        {
-          "name": "AP",
-          "title": "Warren Buffett's death isn't expected to lead to big changes at Berkshire Hathaway right away",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcy1qMWUyZmxCaXVfYVNFemdidkJEV0d4UzJxNUhuNVlmZFhQTnpORFNsQkJMSUw2ZHo1TF84amNtREY0VnhUS21ZS0Rlc3RlcUxmSnVnaC0tbGQtTm9hWnBuaFE3Ump0c253Ym9tRFZteUxfckhISk9DOTVwbkJfaER6SGI1YWRjZlkxbm9RZWFQWHR3ckhZTjFMQ1FIdzFoVEpQdDh2NU9aZUo5MWs4c1hsWQ?oc=5"
-        }
-      ],
-      "llm_rank": 1,
-      "outlets": 4,
-      "score": 0.84
-    },
-    {
-      "rank": 3,
-      "category": "기술/과학",
-      "region": "미국",
-      "title": "엔비디아 젠슨 황, 대중국 칩 밀반출 의혹 미 의회 증언",
-      "short_title": "엔비디아 청문회",
-      "summary": "젠슨 황 엔비디아 CEO가 미 의회 청문회에 출석해 고성능 AI 칩의 대중국 우회 수출 및 밀반출 의혹과 관련해 집중적인 질의를 받았습니다. 의원들은 회사의 관리 소홀을 지적했습니다.",
-      "why_it_matters": "미국 첨단 기술의 대중국 통제망 허점을 점검하는 중대한 사안으로 글로벌 반도체 산업에 큰 파장을 미치고 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-          "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-          "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYT",
-          "title": "The Most Glaring Contradiction in Jensen Huang’s Interview With Congress",
-          "link": "https://www.nytimes.com/2026/12/02/business/economy/jensen-huang-testimony-contradiction.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Tim Teter, Nvidia’s Top Lawyer, Testifies to Congress Behind Closed Doors",
-          "link": "https://www.nytimes.com/2026/12/02/technology/nvidia-tim-teter-congress.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
-          "link": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss"
-        },
-        {
-          "name": "NPR",
-          "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
-          "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
-        },
-        {
-          "name": "CNBC",
-          "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-          "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-          "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-          "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
-          "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-          "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-          "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-        },
-        {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "title": "Nvidia subpoenaed by Justice Department in alleged AI chip smuggling probe: Sources",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPc1p3Y2Q3UUxyN0Z6MmpHUmdwMzFpaG5GZ0N1T2F1QURzOWlKSVJEQkN5NjI2WlNaaEhGcWw4SVFSZXN0VmVNUDY1ZGtGTklaOEZwemtvcE1Dd3VGZnd4SG9Bc2FwaGgxeTctUWlmQW0tME0wYjhaaFQtdWQ3dnRLOWVaUVZDRW5IMDdORUM1NHdMZmtjUnNqTmMxZlJkblZUcjBQRWM3a3R3VXlzLWRnQTA1SVkzX2xV0gG-AUFVX3lxTE5yN3hWa0NmR2pLLW55U1BKZThiUHN3Wjk5Y3hMMHdkT1VscExCUjNJYUZ3VVB5Mmtnc3VWc0FZelcySWp5MEZpSFpfejRlT0U2bGJJOE5qODQ2SThCX2djdXcteExSLWcwYU5SYmJzZHVwTl90UHZLZXlkRmthQjhGMUx5ZGotYjJUOUpyaEZHc1AwN3FfeGRuZkhTTllvTHdQakJabGNscm01VDZkb296R1RwM0dydzdINnZwQ0E?oc=5"
-        },
-        {
-          "name": "WSJ",
-          "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony — Live Updates",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUUt2SkIteVZOZmtkUk00d2JsaWp5M1J2NEZhaXBLZnRyTU1tbHphSUdIWG1jT0N1NzZ5VU1WSTEybHM0c2pEbEVOMVBhLVZzYTU1U1RrSUJGMXZfaS0zeXhoemJqaGRrQW5qQnRVYkRfNjhqRmo1UGJWcnNrdlZhSUd1d2czdUk?oc=5"
-        },
-        {
-          "name": "MS NOW",
-          "title": "Trump and Jensen Huang considering joint appearance following week of congressional scrutiny",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sdmxLNkVPdkNRMFF4dGtvQmc1Vm1YbWJFSDRhb3hLa3JhZ1FncnQzSEdyUXVDbWNjQUV3SmFPVFk4N3RZMGNRRUtWSTJBMmJWd3p1M19jQ3RmbU1CTjFxSkZsOUJpdTdzY2NJNlNwYmhpeDlvcVJPdDdfUUlaQQ?oc=5"
-        },
-        {
-          "name": "Washington Post",
-          "title": "Nvidia executive who allegedly had affair with Jensen Huang is on leave",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3p5Yk9YdDNJTmtEUGNPX3EwX21Ec0ZOVzR4THk3cUZReERnNExUcmhBQ0NXdm9CTG5iQ0RGeV9SRWp4ZW9lcTVjNnV2QWFUOU1kNzcxWEFWbk9CbWNjdllUeGYxRU9JWnROa2EzVV9odEl3RldGNTRlb1ZQTG5KRnF3VVlQOXdJb2JWX19CNXhFZ3FaRUxEOXdNWGwza245X2RPY1lpRG4tanpTbGhCZXVkcUdMdmJsSDlGeFFoQQ?oc=5"
-        }
-      ],
-      "llm_rank": 5,
-      "outlets": 7,
-      "score": 0.829
-    },
-    {
       "rank": 4,
-      "category": "분쟁/안보",
+      "category": "정치/외교",
       "region": "유럽",
-      "title": "미국 “우크라이나 전쟁, 타국으로 확전 위험 커져”",
-      "short_title": "확전 경고",
-      "summary": "마코 루비오 미국 국무장관은 브뤼셀에서 열린 나토(NATO) 회의에서 러시아의 우크라이나 전쟁이 나토 영토 등 다른 국가로 확산될 위험이 커지고 있다고 경고했습니다.",
-      "why_it_matters": "확전 우려가 현실화될 경우 북대서양조약기구와 러시아 간의 직접적인 무력 충돌로 이어질 수 있어 국제사회의 안보 불안이 가중되고 있습니다.",
+      "title": "노르웨이 집권당, 노벨평화상 위원장 전격 해임",
+      "short_title": "노벨상 위원장 해임",
+      "summary": "노르웨이 집권 노동당이 예외적인 조치로 요르겐 바트네 프리드네스 노벨평화상 위원장의 재지명을 거부하며 위원장을 교체했습니다. 이 결정으로 위원회의 정치적 독립성과 중립성에 대한 논란이 일고 있습니다.",
+      "why_it_matters": "125년 전통을 가진 노벨평화상의 권위와 정치적 독립성이 흔들릴 수 있다는 국제적 우려를 낳고 있습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Rubio warns Ukraine war risks spreading into other countries",
-          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+          "title": "Norway ousts Nobel Peace Prize chair in rare move",
+          "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "BBC",
-          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
-          "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
+          "link": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
+        },
+        {
+          "name": "NYT",
+          "title": "Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee",
+          "link": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html"
         },
         {
           "name": "Al Jazeera",
-          "title": "Rubio: Russia-Ukraine war could spread across the globe",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Russia’s war against Ukraine could spread across the globe, US warns",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbHBZdVlsWV9DMTZELWZvakdENVZURldDRnh6eUYzaWV3N0M4MG1qMHZDWHRNS1FRSXI2MUtPazJ5RmZxX3JUUTdiS2ZRZEI3MndicmNWRnVSZjVXdkxzbWlYSjRaV2M0WEwzV0QwLU5XMzNoM0FSelh5QWlMc2hxVHRKM0toYjY2dG0xSkRGSzZUQQ?oc=5"
-        },
-        {
-          "name": "Washington Post",
-          "title": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTFFZmI4ZVJtSUxOUXVBcVRDcmdtN182Z0p1dkg0cktVWEctQ2JCUTJVWWM4dmlEOVVyb1N4cVp4eXRJMmExR193aXh5dkJVSGw3NW5HYUdfc1E4UGJxUi1zMjJ4Q0hJbTdfTkVDNmFDWXlsaHZBb05wWlYxR2xTNDZUd1B3dzIxVlY1aFpEcmtrVzVwVU5OX1o5NEpaTFM1TEE2cmRYRWlNMEFHQy16ag?oc=5"
-        },
-        {
-          "name": "DW.com",
-          "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZU9sMVl0YzhWRV9oV00zeF9kX0JKaEY3RGpSM3M1TjNreUMxY0c3ZzkwYl9MQnp5eEo0b0U2MjJBSHRIeS1oX2lJR1pZY2s1MVZaeTRIZHlIV0RRSnBIc2g5dWxWaEJHUDUwdHViX21DUG04SEV4Mm5wMFVfZmVjMkV5Sl80bkhHN2EwQ191b1A0NHBKT1BvQl9kMFJfTlB3b2c?oc=5"
-        }
-      ],
-      "llm_rank": 3,
-      "outlets": 4,
-      "score": 0.754
-    },
-    {
-      "rank": 5,
-      "category": "정치/외교",
-      "region": "동아시아",
-      "title": "김정은, 첫 방중… 시진핑과 북·중 밀착 과시",
-      "short_title": "김정은 방중",
-      "summary": "김정은 북한 국무위원장이 집권 후 첫 중국 국빈 방문을 맞아 시진핑 중국 국가주석과 회담을 갖고 양국 간 협력 강화를 다짐했습니다. 서방 언론들은 중국이 외교적 중재자 역할을 모색하고 있다고 분석했습니다.",
-      "why_it_matters": "미·중 갈등 구도 속에서 북·중 연대가 한층 강화되며 한반도 및 동아시아 정세에 중대한 변수로 작용하고 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "North Korea and China pledged closer ties in Kim's first state visit",
-          "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "By rolling out red carpet for Kim, China is positioning itself as world’s mediator",
-          "link": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
-        },
-        {
-          "name": "NPR",
-          "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
-        },
-        {
-          "name": "Reuters",
-          "title": "Takeaways from North Korean leader Kim's first state visit in China",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTTAyWjhCMjJkYkJVVTR3Skl5d3RSWkRKZ09qRXd6RTlrUWZMWC1XQnNZa2NTaU5Md3F1bU90Q3luaDZkTGExT2pnLXcyUW5nNFo5enVodm9vNnJFVjBTV0xXZHlmaVlOWUo4Qm0zbEhtc2d3ZlJRc2l6Vl83UmRqbkloNXN4UzhSQ3R3Q2YzN1FZUllIbGJqLVBiOGZVbGticEhsRFpGNHptUQ?oc=5"
+          "title": "Norway drops Nobel Peace Prize chair in unprecedented move",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss"
         }
       ],
       "llm_rank": 4,
@@ -352,13 +293,13 @@
       "score": 0.711
     },
     {
-      "rank": 6,
-      "category": "정치/외교",
+      "rank": 5,
+      "category": "분쟁/안보",
       "region": "중동",
-      "title": "아랍에미리트(UAE), 수단 평화 협의체 탈퇴",
-      "short_title": "UAE 수단 탈퇴",
-      "summary": "아랍에미리트(UAE)가 수단 내전 종식을 위한 외교 동맹에서 전격 탈퇴했습니다. 이는 유엔 사무총장 후보직을 둘러싼 영국의 거부권을 해소하기 위한 외교적 행보로 풀이됩니다.",
-      "why_it_matters": "수단 내전 해결을 위한 국제사회의 공조에 차질이 빚어지는 동시에 유엔 차기 수장 선거 구도에도 영향을 미치고 있습니다.",
+      "title": "UAE, 수단 평화 유지 동맹 '쿼드'에서 전격 탈퇴",
+      "short_title": "UAE 수단 동맹 탈퇴",
+      "summary": "아랍에미리트(UAE)가 수단 내전 종식과 휴전을 위한 외교 동맹인 쿼드(Quad)에서 탈퇴했습니다. 이는 유엔 사무총장 후보직을 노리는 전직 외교관의 입지를 다지고 휴전 의지를 보이려는 행보로 풀이됩니다.",
+      "why_it_matters": "중동 국가들의 이해관계가 얽힌 수단 내전의 외교적 해결 구도에 중대한 변화를 가져올 수 있습니다.",
       "sources": [
         {
           "name": "The Guardian",
@@ -374,50 +315,64 @@
           "name": "Reuters",
           "title": "UAE pulls out of Sudan peace group as efforts to end war falter",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 3,
+      "score": 0.589
+    },
+    {
+      "rank": 6,
+      "category": "기후/환경",
+      "region": "글로벌",
+      "title": "역대 최강 엘니뇨 영향으로 지구 평균 기온 또 최고치 경신",
+      "short_title": "지구 기온 최고치",
+      "summary": "역대 최강 수준인 올해 엘니뇨 현상으로 인해 지구 평균 기온이 예상보다 수년 앞서 최고 기록을 경신했습니다. 과학자들은 예상보다 빠르게 찾아온 극한 기후에 우려를 표하고 있습니다.",
+      "why_it_matters": "기후변화 속도가 과학계의 예측을 뛰어넘어 가속화되고 있음을 보여주며 전 지구적 대응의 시급성을 높입니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Record-breaking El Niño pushes global temperatures to new heights",
+          "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Washington Post",
-          "title": "U.N. in turmoil over selection of new secretary general",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN1pTNXhCb2ROdVNEVFdyd1FjY2ljZE1GWkNvcGR0cnJKbnVYMThuZzhvbXNqVlE1OEI3S09WUXVWS01aNkJvUU94S3JyTUFkX3hBWWQ4ODFBVF9GYXhsWWoySm9LQ2JTWEh5MDdmaFVKQXdaeWV4TGFudWZMSGVmVEtiN0xLa3lFTEhvYUdoUzBnNmNCWlp4RTBNTVRmQUxXenFocS0wTW5jTExZ?oc=5"
+          "name": "NYT",
+          "title": "Just How Hot Could It Get?",
+          "link": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html"
+        },
+        {
+          "name": "NPR",
+          "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+          "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
         }
       ],
       "llm_rank": 7,
-      "outlets": 4,
-      "score": 0.583
+      "outlets": 3,
+      "score": 0.503
     },
     {
       "rank": 7,
-      "category": "정치/외교",
-      "region": "유럽",
-      "title": "스페인 산체스 총리, 부패 스캔들 연루 의혹 부인",
-      "short_title": "스페인 총리 의혹",
-      "summary": "스페인 경찰이 정부 부패 수사를 방해하려 한 혐의로 페드로 산체스 총리에 대한 수사를 법원에 요청했습니다. 산체스 총리는 모든 혐의가 완전히 거짓이라고 반박했습니다.",
-      "why_it_matters": "유럽 주요국의 정상이 직접적인 부패 스캔들 의혹에 휘말리며 스페인 정치권에 큰 혼란이 일고 있습니다.",
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "테슬라·스페이스X 연내 합병 추진설에 인수합병 기대감 고조",
+      "short_title": "테슬라·스페이스X 합병",
+      "summary": "테슬라와 스페이스X가 크리스마스 전 합병 발표를 목표로 치열한 협상을 벌이고 있다는 보도가 나왔습니다. 성사될 경우 거대 기업 간의 결합으로 시장에 큰 파장을 불러올 전망입니다.",
+      "why_it_matters": "일론 머스크의 핵심 기업 간 결합은 글로벌 기술 및 금융 시장에 엄청난 경제적·규제적 파급력을 미칠 수 있습니다.",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Pedro Sánchez denies role in alleged plot targeting corruption investigations",
-          "link": "https://www.theguardian.com/world/2026/dec/02/pedro-sanchez-denies-role-in-alleged-plot-targeting-corruption-investigations"
+          "name": "DW",
+          "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
+          "link": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-world-4025-rdf"
         },
         {
-          "name": "NYT",
-          "title": "Spanish Police Ask to Investigate Pedro Sánchez",
-          "link": "https://www.nytimes.com/2026/12/02/world/europe/sanchez-spain-investigation.html"
+          "name": "CNBC",
+          "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+          "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
         },
         {
-          "name": "NYT",
-          "title": "Can You Kill Democracy? Spain’s Government Invites You to Try.",
-          "link": "https://www.nytimes.com/2026/12/02/world/europe/spain-democracy-video-game.html"
-        },
-        {
-          "name": "NYT",
-          "title": "After Spain’s Election, ‘Uncertain Moment’ for Clean Energy Boom",
-          "link": "https://www.nytimes.com/2026/12/02/business/spain-solar-wind-election.html"
-        },
-        {
-          "name": "Tablet Magazine",
-          "title": "Spain’s New Right Ousts Pedro Sánchez From Power",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYk4tMm1EdExwc09sellXY2FjcE9lUUNteU5jV20tSVE4OWRRS0luSmtWYWhaOVRyM2Zhbl8ydno3VXBKVEJNa1d3dXF5ekY2LVN0cEpGMUEzNTlCelR6d3pOUV9CRnNZd2pLQ3oxUU5PR0xGVkQtVUxlcnd3cUxaTHNMT0dEN3BCQ09CMA?oc=5"
+          "name": "Yahoo Finance",
+          "title": "Tesla and SpaceX could merge by Christmas: Report",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVmNMVzE1TkppcFF0T05DVE05R2VTRnFzY2Y5cXYzNkZ6QkdOWUs1cmtuUVV3MmdnTTBIb2NYNTNZaGhyeW5YTGZqQzNaanR1SDBDb3NWSGJiZmlhdjVuLUh3SXJfclNrSE94YWczd1ViQ2pQblZVR3dlaXdqV3VRUXFHNGRBN2dDUGN1UjJCLTZOVGZEak11YnhXVzNzMllRYXZVTkIxQ2h0QS1Y?oc=5"
         }
       ],
       "llm_rank": 6,
@@ -427,36 +382,31 @@
     {
       "rank": 8,
       "category": "정치/외교",
-      "region": "미국",
-      "title": "미 상원, 제프리 엡스타인 관련 추가 문건 공개 법안 만장일치 통과",
-      "short_title": "엡스타인 법안 통과",
-      "summary": "미국 상원이 미성년자 성매매범 제프리 엡스타인과 관련된 미공개 사법부 문건의 투명한 공개를 요구하는 법안을 만장일치로 통과시켰습니다. 법안은 트럼프 대통령의 서명을 앞두고 있습니다.",
-      "why_it_matters": "그동안 은폐되어 온 유력 인사들의 연루 정황이 추가로 수면 위로 드러날지 전 세계적인 이목이 집중되고 있습니다.",
+      "region": "아시아",
+      "title": "인도 의회, 선거구 개편 등 대규모 의회 확장 법안 통과",
+      "short_title": "인도 의회 확장 법안",
+      "summary": "나렌드라 모디 인도 총리의 주도로 수십 년 만에 가장 중요한 선거 개혁으로 꼽히는 의회 확장 및 선거구 개편 법안이 의회를 통과했습니다. 야권과 비판 세력은 여당에 유리한 게리맨더링이라며 반발하고 있습니다.",
+      "why_it_matters": "인도의 정치 지형을 재편하고 향후 권력 구도에 결정적인 영향을 미칠 수 있는 중대 사건입니다.",
       "sources": [
         {
-          "name": "Al Jazeera",
-          "title": "US Congress passes a new Epstein files bill. What would it do?",
-          "link": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss"
+          "name": "BBC",
+          "title": "Modi's bills to dramatically expand parliament cleared by lawmakers",
+          "link": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Al Jazeera",
-          "title": "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-          "link": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss"
-        },
-        {
-          "name": "DW",
-          "title": "US Congress seeks further 'Epstein files' release",
-          "link": "https://www.dw.com/en/us-congress-seeks-further-epstein-files-release/a-80122636?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "CNBC",
-          "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-          "link": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html"
+          "name": "NYT",
+          "title": "Modi Reasserts Grip on Power in India After Months of Struggle",
+          "link": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html"
         },
         {
           "name": "NPR",
-          "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMlZObi1XWXBFbTI0bGNkSHNWOVhLXzItZkY5QkxNbklqLUFkQU92VWJ6MW1pWlhFcnBpdkxrNVdXZkU4SkdBZ3ZKdzhxdUVHX2ZkY0h6VDZqZDU3T29IN05ZTHhrMUkzWnR2U0xodlBLdTlVRGpOR1BGSDdGbzRlVWw2NDJpQjdxbDNacUduZzdkUQ?oc=5"
+          "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
+          "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "India’s electoral overhaul: Will Muslims, marginalised groups lose out?",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTJWME9VWmItcHU5ZkRiN3VDbUMyamxkRVZxRkdVSmt0dmFwbWM5OFpxMm9YbWZxMF9IeUZjTWVDT3pwOGx3X2d4Xzk1VWVUTmRnSktVREVUei1FSFBUWklvTkRaV0hZeEhaZUFGQVFmckhTM0VseENqQmNVX2I0QWh2amNyd2F3X3pCYXNmZnBQVUxLQVJ2U2xkQmMwQ21SN01UenFmbkQweF84b1ZYU0x30gG3AUFVX3lxTE1aRFFWbzBESk93T1NCbEl3eGpHb01PMmh5MTMzd0Y5Z1hPTVB0VHVxellBNmRYSGJiajBDOUFBR3JBQXI5b19Zb2s1RWZEWnhaaGI5VWc1LXpHV1E3VXgxMGhvd0Z4aUxDVUpmY2F1XzhBQWZPRjIzeEVabnZWYlY3X0xaM19kTFlESzAxREgyT3AzM0ZrcHprdTE2MUpwR01GakZKN0J5eGdzVXpZSTNfX3FCUlNiYw?oc=5"
         }
       ],
       "llm_rank": 10,
@@ -465,27 +415,27 @@
     },
     {
       "rank": 9,
-      "category": "사회",
-      "region": "아프리카",
-      "title": "모리타니 해역서 이주민 보트 전복… 수백 명 실종·사망",
-      "short_title": "모리타니 보트 참사",
-      "summary": "세네갈을 출발해 유럽을 향하던 이주민 보트가 모리타니 해상에서 전복되어 수백 명이 숨지거나 실종됐습니다. 아프리카에서 유럽으로 향하는 위험천만한 해상 이주 문제가 다시 도마에 올랐습니다.",
-      "why_it_matters": "지중해와 대서양 일대에서 끊이지 않는 난민 참사의 심각성을 보여주며 인권 및 이민 정책에 대한 경각심을 높이고 있습니다.",
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "가자지구 안정화 위해 2개월 내 국제평화유지군 500명 배치 추진",
+      "short_title": "가자지구 평화유지군",
+      "summary": "미국 등 국제사회가 가자지구의 안보 확립과 비무장화를 위해 이르면 두 달 안에 500명의 다국적 안정화 부대를 라파 등에 파견할 계획입니다. 다만 구체적인 만민 구호나 실효성에 대해서는 우려가 제기됩니다.",
+      "why_it_matters": "장기화된 가자지구 분쟁 이후 국제 사회가 실질적인 통제와 치안 안정을 위해 개입을 본격화하는 신호탄입니다.",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
-          "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "title": "US plans to send 500 international troops to Gaza – with no winter relief for Palestinians",
+          "link": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
         },
         {
-          "name": "NYT",
-          "title": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
-          "link": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html"
+          "name": "Al Jazeera",
+          "title": "Five hundred international troops to deploy to Gaza ‘within two months’",
+          "link": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months?traffic_source=rss"
         },
         {
-          "name": "BBC",
-          "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sc3FjZVM5MEJwMWJsN3lPU1JYQ081cnRnTzFvVEZSV29JSVVYTnVvZDhKMU41NVkzb201aG52NHJjYlR5WVVNVVphU2RXVXFyY2dhNjh2cUs1RDQ?oc=5"
+          "name": "The Times of Israel",
+          "title": "Chief of international Gaza force says 500 troops to deploy to Rafah within 60 days",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUFDUjNPX3JiRlp6NWcyMkk5T1RtZDV3Yk1ya0JGRTM3aGlfUXNJa2h3ZVFIZ3JJSkNrR2t3bGFEY0RWZ2xFUUpTNTZjeEdWaHY4NEdwTHZpOXdSZjFWTzY4bTJ1VXpqUWFNMUQ5RzJRaG9rNHpiWTdhS2RzcVhMMV82UkNhWEV2VEFsY3ZsVTVoUjR4UmhyNXlsX0ZpREpHVHBUelBLMTBLZnFPSnRQSUtTLU_SAboBQVVfeXFMT1dtdnZiRS1ucVB2SjI0eG9WU2pESlRDcEstY2lZbHRBYzlDTDZBdUJINVFqaW1TVU81TDB0N2t4VVd2d3ZRREZQMlhIOHN0Rnd6alhTNTNBNFI5YkQ5MFFPLWlHMnBqM1JhTUpRZF83Vm1qeEwxbWpZQk9RSExUZDdjTzBCVFZfdzQwNklHQUdkNXZLMHh5SEppeHdLaW9oVHp2MmRmQ0ZHQjAyOVJuOHZ0VnM1eXF3QzJB?oc=5"
         }
       ],
       "llm_rank": 8,
@@ -494,48 +444,38 @@
     },
     {
       "rank": 10,
-      "category": "정치/외교",
-      "region": "중동",
-      "title": "이스라엘 내각 교체 임박… 네타냐후 퇴진 가능성",
-      "short_title": "이스라엘 내각 위기",
-      "summary": "가디 아이젠콧 전 참모총장이 베냐민 네타냐후 총리를 배제한 새로운 연립정부 구성 협약을 체결했다고 밝혔습니다. 극초기 정통파 정당들과의 협상 결과에 따라 정권 교체 여부가 결정될 전망입니다.",
-      "why_it_matters": "장기 집권해 온 네타냐후 체제가 흔들리며 중동 정세와 가자지구 정책에 중대한 전환점이 될 수 있습니다.",
+      "category": "사회",
+      "region": "유럽",
+      "title": "바티칸 조사 보고서, 가톨릭 성직자들의 광범위한 수도자 학대 고발",
+      "short_title": "바티칸 성폭력 보고서",
+      "summary": "바티칸 위원회 보고서에 따르면 순명 서약과 재정적 종속성으로 인해 수녀와 수사 등 가톨릭 수도자들이 고위 성직자들로부터 학대에 취약한 상태인 것으로 드러났습니다. 지난해에만 수만 건의 관련 사례가 보고되었습니다.",
+      "why_it_matters": "종교계 내부의 폐쇄적인 구조적 문제와 은폐 관행에 대해 가톨릭 최고 기관이 공식적으로 심각성을 경고했습니다.",
       "sources": [
         {
           "name": "NYT",
-          "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
-          "link": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
+          "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+          "link": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html"
         },
         {
-          "name": "NYT",
-          "title": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
-          "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Two Elderly Israeli Rabbis May Decide if Netanyahu Is Ousted",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSl9GazM0V1BXbWhDQm1TVVBwLTBzam9qRUJZY21mc2hvWHhCVnJhbVpCMVBVU3Jyc2xfTGZUMVQ1R2tyQlcxSjRXNXphNGtvbHU5aDNSMHQ4SVUzQzhqWHJ2QVhrbWJnTkk1aGVTWGFqcUhvQ25kQ3Q5eXl4WXJHUWNKWHpWdDBUbllQZG9KSmtxMFFPaUNFNUNYd1pONEZtZEE3VF93?oc=5"
-        },
-        {
-          "name": "France 24",
-          "title": "'Last-ditch attempt'? Political tensions soar in Israel with Eisenkot poised to oust Netanyahu",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcWh5c1FGbXlISzI0cC03X3BRY1R6dmJKNGM4TUtPaXFTSnZ1eXRwX0txcWxHZUJvSEU1RFNNQ1F0TmNXWC1MNGMwN3g4R0VxX01CanVLUldIXzQtTUhDVTlkZGVUZTZ5WjVHcmEtNl9yZkYxc3hIWlZMTUVQUFBTdkU5ODVYWGQ2RXZNc0RHZ3pQd09iUllzVlhhQ0toVjhFdUkybVAxYURNeGpOUmtaM1p0dUhqUEZ1dzZNbW9WQUFpT1czbFM2VWpFZjYxZDNrRTl1NGVBVQ?oc=5"
+          "name": "Al Jazeera",
+          "title": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+          "link": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss"
         }
       ],
       "llm_rank": 9,
-      "outlets": 1,
-      "score": 0.257
+      "outlets": 2,
+      "score": 0.337
     }
   ],
   "digest": {
     "weekly": {
-      "text": "최근 일주일간 국제사회는 지정학적 갈등과 정권 교체 격랑에 휩싸였다. 러시아의 대규모 공습으로 우크라이나 전황이 격화되는 가운데, 김정은 북한 국무위원장이 중국을 국빈 방문해 시진핑 주석과 회담하며 북중 밀착을 과시했다. 한편 스페인 조기 총선에서 우파 야당이 승리하고 페드로 산체스 총리가 사퇴했으며, 이스라엘에서는 네타냐후 총리를 배제한 새로운 연립정부 구성이 임박하는 등 주요국의 정치 지형이 크게 요동쳤다.",
+      "text": "엔비디아의 젠슨 황 CEO가 미 의회 청문회에 출석해 AI 칩의 대중국 우회 수출 의혹을 추궁받았으며, 러시아가 키이우 등 우크라이나 전역을 향해 대규모 공습을 이어가며 전황이 격화되었습니다. 또한 스페인 총선에서 우파 야당이 승리하고 페드로 산체스 총리가 사퇴한 가운데, 김정은 북한 국무위원장이 중국을 국빈 방문해 시진핑 주석과 회담을 가졌습니다.",
       "days": 7
     },
     "monthly": {
-      "text": "지난 한 달간 세계 경제는 미국의 고물가와 신규 관세 부과 및 엔비디아의 대중국 규제 여파로 큰 혼란을 겪었다. 중동과 우크라이나에서는 에너지 시설 타격과 민간인 피해가 속출하며 전쟁의 참혹함이 가중되었고, 스페인 총선 야권 승리와 필리핀 두테르테 전 대통령의 ICC 재판 출석 등 각국 정치권의 지각변동이 이어졌다. 아울러 김정은 북한 국무위원장의 중국 국빈 방문을 비롯해 세계 금융계의 거물 워런 버핏의 별세 등 외교와 경제계 전반에 걸쳐 역사적 사건들이 집중 발생했다.",
-      "days": 9
+      "text": "미국이 중국과 EU 등 주요 교역국을 상대로 신규 관세를 발표하고 대중국 AI 반도체 규제를 대폭 강화한 가운데, 젠슨 황 엔비디아 CEO의 복귀와 미 의회 청문회 출석이 기술·안보 패권 갈등의 핵심 쟁점으로 부각되었습니다. 중동 지역에서는 이란과 연계된 공방과 예멘 후티 반 거의 도발이 지속되었고, 우크라이나 전선에서는 양측의 에너지 시설 집중 타격과 함께 러시아군의 대규모 공습으로 피해가 커졌습니다. 아시아에서는 김정은 북한 국무위원장의 방중으로 북중 밀착이 두드러졌으며, 스페인 조기 총선에서 우파 연합이 승리하는 등 주요국의 정권 및 정치 지형 재편이 이어졌습니다.",
+      "days": 10
     }
   },
-  "date": "2026-12-03"
+  "date": "2026-12-04"
 }
