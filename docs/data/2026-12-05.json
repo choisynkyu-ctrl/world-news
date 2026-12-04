@@ -1,0 +1,516 @@
+{
+  "headline_of_day": "엔비디아 발 기술주 충격과 미국의 고용 급감, 러시아 핵시설 폭발 등 안보와 경제의 복합적 불안이 세계를 흔들고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "젠슨 황 미 의회 청문회 후폭풍… 엔비디아 분기보고서 연기 및 기술주 급락",
+      "short_title": "엔비디아 청문회 후폭풍",
+      "summary": "엔비디아 젠슨 황 CEO가 대중국 칩 밀수와 스파이 연루 의혹으로 상원 청문회에서 집중 추궁을 받은 뒤, 회사가 증권거래위원회 분기 실적 보고서 제출을 연기한다고 공시했습니다. 도널드 트럼프 대통령은 반도체를 핵심 무기로 규정하며 황 CEO를 감쌌으나, 의회는 하워드 루트닉 상무장관 소환을 예고하는 등 조사를 확대하고 있습니다. 이로 인해 엔비디아와 빅테크 주가가 급락하며 미 증시가 전반적인 약세를 보였습니다.",
+      "why_it_matters": "글로벌 AI 반도체 공급망을 장악한 엔비디아의 안보 리스크가 현실화되면서 세계 기술 시장과 인공지능 산업 전반에 불확실성이 커지고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "The biggest revelations of Jensen Huang's week in Washington",
+          "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
+          "link": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal"
+        },
+        {
+          "name": "NYT",
+          "title": "Stock Market Today: Stocks Drop on Tech Sector Worries",
+          "link": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Congress Isn’t Done With Jensen Huang",
+          "link": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html"
+        },
+        {
+          "name": "NYT",
+          "title": "The Public Interrogation of Jensen Huang",
+          "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Jensen Huang Grilled About Affair With Alice Huang in Senate Testimony",
+          "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-alice-huang-senate-hearing.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Republicans Unleash on Nvidia CEO Jensen Huang, Deepening a Rift With Trump",
+          "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-gop-trump.html"
+        },
+        {
+          "name": "NYT",
+          "title": "A Timeline of Jensen Huang’s Exit and Return as Nvidia CEO",
+          "link": "https://www.nytimes.com/2026/12/03/business/nvidia-ceo-jensen-huang-return-timeline.html"
+        },
+        {
+          "name": "NPR",
+          "title": "Sen. Van Hollen on Nvidia scandal: 'Howard Lutnick is right at the middle of this'",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
+        },
+        {
+          "name": "NPR",
+          "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+          "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nvidia says quarterly earnings filing will be delayed",
+          "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+          "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+          "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+          "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html"
+        },
+        {
+          "name": "Politico",
+          "title": "Trump says it's ‘insulting’ that Senate panel voted to authorize subpoena for Lutnick",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMG96eU5zSEJ3ZVVjNGFWTEt6RnZYajMwc1k3elBqeTFQbTB1ZVEycHhYb1A4U2Z4cWFCRHpmT3RqNHhfZ3VJT1JWQkRSc3NacGNqenNTMlRyTmNoV2pZeldPTHFEU1VTSVFPTzhLWVZtNTBEYXZnLWQzR284bEdpcmtZcmxTQW4wVUk3WU1GQUpFSEJUc2VVdlpNU0RkQ3ZMaF84ZzEyZUcwQWg1V19uejRTZzVjRkYyZzltRXNKbWNzVTVTZXc?oc=5"
+        },
+        {
+          "name": "Ars Technica",
+          "title": "10 times Nvidia’s Jensen Huang looked dumb during Senate hearing",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjVLREJwZVIxTzBWNVRsdFFDTTVLSEk3amE1LVkzVkFsTlRTblhVWUlKUWQyMlF0YUR4c09TU2VmTEo4VGd0MHZCOUduVHlBU3lKa1VsZlZyVERsek1lZFJqR1RramRnUUpMMDJDeHBLWkFCek9XSVMwbXVrcUJxSDY3Vk5GNTNmUzZNNGRuTWszLTR5MGIxNFZLLTVOcEZ2LVNjUEdtclZxZUhV?oc=5"
+        },
+        {
+          "name": "Ars Technica",
+          "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWjVLREJwZVIxTzBWNVRsdFFDTTVLSEk3amE1LVkzVkFsTlRTblhVWUlKUWQyMlF0YUR4c09TU2VmTEo4VGd0MHZCOUduVHlBU3lKa1VsZlZyVERsek1lZFJqR1RramRnUUpMMDJDeHBLWkFCek9XSVMwbXVrcUJxSDY3Vk5GNTNmUzZNNGRuTWszLTR5MGIxNFZLLTVOcEZ2LVNjUEdtclZxZUhV?oc=5"
+        },
+        {
+          "name": "Semafor",
+          "title": "Exclusive: Nvidia likely to delay quarterly filing in midst of CEO Jensen Huang’s DC testimony",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZTlsQktkYzVHSUZfV0huNE8zWFZNMFZJRTN3OEVNNjN5QjBiczhqMkFBQTBldk5XdTJnYVVxVk5nS0ZaM3JlNjQ0TmMzRXQ0VG1OaTczSW9NRF90QXlZU1FmWE9Gdk1weGkxWlRVOE1za3NGaGZRRUNzeElRemhHOFU5NzhQS1pXOUlwVnpmV214dTJ2MGZSWnk3ZDNzY0RHVjdFLUk3NlpRNm1pOXVOd19nb0VpNnhvbHZodFJNNkI3Skk?oc=5"
+        },
+        {
+          "name": "WIRED",
+          "title": "Jensen Huang’s Testimony Was an Embarrassment",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9KQlNOd0ZxS29iRkZ0a3I0aWxKakR0LXBKaktSZFZ2MUpocDFGQ2h4U0FwUzUzX2FXcEZIekJ6VXQ0QkhXanM3Y2I3eGxQNEtUeGcwT1ljcW9WR18yNWxLbF9BSnUxeGg5dmp2V2JoQTBwaHIyOWVrbGQ5cDdxdw?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia stock drops amid renewed AI trade jitters",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVS1UYURrWlR3WjZ6M1hscmstNnJsQ0txYUkxUmFNZUNkelBuT2V5azBlU3BtbFRxR2RPYWtFcVY4Q0d6alQyTXlJLWY4UHJwQWd2eGg2eFY1bEFhVE1DbWppMDRrTHpDSnBEZkZlVE5Ld3pfXzVoaDNUWkZVWTlkYWhxZURNaXdHSXMtV19na0t3c2ozVXR2dzR0QmJiX1VnNHpHNmtDV080Tzd0?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "Nvidia \"core\" partner is part-owned by China, has links to its military",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObVhBVkxBZzhrUFc0WXlQZmhwVUN3VVlHVDBVUVRmMmp1S1o0cUE0azNRcktuNThkQVB6ak9LSUZIVlBYYlNxbW1fdldMTkJfZGZ0NGk5WFBfZE1QOVROX2syWVVhT1hhb3ZtLV9iY3JURkpDVElxOUZWd1Bib1d2dk5BWm5IVXBiTHlMcDBnT25tR2EwNmc?oc=5"
+        },
+        {
+          "name": "Forbes",
+          "title": "Jensen Huang Reportedly Held Security Clearance Granting Access To U.S. Nuclear Secrets Until Recently",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRFR6RVFYSzhZQ19POHJvTW9fbXU5OWNJX2tjaVlsLTdpSThjakRrbjh2dWZUcUNPd3BudkhXd1FSSHg4Sm5CZjdOY3daMVFaaDluY3JSbnFhZFdHSHE1WjNZbGdQZEJFMDdXdmhXVEZGYWR0cnB6cXc3TTMwZG1jTExCWG1xYUgzODdfa0t1WWtUWkp6N1lWd05XOUJVRGp2ZUhWa0pJVGhnSlpNaFVzZlVyd1EtQ0JfcDZLY0FhaFFuSUpXa1ZROEJNUmpCMzFpNVMxVHg1Q2xvWElSdngzTDV0TGFsRHdad3c?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 6,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러시아 사로프 핵무기 연구센터서 폭발 사고… 5명 사망",
+      "short_title": "러 핵 연구센터 폭발",
+      "summary": "러시아 중부 니즈니노보고로드주의 폐쇄 도시 사로프에 위치한 국립 핵 연구시설에서 폭발 사고가 발생해 직원 5명이 사망했습니다. 이 시설은 러시아의 핵심 핵무기 개발 및 연구 기지입니다. 러시아 당국은 화재와 폭발 수습 후 상황이 통제되고 있으며 대중과 환경에 대한 방사능 위험은 없다고 밝혔습니다.",
+      "why_it_matters": "러시아의 전략 핵무기 핵심 시설에서 발생한 치명적 사고는 핵 안전과 국가 간 군사적 긴장에 큰 경각심을 불러일으킵니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Five killed in explosion at Russian nuclear centre, officials say",
+          "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Five killed in fire at Russian nuclear research centre",
+          "link": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+        },
+        {
+          "name": "NYT",
+          "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+          "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+          "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Five staff at Russian nuclear arms research facility killed in unspecified incident",
+          "link": "https://www.cnbc.com/2026/12/04/five-staff-at-russian-nuclear-arms-research-facility-killed-in-unspecified-incident.html"
+        },
+        {
+          "name": "AP",
+          "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 6,
+      "score": 0.914
+    },
+    {
+      "rank": 3,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "미 11월 일자리 6천 개 깜짝 감소… 연준 금리 결정 앞두고 노동시장 냉각",
+      "short_title": "미 11월 고용 쇼크",
+      "summary": "미국의 11월 비농업 일자리가 9만 개 증가할 것이라는 경제학자들의 예상을 뒤엎고 6,000개 깜짝 감소했습니다. 노동력 공급 감소 속에 실업률은 소폭 낮아졌으나 고용 증가세가 급격히 둔화된 것으로 나타났습니다. 다음 주 예정된 연방준비제도의 올해 마지막 금리 결정을 앞두고 경제 연착륙 여부에 대한 시장의 혼란이 커지고 있습니다.",
+      "why_it_matters": "미국 노동시장의 급격한 둔화 신호는 미 연준의 통화정책 궤도와 전 세계 금리 및 금융 시장 흐름에 직접적인 영향을 미칩니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+          "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+          "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+          "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+          "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-report-fed-inflation.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+          "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "US suffers surprise job losses in November, but labor market not unraveling",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5"
+        },
+        {
+          "name": "TheStreet",
+          "title": "The Federal Reserve has a new problem brewing in the bond market",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTQ1NVdRbW13RWg5bklHT1Z1bUJaMGMyaVRXeVQ4SmszdnhlNEJKOUoyd005YV9XS0FsVlZpUDhrei1HV2ZONmFJeUI5ejJ6eUxiajdCN1pLZXdMVWpQMXYza0VndkZIR0c4NnVGbDFVYWJBdjJPNjdzSXZQeFdpU0VZWExzb2hnNnRvc2RVU1Jrb1FQY20zM2dn?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 4,
+      "score": 0.797
+    },
+    {
+      "rank": 4,
+      "category": "경제/금융",
+      "region": "글로벌",
+      "title": "양자컴퓨팅 암호 무력화 공포에 비트코인 5만 달러 붕괴",
+      "short_title": "비트코인 5만달러 붕괴",
+      "summary": "비트코인 가격이 양자컴퓨터와 인공지능이 기존 암호화 체계를 깰 수 있다는 기술적 우려로 인해 2년 만에 최저치인 5만 달러 아래로 폭락했습니다. 미 정보기관과 주요 글로벌 빅테크 기업들이 기관들에 암호화 시스템 업그레이드를 촉구하면서 가상자산 전반에 투매 현상이 발생했습니다. 이번 하락세로 가상자산을 담보로 대출을 받았던 트럼프 미디어 등 관련 기업들에도 연쇄 금융 리스크가 번지고 있습니다.",
+      "why_it_matters": "블록체인의 근간인 암호화 체계가 AI와 양자 기술에 의해 위협받으면서 가상자산 생태계의 기술적 신뢰성과 시장 안정성이 시험대에 올랐습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Bitcoin hits two-year low over AI encryption fears",
+          "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Bitcoin Plunges on Fears of A.I. Attacks on Foundations of Encryption",
+          "link": "https://www.nytimes.com/2026/12/03/business/bitcoin-price-crypto-stocks-crash.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Bitcoin faces a race against time to prepare for quantum threat",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+          "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
+        },
+        {
+          "name": "Fox Business",
+          "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbDdHTERWZmlFbFgwMUV5bE5YR2ltdDE0MHFQYXVGZTlYaUFCSTNpbnB5SWc1MmtvTFBxTFZGRVM0NTZQd3cteU53OE5DWFN2czZ4TlpWRlRvVnAtbFpvallKVlptWEVlbm16S0VhNkJaZnlheDB5Z2xGUnBWNWVuSHptRmpLV2hqNkRLVXJObmRpTFJCa1JJTWd1eUZPdnNZVGFybjAwNDMzejJ3U3FrX0RCZlXSAboBQVVfeXFMUGZZX3N2Q2pPZDYxaUNwckxNdEdOQ2JEOVAtQUJYTmQtZ0pXRzRUUkpQNmdld0lEZGNmaFA0SzNETzRScFUzeHcwT19lYTlWNjVaVjd2QkwxQnVZbjRPWDAwZFZEWlZSMUJ0cWtSMzRoZUxXLXpWNEJ3QW9CRkVfWGxLN2U1OHZRMXk5S0RENndRM1lKR1FPRURITE1RVkh6NEJMTjdLQWFTZEhtd3h4RjYzUmFjRXNNeVZB?oc=5"
+        },
+        {
+          "name": "Decrypt",
+          "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What's Next?",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ3JTZXY5WHFLR0xGTXdXeHJQeWg1ZjlpVEs3alg2eFozZkZMaG5pQkdJQ2dLYml3VWNTa0dCUjdyQ3VnYnk2Snd0NG41cHc5b2ZNUlI2eDNTREVVckloTDZ4ZEF1NDl0Q3JuUTlna0tJR09uTmpVRWFKcjEyNjkxX1Q0dzdjTUMxa1BQSWNn?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 3,
+      "score": 0.631
+    },
+    {
+      "rank": 5,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "이스라엘 아이젠코트, 네타냐후 축출 위한 연립정부 구성 막판 협상",
+      "short_title": "이스라엘 정권교체 임박",
+      "summary": "베냐민 네타냐후 총리를 몰아내려는 이스라엘 군 참모총장 출신 가디 아이젠코트 야샤르당 대표가 연정 구성 마감 시한을 앞두고 대통령을 면담했습니다. 아이젠코트는 아랍계 및 초정통파 유대교 정당들과 합의를 모색하며 극적인 연립정부 출범을 추진하고 있습니다. 정당 내부 반발 등 난관 속에서도 다음 주 내 새 정부 구성을 공언하며 네타냐후의 장기 집권 종식을 시도하고 있습니다.",
+      "why_it_matters": "네타냐후 총리의 퇴진 여부는 가자지구 전쟁의 향방과 중동 전체의 안보 구도 재편을 가를 중대 전환점입니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Israel’s Eisenkot races to form government before Sunday deadline",
+          "link": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
+          "link": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+          "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
+        },
+        {
+          "name": "France 24",
+          "title": "Eisenkot promises new Israel government next week, rejecting Netanyahu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUTVPZUIxbk5tX1pBcGZDei1mOHVzeEc4MmxnOHgyNEhVcUtnQUJFb1h0dFBMMUNURFpQb2l3NmVfRndwcGVkSHBWSC04b1I5Njg0OWg5bUpzeTNSUmtLNlAtNnZveFE5SXFNMnJpMnJUVHZZTjJNcVMyUlZpWmtJdEdVdkdneTVEalo2TjhvSC1xQ1lwYkNTdS1TWDAzYXJKLUc3UFduRUpVWkx1NkJTekxfXzBfY3M?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 3,
+      "score": 0.589
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "트럼프 전 안보보좌관 존 볼턴, 기밀 반출 혐의로 징역 6개월 선고",
+      "short_title": "존 볼턴 징역 6개월",
+      "summary": "도널드 트럼프 1기 행정부에서 백악관 국가안보보좌관을 지낸 존 볼턴이 기밀 정보 오취급 혐의로 징역 6개월 실형을 선고받았습니다. 볼턴 전 보좌관은 최고위급 브리핑과 회담 내용이 포함된 일기를 가족과 공유한 혐의에 대해 유죄를 인정했습니다. 트럼프의 대표적 비판자로 돌아섰던 전직 최고위 안보 관리가 실형을 받게 되면서 미 정가에 큰 파장이 일고 있습니다.",
+      "why_it_matters": "미국 최고위 국가안보 책임자가 기밀 유출로 실형을 복역하게 되면서 국가 안보 관리 및 사법 체계의 엄격성이 부각되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+          "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+          "link": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSWVGTTZ3Q3puQXQzWWFVTms3UTJ4bnh6VVlMRGRpSC0xODZnT1RRRTZIRGs0Ykx6R1NqS3A3RlJZLXoxMTVoeTlOR3NwNHR3MHVnZHFCYUdsRjhFSFhrR1hhdzhyYm9CcVFIMnlkTGRqSmd4SmdEbDBuWkJfZXFnR3FjRE1zZzhLM0NIUGVpQm5FUnJUUENOcg?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 3,
+      "score": 0.546
+    },
+    {
+      "rank": 7,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "후티 반군 사우디 기지 공습… 훈련 참가 시리아 해군사령관 등 사망",
+      "short_title": "후티 공습에 시리아 장성 사망",
+      "summary": "예멘 후티 반군이 사우디아라비아 기지 두 곳을 타격했다고 주장한 가운데, 사우디에서 군사 훈련 중이던 시리아 해군사령관과 장교 3명이 사망했습니다. 시리아는 예멘 후티 반군과의 전쟁에서 사우디를 지원하기 위해 파병을 검토하던 중이었습니다. 후티 반군의 잇따른 공격으로 사우디는 석유 및 금융 인프라 타격과 경제적 위축에 직면해 있습니다.",
+      "why_it_matters": "후티 반군의 타격 범위가 확대되고 시리아 군 지휘부까지 희생되면서 중동 분쟁이 여러 국가가 얽힌 다국적 대결로 확산될 위험이 커졌습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
+          "link": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+          "link": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+          "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
+        },
+        {
+          "name": "NPR",
+          "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand after recent strikes",
+          "link": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 3,
+      "score": 0.503
+    },
+    {
+      "rank": 8,
+      "category": "정치/외교",
+      "region": "중남미",
+      "title": "베네수엘라 대선 승리자 곤살레스, 2년 망명 끝 전격 귀국",
+      "short_title": "곤살레스 베네수엘라 귀국",
+      "summary": "2024년 베네수엘라 대선에서 승리한 것으로 국제사회의 인정을 받는 야권 후보 에드문도 곤살레스가 체포를 피해 스페인으로 망명한 지 2년여 만에 귀국했습니다. 이는 앞서 귀국한 야권 핵심 지도자 마리아 코리나 마차도의 뒤를 이은 행보입니다. 니콜라스 마두로 정권의 탄압에 맞서 야권 수뇌부가 국내로 복귀함에 따라 베네수엘라 정국에 긴장감이 고조되고 있습니다.",
+      "why_it_matters": "마두로 정권의 정통성 위기 속에 망명 야권 지도자가 복귀하면서 베네수엘라의 민주화 갈등과 대미 외교 관계에 중대한 변화가 예상됩니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Venezuela opposition figure Edmundo González returns from exile after escaping Maduro crackdown",
+          "link": "https://www.theguardian.com/world/2026/dec/04/edmundo-gonzalez-returns-exile-venezuela"
+        },
+        {
+          "name": "NYT",
+          "title": "Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Returns Home",
+          "link": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html"
+        },
+        {
+          "name": "NPR",
+          "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+          "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 3,
+      "score": 0.46
+    },
+    {
+      "rank": 9,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "러 유포 '영·프 정상 칼리닌그라드 봉쇄 통화록' 파문… 서방 \"조작\" 반발",
+      "short_title": "영·프, 러 허위정보 규탄",
+      "summary": "러시아 국영 매체가 프랑스 마크롱 대통령과 영국 번햄 총리가 러시아 역외 영토 칼리닌그라드 봉쇄를 모의했다는 가짜 통화 녹취록을 공개하며 핵 보복 위협을 가했습니다. 영국과 프랑스 양국 정부는 조작된 허위 통화록이라며 러시아의 저열한 가짜뉴스 공작이라고 강력 규탄했습니다. 서방 분석가들은 러시아가 우크라이나 평화 협상에서 유럽 국가들을 배제하기 위해 의도적인 공작을 벌이고 있다고 지적했습니다.",
+      "why_it_matters": "러시아가 나토 회원국과의 영토 마찰을 조작해 핵위협 수위를 끌어올리면서 유럽 동부 국경의 군사적 우발 충돌 위험이 심화되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+          "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
+          "link": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+        },
+        {
+          "name": "NYT",
+          "title": "Kremlin Seizes on Implausible ‘Transcript’ to Block Europe From Ukraine Talks",
+          "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
+          "link": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+          "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html"
+        },
+        {
+          "name": "Meduza",
+          "title": "A fake transcript had Macron and Burnham plotting to blockade Kaliningrad and Crimea. Now Russian state TV is threatening France and Britain with nuclear annihilation.",
+          "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOM3RFMDRwRWZDRmJpRDJfZFc0amFxREp1djVvYU05WjFXYVk0NGdjQnVJeVpfajJPVUFBbEZlSUUyUXl6endUaC1SMm14a09YZnVJTGtfWVA4cWJDamRXM1hTNkQybmstNEZwM21JWWNONld0OFFFV1NvM2lXN1prT05YNy13TFFRQTQ4MzBpRnBTMUxtV3BBYWgtNzVyeVk5R1pTdXZKOHBEM1JOakYzcE5DMk9HY2I5OFhUc0V0WmJjTVREaEVFZDVuU0R3S2JnQVVzMDY3RmZQTW9hd1hNbTQ0NGk2YUVSa21QckZzNy1vUTlFdVZmR1A3U1VkTlA1UUhubzByUUY2Yzk3QXhaOTJFY3B1cmMzZnpPNjl3aFc4bFo0c0gzcVR3WTdaQdIBswJBVV95cUxNa1A5SmthNmtGYzNrQV9oRG5rb0hSY2tKUUZXX2FQb2FYaW1nTHBENDI0OFBPYU9JVnVWZ2RKMjRvQ0E5N0VYcHVuUW13a3U4Q1IxWUFDcnVpaDh2ZlFuR2pJY2xfWWJtWEdjMzM4cVpMVVc1dDJsTkhOZUcwdHpYUERRZlJlWlJEdk1YV2sxV3lka1VEQThyY3NvUEJsZVJNcnctMUpGMWc1bTliOTlwb1dSdXM0UklnQ3QxMDlRYmdST2Q1ZFNnXzQ3OS01QmVIRVU5X1YtampVUmVpMVhSaDc4UmZUSVdDT09KTjV3dXRIYnBib2pyNHdkcldHMW5pYnROdU0wWGRlakdzOWtwcG5JZUVyQ0dxaGJOMnJtSWNVVHNsemJnMTMyX0ZBVUlDOVlj?oc=5"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 4,
+      "score": 0.454
+    },
+    {
+      "rank": 10,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러시아, 키이우 오페라극장·쇼핑몰 폭격… 흑해 곡물 수출도 위기",
+      "short_title": "러, 키이우 도심 맹폭격",
+      "summary": "러시아군이 우크라이나 수도 키이우의 오페라 극장과 대형 쇼핑몰 등에 대규모 드론 및 미사일 공격을 퍼부어 민간인 다수가 사망했습니다. 우크라이나의 방공망이 밀려드는 공습에 한계를 드러내며 도시 곳곳이 파괴되었습니다. 한편 흑해에서는 상선에 대한 지속적인 공격으로 인해 올해 양국의 풍작에도 불구하고 세계 식량 수출이 마비되고 있습니다.",
+      "why_it_matters": "우크라이나 도심에 대한 무차별 타격과 함께 세계 주요 곡창지대인 흑해 해상 항로가 막히면서 전 세계 식량 안보에 비상이 걸렸습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
+          "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+          "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html"
+        },
+        {
+          "name": "AP",
+          "title": "Russia strikes a mall and other sites across Ukraine, killing 5 civilians, officials say",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSFE0YzdIaHFjek4xU2NPc3pKNG0xNmRCRzZEUm1LU1hwaEJFMGg2VjlyQTFfMGlVVndkLWFGT3JHZEJzaFdwSEhQR0FVb05IaFJ3aUxOa08yZmNtNlI0cnBKUnpQaXFsNVVSbXNwTlkwR2RPQU1Kcm9TdUtHM3BxTlFXZlV2dVYxak5OOXhJdFFuU3gwd3JldmljSQ?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 3,
+      "score": 0.417
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "text": "엔비디아 젠슨 황 최고경영자가 대중국 반도체 유출 의혹으로 미 의회 청문회에 서면서 기술주와 금융시장이 큰 충격을 받았고, 러시아는 우크라이나 키이우의 민간 및 문화 시설을 연일 공습하며 군사적 긴장을 끌어올렸습니다. 한편 스페인 조기 총선에서 우파가 승리해 산체스 총리가 사퇴하고 이스라엘에서는 네타냐후 총리 축출을 위한 연정 협상이 급물살을 탔으며, 김정은 북한 국무위원장의 방중으로 북·중 관계가 한층 밀착되었습니다.",
+      "days": 7
+    },
+    "monthly": {
+      "text": "미국의 주요 교역국 상대 신규 관세 발표와 대중국 인공지능 반도체 통제 강화 속에, 엔비디아 젠슨 황 CEO 복귀와 의회 청문회 출석 등 미·중 기술 패권을 둘러싼 긴장이 시장 전반을 뒤흔들었습니다. 러시아-우크라이나 전쟁의 키이우 맹폭 및 확전 우려와 예멘 후티 반군의 사우디 공격 등 분쟁이 지속되었으며, 스페인의 정권 교체 국면과 이스라엘의 연정 위기, 북·중 정상회담 등 국제 정치 지형도 요동쳤습니다.",
+      "days": 11
+    }
+  },
+  "date": "2026-12-05"
+}
