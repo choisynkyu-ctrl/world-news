@@ -1,0 +1,471 @@
+{
+  "headline_of_day": "이스라엘 정권 교체 임박과 AI발 인터넷 암호화 보안 위협 속에서 글로벌 금융·안보 지형이 크게 요동치고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "아이젠코트, 새 연정 구성 선언…네타냐후 실각 위기",
+      "short_title": "이스라엘 연정 수립",
+      "summary": "이스라엘 중도 야당 지도자인 가디 아이젠코트가 새 비상정부를 구성했다고 발표하며 베냐민 네타냐후 총리의 장기 집권을 끝낼 길을 열었습니다. 의회 신임 투표를 통과하면 아이젠코트가 제15대 총리로 취임하게 되며, 아랍계 정당의 외부 지원 여부 등이 주요 쟁점으로 떠올랐습니다. 네타냐후는 부패 혐의 재판과 국제형사재판소 체포영장 속에서 정치 경력 최대 위기를 맞았습니다.",
+      "why_it_matters": "30년 넘게 이스라엘 정치를 지배해 온 네타냐후 체제가 흔들리면서 중동 정세와 가자지구 종전 협상에 중대한 전환점이 마련될 수 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Israel’s Eisenkot announces formation of new government to oust Netanyahu – latest updates",
+          "link": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+          "link": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us"
+        },
+        {
+          "name": "The Guardian",
+          "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career?",
+          "link": "https://www.theguardian.com/world/2026/dec/06/benjamin-netanyahu-israel-politics"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Israel’s Eisenkot announces he can form government and oust Netanyahu",
+          "link": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+        },
+        {
+          "name": "NYT",
+          "title": "Live Updates: Gadi Eisenkot Says He Is Ready to Form Government in Israel",
+          "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot still has work to do before he can become prime minister.",
+          "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/eisenkot-still-has-work-to-do-before-he-can-become-prime-minister"
+        },
+        {
+          "name": "NYT",
+          "title": "Here are 5 things to know about Gadi Eisenkot.",
+          "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot"
+        },
+        {
+          "name": "NYT",
+          "title": "Here’s the latest.",
+          "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest"
+        },
+        {
+          "name": "NYT",
+          "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Eisenkot announces new government in Israel",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+          "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Jerusalem Daily: Eisenkot poised to announce government",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+        },
+        {
+          "name": "CNBC",
+          "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+          "link": "https://www.cnbc.com/2026/12/06/israels-eisenkot-says-he-has-formed-a-new-government-for-parliament-approval.html"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 5,
+      "score": 0.92
+    },
+    {
+      "rank": 2,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "젠슨 황 청문회 후폭풍…엔비디아 보고서 지연에 시장 불안",
+      "short_title": "엔비디아 의회 후폭풍",
+      "summary": "엔비디아 젠슨 황 CEO의 대중국 칩 수출 관련 의회 청문회 이후 미 정치권의 조사 압박이 거세지고 있습니다. 법무장관은 엔비디아의 범죄 혐의 증거는 없다고 밝혔으나 의회는 추가 소환장 발부를 검토 중입니다. 분기보고서(10-Q) 제출까지 지연되면서 황 CEO의 증언과 공식 회계 일치 여부에 대한 투자자들의 불안이 커지고 있습니다.",
+      "why_it_matters": "인공지능 대장주인 엔비디아를 둘러싼 미 정가의 통상·안보 규제 리스크가 글로벌 반도체 공급망과 증시 전체에 직격탄을 날리고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+          "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+          "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+          "link": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+        },
+        {
+          "name": "NYT",
+          "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaXNhUHFzcXJrSk02UGpwcEhzcEN4Z3VhRl93U01QQzc5TGFyRVVTUTlySWJwSk5XdnhyZUJqWmtaTnd3TjI3TmZNTVRfcFY0QTVLNVVNWGI5cW9FY1NYdWluWGNNREVmMHZaXzEyUVhCckhvMjZmSkhRaHF3d3NPNVZFb3oxczZLbjZaaVktTmNLWlpXWWxaMVV4bW9fV012VFB1bGUtampDSzJMVEc0WktPdDJSN2hIX2VEUkZDUkZBZw?oc=5"
+        },
+        {
+          "name": "The Hill",
+          "title": "Kennedy accuses Commerce of ‘leaking like sieve’, floats handing export control to Bessent, Rubio",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeEdqLUpKX2t3aUZ6VWNqelUwVWdFUnJUQUY3R1lYSjkwV05nMVAtMzBzbjVyNk9zdEZEUTNWOUdEOTE2MklOc0x4eXlXamVtR3B0dXp5QTRQZUc3ZEtReWJfUFhRZVg1aGlxeWk5TFFRNmh0Z2pRQUhNR1BzTmtlUGhiQjEtMDA10gGOAUFVX3lxTE02ZHhSallNMXExYjBIRDU0SF9LM0xROEd1dlRicW9tdHViTlpibndscHdDRGhfSzJXNmtSaXlJZnlJWW45NFBfanF6YjNxRTZTNHhMbGk3bDM5UDhpbDAxWXlBYnphZk9rT3NTRUpZTlpQOC1wdzdSYndUX1FldEJIRjltVk1GUEo5d3d5eHc?oc=5"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Nvidia CEO Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPenEtNEtDQUZEQlZKdUlKZ0ROTWJBcko3cEI0cnZKb2FSOUNVNnBQNlZwaWhfcVpnQWxCcC1rdU1Odm5wVF9BN05zSXBmb1BJVjdRa0JNZmlwQUFDYXVjWmxydC0xY0I5RnpGeFE3VDNLQ2ZnV2J5Q2MwVmNUb0JmckZpaVQ4NlVkcTN3UzZvOG5ld9IBlwFBVV95cUxQZUdkS1FEWjUtOWtOZXlhZkZ2S001RnBUNFpINVlsc0hYZnpLd2dKRndEREVFd0lVM09WOUYwMjZVNW5pb3lPNUxLSHdQbEk5Y1JST1RTZVAxMTdJYmZJeFk3QXItbnBSZm9ITVFKMGw3bUgwY2hTVzVISHZucHhqeF9odklTTWNZb1JNQ1diUU1MM2JMeXQw?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "Attorney General Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered pardon",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTQktIbmRHb3JlN3B6c200UjE3ZTNMTmdVTmhMMkpNM0FxenlZWUtTSmdVV2dGNFZObGh5ZWtYS1ZWdjRUM2Z0Rm9YQTVDMmsyOGRsLVJsVmlGR3NwVHFYX052NHBCOVlUV3VKLVhaUjE4M1lzY0lF?oc=5"
+        },
+        {
+          "name": "Gizmodo",
+          "title": "Nvidia's Late 10-Q Filing With SEC Worries Investors",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN0dfdWZrOUgtZDlLWEZPNGJpUVlJZmZuOHNhTGJ6ZVZMdmNYSGl5NV9vM1FVS01wTXNyNHloZTVoMy1kRDFUb3VGdnRNN2xWM1pwaWtILW9DOFIwWElneTR1eDNUVEF2VGRCOGhWM05GejkxNjJLeVY1aENrZ28wOTR6ak40X1JKWW9zVm9CbkZrODFIcEZ0WVdEMU8zMi1LRFBqSnBQVFY?oc=5"
+        },
+        {
+          "name": "HuffPost UK",
+          "title": "Trump Snaps At One Of His Favourite Press Targets In Bizarre Exchange",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNzFVeUVGQTJadHpkRkE5SGIxcnh3Ql9yOWV2V2VONUIycjA4dUxoR08zZWdrbzVYTng0VmVXWVRuR1M5cF9BLUc1WTd1d0o0Ykl4YXJLaXQyc3VqeVJ4LXFxOGVOWHY4R01XOGtoOGFVRUw0ajQ5eGRJYjdmaW1fdXZaYS1mSGFZajlHMU4yLVMyR0c3TWd1SHBiX0h0eGVJUWc?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ2wzd3ZPNk56NmFwSHpCQ2VFaDN3cmRaa2E3YURmYmJ0Z2xYN016dTdWQ1BUa2lLZ0UtUGViTnBydFNyU2FsNUd0cmd4bTNGQ2J6R1FpSk1GcWctV2dnVmZpdzlBOWRYNmozZ0FyZEU0R0lIN0FBN2ZQNjFNaWdwMFFlcFh5RkdUSkpkYkdTdWcwdnZNR3JaZzhkaDJnQ0czdGJpMmFrZWVvUlJBaXNRMTZsSTc0dXJfUkQ0R2w1ZzQwLUt4ZUMyWlNscGF2UQ?oc=5"
+        },
+        {
+          "name": "Politico",
+          "title": "Elizabeth Warren’s Nvidia moment rattles Washington, Wall Street",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckQwNzFXRnBtQlZKOXhsRi1QOVZKV2RVbXVRcGVwNmVyb09hYnhFSHVDbkpmeW5sZ0hjOU9Pdmx4aEpseDRfWjdpUE5ueHdJSDcwSmtfdzhqRGdzUHN2Y2hmVlk2c2g4S1hOQjctLUlfSTBoejI5bDB5ZS00N2VRR0ZNaHdFVmVlVEMzUkdfbmV1NnN0eDJpbF81a2Z3Umt2dGxvOU9Qa0JqV1o5QmMwdlNB?oc=5"
+        },
+        {
+          "name": "Politico",
+          "title": "Bill clamping down on chipmaking equipment could slip to next year, senator says",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX0piTzd1NGFSdzhCYzhSeUJxZTJYRC1kakM2b2hnZ3NPY1RPUlNMSGozdC1GNDVyU3hjX2VqODlGcDlyeTFjRUJUbVE4ZXFyejd3LW9UMkpYaVBwYm40RXFVSDZybG9EeDFsMzdmbUlDOWhYdllGRWcyS0JPbWlJME9MQkVkTlVXb19jaXZXN1JIQUFxWUxfZy11NWVZUGZPT19NME53R0xjVXFFalo0UmhtWHZyTTlaT3oxSzVZb3Z0LXc?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 5,
+      "score": 0.834
+    },
+    {
+      "rank": 3,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "오픈AI·앤스로픽, AI 암호 균열 확인…NSA 규제 검토",
+      "short_title": "AI 암호해독 파장",
+      "summary": "오픈AI와 앤스로픽이 미출시 AI 모델을 시험하던 중 인터넷을 보호하는 기존 암호 체계에서 취약점을 발견했다고 각각 밝혔습니다. 이에 미 국가안보국(NSA)은 AI 기반 암호화 연구에 대한 제한 조치를 검토 중이며 양자내성암호로의 전환을 촉구했습니다. 암호화 붕괴 공포가 확산하면서 비트코인이 급락하고 변동성 지수가 사상 최고치를 기록하는 등 금융시장에도 충격이 이어졌습니다.",
+      "why_it_matters": "인터넷 인프라와 글로벌 금융 시스템을 지탱하는 기존 암호 체계가 AI로 무력화될 수 있다는 우려가 현실화되며 디지털 안보 패러다임이 시험대에 올랐습니다.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+          "link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5"
+        },
+        {
+          "name": "CoinDesk",
+          "title": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5"
+        },
+        {
+          "name": "The Hacker News",
+          "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTUMxR1FiemVYRzl6UXZhcy0zT3JzaGtWUUowN19SX25xRjhrVzh4TWJOT0hRYk1FTzdxN1JFZGROdmlPZ2REQk5mNWFYZ1pRempycXM4TTFDOVpRdUJDWUdoWU9INHJGRk9CZUE1TlJGUXloeWhjaTM3cFJ4SG9sX3d2NA?oc=5"
+        },
+        {
+          "name": "TheStreet",
+          "title": "OpenAI revelation rattles Wall Street",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZDZrc1Qwa2U1aDUwdG1QV1IxMlBiVDQ1M3VwVG5xU0oxZmdteHNwUnNUYU1UMkZtTU0zZU5MYmlsaGFqM2xYRWZXQXg2ckY0VVhlbXZ5VXBwRVJSZTJUaE5BUlY3WUtmTmllZ1ZmeDRBZ0M3b2U1U0x6RFVmLUJ1OHh1QUplZ2M?oc=5"
+        },
+        {
+          "name": "Axios",
+          "title": "Exclusive: The NSA's secret scramble to slow down AI",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtZ1lxN3EtTTBwVjRiN0FFRWNyT0w4R3NaYmdONXJ4My1QMzZGT3lHWUVmQUZQU3dSVWk4QlB4SmIzZjNuc1RzWXAtTi0tb3N0NVFLX0xjQmJqSFpuNmpaTHV6cmZtRTYtWC1ndWp6eVRnSGhwOFE?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 3,
+      "score": 0.717
+    },
+    {
+      "rank": 4,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "뉴욕증권거래소·나스닥, '주 5일 하루 23시간' 거래 시작",
+      "short_title": "뉴욕증시 23시간 거래",
+      "summary": "뉴욕증권거래소(NYSE)와 나스닥이 주 5일 동안 하루 23시간 주식을 사고팔 수 있는 야간 거래 세션을 본격 개시했습니다. 유동성 확보 경쟁이 치열해진 가운데 전통적인 개장·폐장 체제를 넘어 연중무휴 연속 거래 시장에 한 걸음 더 다가서게 되었습니다. 글로벌 투자자들은 장 마감 후 나오는 주요 뉴스나 지정학적 사건에 실시간으로 대응할 수 있게 되었습니다.",
+      "why_it_matters": "세계 최대 자본시장이 상시 거래 체제로 전환됨에 따라 한국을 포함한 글로벌 개인·기관 투자자들의 거래 방식과 자금 흐름이 근본적으로 재편됩니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+          "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+          "link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Wall Street’s opening bell sounds a different tune as 23 hours-a-day trading begins",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ21DdHhLTi0wQWp3ajU0OWZPSlMyQ2tZVjQwbERzQU5XYmJaRk9vU2hjMjhqOFhYYXlBX1VxQk1BZTRubTMwempwcjF5eHR2aEhTREJOZkhRSlRFamc1bEx0cjVmVXdGZk5la3dvcTYxRG1mNHpUenNsQXZqMHZoZUJnSmgzQkY0bjg0?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 3,
+      "score": 0.631
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "예멘 후티 반군, 사우디 수도 리야드 고층 빌딩 드론 공격",
+      "short_title": "후티, 사우디 수도 타격",
+      "summary": "예멘의 친이란 후티 반군이 사우디아라비아 수도 리야드의 상징적 고층 건물인 알파이사리아 타워를 드론으로 타격했습니다. 인명 피해는 보고되지 않았으나, 후티 반군이 국영 석유기업 아람코 본사 등을 표적으로 지목한 직후 발생한 공격입니다. 잇따른 피격으로 사우디 경제와 탈석유 다각화 계획이 심각한 위협을 받고 있습니다.",
+      "why_it_matters": "중동 전쟁의 전선이 걸프만 핵심 산유국의 심장부로 확장되면서 국제 유가와 에너지 안보의 불안정성이 극대화되고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
+          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
+          "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "link": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        },
+        {
+          "name": "CNBC",
+          "title": "A skyscraper in Saudi Arabia’s capital is hit by Iran-backed Houthis as regional tensions rise",
+          "link": "https://www.cnbc.com/2026/12/06/drone-strikes-riyadh-faisaliah-tower.html"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 4,
+      "score": 0.626
+    },
+    {
+      "rank": 6,
+      "category": "분쟁/안보",
+      "region": "동아시아",
+      "title": "파키스탄 광산에 무장세력 테러…외국인 등 인질 8명 살해",
+      "short_title": "파키스탄 광산 테러",
+      "summary": "파키스탄 발루치스탄주 레코딕 구리·금 광산 프로젝트 캠프에 대규모 차량 폭탄을 동원한 무장 괴한들의 습격이 발생했습니다. 반군들은 약 20여 명을 인질로 잡았으며 호주인과 남아공인 2명을 포함한 인질 8명을 살해했습니다. 캐나다 광산기업 배릭골드는 참사 직후 프로젝트 운영을 전면 중단했습니다.",
+      "why_it_matters": "글로벌 공급망의 핵심 광물 개발 현장이 테러 위험에 직면하면서 자원 안보 및 현지 진출 외국 기업의 안전 우려가 급증하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+          "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+        },
+        {
+          "name": "DW",
+          "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+          "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 5,
+      "score": 0.577
+    },
+    {
+      "rank": 7,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "CIA 국장 \"푸틴, 겨울 지나기 전엔 종전 협상 안 나설 것\"",
+      "short_title": "CIA 푸틴 종전전망",
+      "summary": "존 랫클리프 미국 중앙정보국(CIA) 국장은 블라디미르 푸틴 러시아 대통령이 최소한 내년 봄 이전에는 우크라이나전 평화 협상을 고려하지 않을 것이라고 밝혔습니다. 푸틴은 이번 겨울 동안 키이우 등 주요 도시에 대규모 공습을 가해 우크라이나의 민간 사기와 경제를 무너뜨릴 계획을 세우고 있습니다. 유럽연합(EU)은 러시아의 최근 무차별 도시 공격이 전쟁범죄에 해당할 수 있다고 강력히 경고했습니다.",
+      "why_it_matters": "러시아가 겨울철 기간 기반시설 파괴를 통한 장기전을 고수하면서 동유럽의 안보 위기와 인도주의적 참상이 한층 심화될 전망입니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "link": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+        },
+        {
+          "name": "NYT",
+          "title": "Breaking Ukraine’s Will",
+          "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html"
+        },
+        {
+          "name": "CNN",
+          "title": "Putin misled about battlefield situation, says CIA director",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9wdkluZ0VtTlVyT3RSZ280aXFZWUpZQTZHMElCMDBQRlgxYjhRZkdPUVF3R1I1OTFsSDFNS0c5UmxjS2laSU14TWN0aHVyRU4xVG1RQld2VnIwb1hDN0p1VE8ySXVXTFJYbHpTM0FaaWdtOUt4M3AyVV9tY191UQ?oc=5"
+        },
+        {
+          "name": "DW.com",
+          "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT0l4TFFqTUxSYUZjVUpqdXlyaVBTYTQ0ZUFLaU9Ub1FtWVpvUGNWSkVEUEQ1a2ozZzNwV2QxSlJIZXhhZ0hCT2JkZ2J5Q2NQRzBLNnk5M2wyWlJLaHdJd2FWSHcxVXZfTHNLQTBRYUg2aWI0UDFRWERXMVJ6aG1kOWRnWGxDNEp2TDY1M0lwbnpwb2FDRDhjWkRSSDFLaVQ0Zk5tY0h3?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 2,
+      "score": 0.509
+    },
+    {
+      "rank": 8,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이스라엘군 공습으로 하마스 군사조직 총책 나페즈 사비 사망",
+      "short_title": "하마스 군사령관 사망",
+      "summary": "이스라엘 방위군(IDF)이 가자지구에 야간 공습을 단행해 하마스 군사조직 수장인 나페즈 사비를 사살했다고 발표했습니다. 이번 작전은 트럼프 미 행정부가 하마스 무장 해제와 이스라엘군 철수를 골자로 한 평화안을 추진하는 가운데 단행되었습니다. 군 지휘관들의 잇따른 사망으로 하마스의 지휘 체계는 한층 약화되었습니다.",
+      "why_it_matters": "하마스 핵심 수뇌부의 제거가 휴전 협상 진전의 계기가 될지, 아니면 보복 공격을 부르는 기폭제가 될지 중동 정세의 긴장이 고조되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Hamas military chief killed in overnight Gaza strike",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Israeli strike kills Hamas military chief in Gaza",
+          "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+        },
+        {
+          "name": "AP",
+          "title": "Israeli strike kills Hamas’ military chief and 3 others in Gaza",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 3,
+      "score": 0.503
+    },
+    {
+      "rank": 9,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "호르무즈 인근서 미군 F-16 추락…\"아군 오인 타격\"",
+      "short_title": "미군 F-16 오인격추",
+      "summary": "이란 인근 호르무즈 해협 상공에서 미 공군 F-16 전투기가 다른 미국 항공기의 '잘못된 표적 지정'으로 인해 추락했습니다. 탈출한 조종사는 무인정에 의해 무사히 구조되었으며 도널드 트럼프 대통령은 조종사의 건강 상태가 양호하다고 밝혔습니다. 미 국방부는 이번 사건을 설명하며 전통적인 '아군 오사(friendly fire)'라는 용어를 대체해 발표했습니다.",
+      "why_it_matters": "이란과의 군사적 대치가 극에 달한 호르무즈 해협에서 발생한 오인 사고는 우발적 충돌과 확전 위험이 얼마나 높은지 여실히 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+          "link": "https://www.cnbc.com/2026/12/06/us-military-f-16-middle-east-friendly-fire.html"
+        },
+        {
+          "name": "AP",
+          "title": "F-16 crashed in the Mideast after ‘incorrect targeting’ by another US aircraft, military says",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW13dmkwQ0xGWl81SlRTMXZxZmVnTGhoTy1mTXJsWWwyaUI0alZUMmFGR1kyMU50OFpoenhibTJSWElKTE9TMHV1bUdFcElGWUEzQTlsaEhqNlZEYm9NLW1kUlltUGFkSjRNWVVXZjRGNGxMYURXbnFPS1cxVF9CTDJURVJXRF9VeEdjd0c1RWVlLW8?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 3,
+      "score": 0.46
+    },
+    {
+      "rank": 10,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "미 민주당 척 슈머 상원 원내대표, 2028년 정계 은퇴 선언",
+      "short_title": "슈머 원내대표 은퇴",
+      "summary": "미국 민주당 상원 지도자인 척 슈머 원내대표가 2028년 선거에 불출마하고 정계에서 은퇴하겠다고 공식 선언했습니다. 1974년 처음 공직에 진출한 이후 반세기 넘게 활약해 온 그는 후배 세대에게 바통을 넘기겠다고 밝혔습니다. 최근 다수당 대표로 다시 선출된 그는 트럼프 행정부에 맞서 싸우고 다수당을 지키는 데 남은 임기를 쏟겠다고 다짐했습니다.",
+      "why_it_matters": "워싱턴 정가의 거물이자 민주당 주류의 기둥이 용퇴를 예고하면서 미 의회 지도부의 세대교체와 권력 구도 재편이 빨라지게 되었습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+          "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Schumer’s victory: The Establishment Strikes Back",
+          "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/6/schumers-victory-the-establishment-strikes-back?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+          "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+          "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Live Updates: Chuck Schumer Vows to Fight Trump, Expand Senate Majority Before Retiring",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB1dy1pTmpUVmN2S1BPLUJ0NXBzUDVMWUxYOFV3ZXdBaXFCb3E0dEthaG40dlpqbUhLRmR6MEVpOU1SbGJfYXE4c1dMd0R4S3hxejJINnJaYzduNzdSLXUtQ2R0dTQxWFhvMEs2akEwYWtyMHM?oc=5"
+        }
+      ],
+      "llm_rank": 11,
+      "outlets": 4,
+      "score": 0.411
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "text": "엔비디아 젠슨 황 CEO의 대중국 칩 유출 의혹 관련 미 의회 청문회와 실적 보고서 지연, 여기에 AI의 암호화 체계 위협 우려가 겹치며 글로벌 기술주와 가상자산 시장이 큰 충격을 받았습니다. 이스라엘에서는 야당 지도자 가디 아이젠코트가 새 연정 구성을 발표해 베냐민 네타냐후 총리의 실각 위기가 현실화되었고, 김정은 북한 국무위원장의 첫 방중으로 북·중 관계 밀착도 부각되었습니다. 동시에 러시아의 우크라이나 키이우 집중 공습과 호르무즈 해협 미군 전투기 추락, 사우디를 겨냥한 후티 반군의 드론 공격 등 지정학적 무력 충돌도 잇따랐습니다.",
+      "days": 7
+    },
+    "monthly": {
+      "text": "미국의 14개 교역국 상대 신규 관세 발표와 대중국 첨단 반도체 규제 강화 속에 엔비디아 의회 청문회와 AI 암호 해독 공포가 맞물리며 금융시장의 변동성이 크게 확대되었습니다. 중동에서는 후티 반군의 사우디 인프라 공습과 호르무즈 해협 긴장이 지속되는 한편, 이스라엘에서는 정권 교체를 노리는 새 연립정부 구성 선언으로 네타냐후 총리가 최대 정치적 위기에 직면했습니다. 또한 러시아의 우크라이나 에너지 시설 및 도심 무차별 폭격이 심화되는 가운데, 스페인 조기 총선의 우파 승리와 김정은의 방중 정상회담 등 주요국의 외교·정치 지형도 요동쳤습니다.",
+      "days": 13
+    }
+  },
+  "date": "2026-12-07"
+}
