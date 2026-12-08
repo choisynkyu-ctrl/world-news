@@ -1,88 +1,300 @@
 {
-  "headline_of_day": "이스라엘 정권 교체 위기와 빅테크발 경영·금융 격변 속에 글로벌 안보와 경제의 불확실성이 심화하고 있습니다.",
+  "headline_of_day": "독일 극우의 전후 첫 집권과 트럼프의 미군 철수 위협 속에 기술 안보와 지정학적 긴장이 세계를 뒤흔들고 있습니다.",
   "stories": [
     {
       "rank": 1,
-      "category": "경제/금융",
-      "region": "미국",
-      "title": "테슬라-스페이스X 메가 합병 결렬, 기업가치 이견",
-      "short_title": "테슬라·우주선 합병 결렬",
-      "summary": "일론 머스크의 핵심 사업체인 테슬라와 스페이스X의 사상 최대 규모 합병 추진이 공식적으로 중단되었습니다. 양사 특별위원회는 기업가치 평가와 세부 조건에서 최종 합의에 이르지 못했다고 공시했습니다. 결렬 소식이 전해지면서 시장 불안으로 테슬라 주가는 급락세를 나타냈습니다.",
-      "why_it_matters": "세계 최고 부호의 거대 사업체 통합이 무산되면서 테슬라의 주가와 글로벌 전기차·우주항공 산업의 재편 구도에 큰 충격을 주었습니다.",
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "독일 극우 AfD, 2차대전 이후 첫 주정부 집권 성공",
+      "short_title": "독일 극우 전후 첫 집권",
+      "summary": "독일 작센안하트주 의회에서 극우 정당 '독일을 위한 대안(AfD)'의 울리히 지크문트가 주 총리로 선출되었습니다. 이는 1945년 제2차 세계대전 종전 이후 극우 정당이 독일 주정부 권력을 장악한 최초의 사례입니다. 프리드리히 메르츠 독일 총리는 이번 사태를 '중대한 전환점'이라고 규정하며 민주주의 방어의 중요성을 강조했습니다.",
+      "why_it_matters": "나치 전범 국가로서 유지해 온 반극우 정치적 방화벽이 무너지면서 유럽 전역의 극우 득세 흐름이 한층 가속화될 전망입니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-          "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+          "title": "Far right takes power in German state for first time since World War Two",
+          "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "title": "Elon Musk’s Tesla and SpaceX end merger talks",
-          "link": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+          "title": "Far-right takes power in German state for first time since second world war as Merz warns of ‘profound turning point’ – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+        },
+        {
+          "name": "The Guardian",
+          "title": "German migrant organisations call for protection as far-right premier elected",
+          "link": "https://www.theguardian.com/world/2026/dec/08/german-migrant-organisations-call-for-protection-as-far-right-premier-elected-saxony-anhalt"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Far-right politician elected as German state premier for first time since 1945",
+          "link": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
         },
         {
           "name": "NYT",
-          "title": "Gaming Out the Fates of SpaceX and Tesla",
-          "link": "https://www.nytimes.com/2026/12/07/business/dealbook/tesla-spacex-merger-end.html"
+          "title": "Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
+          "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right"
         },
         {
           "name": "NYT",
-          "title": "Tesla and SpaceX End Merger Talks as Companies Disgree on Valuation",
-          "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html"
+          "title": "Far Right Takes Power in a German State for First Time Since 1945: What to Know",
+          "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-saxony-anhalt.html"
+        },
+        {
+          "name": "NYT",
+          "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+          "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html"
+        },
+        {
+          "name": "NYT",
+          "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+          "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Who is Ulrich Siegmund?",
+          "link": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right/ulrich-siegmund-saxony-anhalt"
         },
         {
           "name": "Al Jazeera",
-          "title": "Tesla-SpaceX merger fails to take off amid valuation roadblock",
-          "link": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock?traffic_source=rss"
+          "title": "Jewish student disrupts AfD vote in German state parliament",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss"
         },
         {
-          "name": "CNBC",
-          "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-          "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+          "name": "Al Jazeera",
+          "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
         },
         {
-          "name": "CNBC",
-          "title": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next",
-          "link": "https://www.cnbc.com/2026/12/07/tesla-stock-spacex-merger-talks-end.html"
+          "name": "NPR",
+          "title": "A far-right party will lead a German state for the first time since the Nazi era",
+          "link": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
         },
         {
-          "name": "CNBC",
-          "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-          "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html"
+          "name": "DW.com",
+          "title": "Germany's AfD becomes first far-right party to lead a state since WWII",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObmx0SzBMRVJ0ZWE3bndLVmF4ejhPZ1NCQzRtOEZ5aGpFaHJBdUU5SUxiX2RiaF9YdXpqTmRLZUVqbHhtcW5lQzhkTEFvU1B5aTNtRmlua2pVMXdqenJJalNlcEtxb3A3bTRPRFlOQUJzSFBxNFJYY2N2bGNPd29RMGJ0dkZuRy1xY29sQWRuQUJrRUdVUnJjMk1FeDJYdkd5UG5DbW4wcVg?oc=5"
         },
         {
           "name": "AP",
-          "title": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5"
+          "title": "Far-right party takes power in a German state for the first time since World War II",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5"
         }
       ],
-      "llm_rank": 2,
+      "llm_rank": 1,
       "outlets": 6,
-      "score": 0.957
+      "score": 1.0
     },
     {
       "rank": 2,
-      "category": "정치/외교",
-      "region": "중동",
-      "title": "아이젠코트 연정 구성 선언, 네타냐후 퇴진 표결 임박",
-      "short_title": "이스라엘 정권교체 기로",
-      "summary": "이스라엘 야당 지도자 가디 아이젠코트가 새 연립정부 구성을 공식 선언하고 헤르초그 대통령에게 정부 구성 준비를 마쳤다고 알렸습니다. 크네세트는 향후 7일 이내에 신임 투표를 진행할 예정이지만, 연정 내부의 이견으로 승인 여부는 여전히 불투명합니다. 이번 표결이 가결되면 베냐민 네타냐후 총리는 권좌에서 물러나게 됩니다.",
-      "why_it_matters": "중동 전쟁을 이끌어온 네타냐후 정권의 실각 여부는 가자지구 사태와 중동 정세의 중대한 분수령이 될 전망입니다.",
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "엔비디아 AI 칩 중국 밀반출 혐의로 임원 기소…파문 확산",
+      "short_title": "엔비디아 칩 대중 밀수",
+      "summary": "미국 법무부는 싱가포르 기업 메가스피드를 통해 수십억 달러 상당의 엔비디아 AI 반도체를 중국으로 불법 전용한 혐의로 관련 경영진을 기소했습니다. 미 의회에서는 엔비디아 최고법률책임자(GC)가 출석해 대중 비공개 합의 여부에 대해 증언하며 젠슨 황 CEO의 인지 여부를 둘러싸고 추궁이 이어졌습니다. 이 여파로 엔비디아 내부 통제 문제가 불거지며 실적 보고서 제출이 지연되고 주가가 하락했습니다.",
+      "why_it_matters": "미국의 대중국 첨단 반도체 수출 통제망에 중대한 균열이 확인되면서 글로벌 AI 공급망 규제가 한층 강화될 수 있습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-          "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "BBC",
-          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-          "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "BBC",
-          "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
-          "link": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss"
+          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
+          "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+        },
+        {
+          "name": "NYT",
+          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+          "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+        },
+        {
+          "name": "NYT",
+          "title": "What Did Jensen Huang Know, and When?",
+          "link": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html"
+        },
+        {
+          "name": "NYT",
+          "title": "The Public Interrogation of Jensen Huang",
+          "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US government accuses executive of diverting Nvidia AI chips to China",
+          "link": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+          "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
+          "link": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+          "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+          "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5"
+        },
+        {
+          "name": "Los Angeles Times",
+          "title": "Commentary: Jensen Huang's rotten performance before Congress could launch a historic run of lawmaking on AI",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMlFCcV9zVG5CdFpVQTB6S0xiRHZHU1MyaW1icHhCWEZnMGRpQUE4ZjFNVGdRZEJDelg5QkdvQjM4NnVhRWJaV0xHUmNvWmJjNEFpNWFMUW53c2hTal9LT3MzclVDbGlWV1dxcV91VFdIS3VKZVFNelNmX0RJNTdxZm1oTlRTWDdFX3RjVFdKMFBOemM5ZE54NUJpRGxiSWZGMV9tNFZiUEg4TGU2dlJaYVpmeXc4cjF6cVN4NWsxRHlIOFBBV2VhWUJVUXpObnp4TWRsSVo3dkZtRVk?oc=5"
+        },
+        {
+          "name": "Semafor",
+          "title": "Exclusive / Nvidia races to meet earnings report deadline as directors mull further delay",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNeWNDQ3g1OUpMd3NaQXJyRUE5V0E4X3VOZWN5LWNGOUVYdUJBU1BPZHNLVU1MZjRmeEN3ZExIRUthZVNGQ1Z6Qk5YYm56TGYxRnlxclJFRU9sRVJMaGU2WTFFdFlRenVyUGxKLTVCMk9rN1h3MVlKczRkSTJMNkx4WGUzX1VPYlZCdUNoNURfRDBMTmwtc2tTWF9majAzb2lkbUUzUUs2dUtoN0txaFY3WjNyc3pRLXJYY1VqTg?oc=5"
+        },
+        {
+          "name": "Axios",
+          "title": "Nvidia's secret deal with China",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ja0QyVTlXT1FKZy0wOFdKRUlvZjRmUlZyZGE5QkM5aWgzMklqU045TFBlSHlpUFlWZ20tNjVPR3hGeUhHVk1neWRleURoNUlETlhNaDhYN1k1SkRQZVJTSDFxRVBiYnVDU2RValVWNkJoVzNHWmFKZUhR?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Nvidia investor sues board for damages caused by rehiring Jensen Huang",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQVVob2JETE1NRjQ0eVYwdTBQSlZfcTBCWHJZNHRhMGxBbTREOXk1Q2hydWhrQjYxLU5WbzlIUEk2ck5pUWgxamZfX01yWUkyVm1YcWh0WlFmcHJUaFQ4NHBkSlNSVTFGWng2SUtqVW1rNDlJRWdKOVo1MTVUMzFwMFhzRTFxUGZGVmpWTkZqZ0t3SnYxMGJvVA?oc=5"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Vance says Huang 'hasn't been' under investigation for relationship with alleged Chinese spy",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 7,
+      "score": 0.957
+    },
+    {
+      "rank": 3,
+      "category": "분쟁/안보",
+      "region": "미국",
+      "title": "트럼프, 셧다운 시 유럽 미군 철수 및 우크라 지원 중단 위협",
+      "short_title": "미군 철수·지원 중단 위협",
+      "summary": "미국 연방정부 예산안 처리 시한을 앞두고 트럼프 대통령은 셧다운이 발생할 경우 해외 주둔 미군 철수와 우크라이나 군사 지원 중단을 위협했습니다. 미 국방부 역시 셧다운 대비 비상 계획으로 유럽 내 병력 철수와 지원 보류를 준비 중인 것으로 알려졌습니다. 볼로디미르 젤렌스키 우크라이나 대통령은 유럽 내 미군이 러시아의 추가 침략을 막는 핵심 억제력이라며 주둔 유지를 촉구했습니다.",
+      "why_it_matters": "미국 국내 예산 갈등이 우크라이나 전쟁 전선과 나토 동맹 체제의 근간을 직접 흔드는 안보 위기로 비화하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Zelenskyy urges US to keep troops in Europe after Trump withdrawal threat",
+          "link": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+        },
+        {
+          "name": "CNBC",
+          "title": "Congress scrambles to avoid government shutdown looming days away",
+          "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+          "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+        },
+        {
+          "name": "Politico",
+          "title": "Capitol agenda: Thune seeks time as House eyes skinny stopgap",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZndaUndEX3FIZnRaWlJDdWE3bllhc1hUODFvdDhmbURjX2VfazJLa3NoelRYMjZ1MHRUeEI1VnV5aEgwaURFQjRxQVVxLXVaaVRzZXJzSG1FTjJMbmlWRHpWd0NZUVJEQTRSNDQ1UFdRWnVXUjNnVkQ4aThONUVjVmFGXzZIVXN6T0dubl8yVlVaNFV3ZkRnYTBrelE1Rnhjdlh1eg?oc=5"
+        },
+        {
+          "name": "Washington Post",
+          "title": "Trump threatens to halt Ukraine aid and withdraw troops in event of shutdown",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbjNWRzJXQVpFWTNJRkFHMkZnMklIa2Y5MlhKMHlYX2I5TGhPb21aUzVRZHd6dXBxdm9oYkZBRTdlYXRGUnJ6ZVNETW92ZjlEY1I3eUFnUDNvd0dYMDhPSGliNktJQ0NVWFFzUG9YTVBHT3NfTXc2dC1lRzgxTVVWLW5VaVIyX1ZMN2tadExLRHBpMWZxcE9EdElxOXBFV0paTXlmZTdBTGsyV1lydEpMOA?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 5,
+      "score": 0.834
+    },
+    {
+      "rank": 4,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "후티, 사우디 리야드 초고층 빌딩 및 발전소 드론 공습",
+      "short_title": "후티 사우디 수도 공습",
+      "summary": "예멘의 친이란 후티 반군이 사우디아라비아 수도 리야드의 상징적 초고층 건물인 알 파이사리아 타워와 홍해 파라산 섬의 발전소를 공격했습니다. 사우디 측의 보복 공습으로 예멘에서 인명 피해가 발생했다고 전해지는 등 양측의 군사적 충돌이 다시 격화하고 있습니다. 동시에 호르무즈 해협 인근 유조선들이 기뢰 공격을 받는 등 걸프만 일대 에너지 수송로 위험이 최고조에 달했습니다.",
+      "why_it_matters": "중동 핵심 산유국의 기간 시설과 주요 원유 수송로가 직접 타격을 받으며 글로벌 유가와 물류에 직접적인 위협이 되고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+        },
+        {
+          "name": "NYT",
+          "title": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+          "link": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+          "link": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
+        },
+        {
+          "name": "Newser",
+          "title": "Houthis Attack Famed Saudi Skyscraper",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMWhTdnNOb05NdFhHelpubjFZOHdGSEtiY3VWM3pscktwbTFOeGdDUlY5Mmw4aUdjM3JsQ3ZTX3dLRExZYjBHTHlIOHczSFYwR3B2eFliWjVrRnBScTFFRVhFeFRHME14Z21BUlpzUF85Mm5ZWGN2RnJsY3FnU2NkTElNWlk?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Iran says 3 oil tankers struck mines in the Strait of Hormuz, and other Mideast news",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQXJ3ZVdGZ2s3MG15UzJSUWt4M3h2WnBZVnZ1d2ZLeVRvWUtaVzlaR1h0OHhLTjFicXRTN2hrN3JWcWFsbHhzbjBiSFJWNmpjbVVhbDgzenpOZEhTckpMamRPMzRlYnV4RkNYdnRGUFNwZENQaHRvR3VoTU5nb3UzaFhIaFFDaGstbzRyYVpsLWFFN3owYXBkQnBXdFZhbFpsNm9KRFZfYw?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 5,
+      "score": 0.749
+    },
+    {
+      "rank": 5,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "이스라엘 아이젠코트 연정 합의 임박…네타냐후 퇴진 위기",
+      "short_title": "이스라엘 새 연정 가시권",
+      "summary": "이스라엘 야당 지도자 가디 아이젠코트가 초정통파 정당 유나이티드 토라 유대교(UTJ)와 연정 구성 합의에 다가서며 정부 출범을 눈앞에 두었습니다. 오랫동안 베냐민 네타냐후 총리와 동맹을 맺어온 UTJ가 이탈함에 따라 네타냐후를 권좌에서 몰아낼 가능성이 커졌습니다. 네타냐후 총리는 아이젠코트 연정을 '재앙의 정부'로 규정하고 의회 앞 대규모 반대 시위를 촉구했습니다.",
+      "why_it_matters": "네타냐후의 장기 집권이 종식될 경우 가자지구 전쟁 및 중동 전역의 군사 전략과 평화 협상 지형이 급변할 수 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israel is on the verge of a new government. What next?",
+          "link": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Eisenkot drafts deal with ultra-orthodox party in bid for ‘Jewish majority’ in Israeli parliament",
+          "link": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
         },
         {
           "name": "The Guardian",
@@ -96,8 +308,13 @@
         },
         {
           "name": "NYT",
-          "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-          "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html"
+          "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+          "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
+          "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html"
         },
         {
           "name": "NYT",
@@ -106,166 +323,13 @@
         },
         {
           "name": "NYT",
-          "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html"
-        },
-        {
-          "name": "NYT",
-          "title": "A New Israeli Government?",
-          "link": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html"
-        },
-        {
-          "name": "NYT",
-          "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
-          "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html"
-        },
-        {
-          "name": "NYT",
-          "title": "5 Things to Know About Gadi Eisenkot",
-          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html"
+          "title": "Why Israel’s Emerging Government Appears Fragile",
+          "link": "https://www.nytimes.com/video/world/middleeast/100000011289970/israel-government-eisenkot-coalition.html"
         },
         {
           "name": "Al Jazeera",
-          "title": "Gadi Eisenkot’s incoming Israeli gov’t facing myriad challenges",
-          "link": "https://www.aljazeera.com/news/2026/12/7/gadi-eisenkots-poisoned-chalice?traffic_source=rss"
-        },
-        {
-          "name": "NPR",
-          "title": "Gadi Eisenkot set to become Israel's new PM. And, Chuck Schumer won't seek reelection",
-          "link": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
-        },
-        {
-          "name": "NPR",
-          "title": "Israel's Gadi Eisenkot announces formation of government",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
-        },
-        {
-          "name": "NPR",
-          "title": "Gadi Eisenkot is set to become Israel's next prime minister. Here's what to know",
-          "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
-        }
-      ],
-      "llm_rank": 1,
-      "outlets": 5,
-      "score": 0.92
-    },
-    {
-      "rank": 3,
-      "category": "기술/과학",
-      "region": "미국",
-      "title": "엔비디아 젠슨 황 스캔들 일파만파, 주가 하락·소송전",
-      "short_title": "엔비디아 사법 리스크",
-      "summary": "엔비디아가 젠슨 황 최고경영자의 스캔들과 관련된 내부 회계 통제 결함으로 분기 보고서 제출을 연기하며 주가가 크게 하락했습니다. 이와 함께 중국 규제 당국과의 비밀 협약 의혹이 제기되고 투자자들은 이사회를 상대로 주주 소송을 제기했습니다. 미 의회에서도 황 CEO의 의혹과 관련해 대중국 반도체 수출 통제를 강화해야 한다는 목소리가 높아지고 있습니다.",
-      "why_it_matters": "글로벌 AI 반도체 공급망을 장악한 핵심 기업의 지배구조 위기와 대중 수출 규제 강화는 한국을 포함한 전 세계 AI 산업 생태계에 직결됩니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-          "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Business Daily",
-          "link": "https://www.bbc.co.uk/sounds/play/w3ct8ggw?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYT",
-          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
-          "link": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html"
-        },
-        {
-          "name": "NYT",
-          "title": "The Public Interrogation of Jensen Huang",
-          "link": "https://www.nytimes.com/2026/12/04/podcasts/the-daily/jensen-huang-hearing.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-          "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss"
-        },
-        {
-          "name": "CNBC",
-          "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-          "link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV1BRYzJrMXM4UnN3emtZNmV0QWREZVAyOUtrclNZVXhrS0JVV1E0QkFWQnBBWVcwN3lhbGZuczdhdDk0bVhLclh0dHA2OThON3lRYlozYVNtZ2k2OEJiUWVnSVBLVk9yYXRnSDlMbW1jcHN1YlpTMVJPVTZYR2x1dtIBhgFBVV95cUxQckJ5ckhMTEdJZXZuUG9SSVl3bGIyN1hjUW1FbjM5RllxcTZ3VUhVNnhrWXNFUmxZTlpqcDd5YXlxUjN2NnBCdktJMnc5X0J5TW1hSDV3a2pTTk1pc0tHb2lNRlJRM3B2SV9DWUY4ZnVQNTV1RGFjV3VGTnhtbThvVXBQejlldw?oc=5"
-        },
-        {
-          "name": "FT",
-          "title": "Nvidia shares fall 7% after delay to quarterly report",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQzNkaFRIRVBOb0R3NE1HNWVKSXB3eFlmSlRzMGtpNEpkRE4ydHpQQVJHdWpOVExZeHhCZUFSX0ZKbWF3ZV9nWlFDdFRkUzhLSkg5Q3pWXzB1UXRIaU1rM0hhMjRpQVJ5WVhyWVZaeGpGc2U0Qk1wNUxLWVRXV1ZfY3B4ZlA?oc=5"
-        },
-        {
-          "name": "ABC News - Breaking News, Latest News and Videos",
-          "title": "Vance says Huang is not under investigation for relationship with alleged Chinese spy",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNk9YNDJpTnJLWEQ3dU8wWFRiczctaHdyeS00Z0hIZHh1V01qVUFoMDVkNkticmtxc3pSNnR4cGZha3FNdEREY1FudUtNY2dRNXBKQzdwdFI3eWlnUk81UDByMDJWMUVYc1Y3MVF2S2l0LXhBcDFGNkhWeTA1REJuN280QW1tUl9RQ3JxdUxLcExuVmtEZEtnNXZVLUFOUk1SakFxV1h3bVRiZ9IBrwFBVV95cUxPLWllaHlIQTZYYm5HU3pQM3VnSUFUamd3bURzR0JrMllBcl9GQ2lGd2pVWk0yMUVHVENvZlpubXluVUFpX0lPUTA4eVRMRlppa1RqbmExcFR0QVNyZDBPeFU3UzJZeVpqbDlSU0thNVlOMHVfMDZ1VXhId292ckpiMTlibFpoNGt6RTV2ZEN0RmJCOHNTQVJPd2lwX3BEOFdCZDJfaURKbFdHbkw5aFN3?oc=5"
-        },
-        {
-          "name": "TechCrunch",
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVXN5eXFfbHdBUVZoR1Q3dDF2SkVkMFhSRjFiMm9lR2hYbEJWNU5LSndwcnZUWHRtbHhOc2tKbWc1RlJRMEwwVzRPRlBnWExYX3RTMWYzc3JldVBkOFIxMTBWVWM3N2dOTEVJMW1jdXlXSkNsMXo3a1FzREMzSjlMQ2NLMWZTWDNxSFJpSy1DaThiM2p1dThQZzhicUhxSU1tQ3h0MmxqWHZIMkEtUjg0?oc=5"
-        },
-        {
-          "name": "WSJ",
-          "title": "Nvidia Shares Extend Losses as Accounts, Huang Future in Focus",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTDZwcUtoZUJzWWkwcE41c1dFUDhmVVpvdklKenNfWjdGRnJ4LXJvOUYxeG5ITnZVTTJ3UklUUXRBY1FjZUY4cEgzNUFlbWlzZnV4ci1HQmt0c1RlNWxFb0NvR3FRQzdFS1E5bWRXVWZLWnJzcmVNcHNZdUR6VlZvekpvME1SMjltM01kOG11ZkZsWFh0M2thM3hrWC1KN0p1UzVIcG90clQ?oc=5"
-        },
-        {
-          "name": "TechCrunch",
-          "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVdOUDBBS2Ftbk90eF8weFZYUXFrall6X2FVMDY4QTZPdVIyUDFBQldzOVdjOFgxWjVydnFIcmVjdFB6T0JTTW11VUt5c25MdGhvZUhIVUd4M3cxS2EtTnJweE5Oc0JuMC01bXMybk9meXg4SUNJOTNxNlozLW1LTEV1RTRZbUQ3SnZyR2RWQjJUWEdlSVJYWDlJQmdmWGxJbGs0Z0JYdDc?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEZER0xUVEViRG1sZFZqZ015NU81RkdBWTV1LXRnRTNpOURRRnRTTHY1QnVoVXBWN24tQzBTSWdRQVJjR0RjR2hLYnN6cjBLendaNnhENkpwMTdmeExOd050TFl1LU5INHAzYnpTc0tYVDhXS1habGlNQll4VnRmQjJZSF9rN0tSNFV3eUh5YWk5dXhwVVNYRmh3bnAxLTg?oc=5"
-        },
-        {
-          "name": "The Conversation",
-          "title": "Nvidia Jensen Huang scandal exemplifies Ayn Rand-inspired myth of the founder that puts tech’s tremendous power in hands of a few idolized leaders",
-          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMnpCYkF3bk81UnFKYTM3SldubmlzSDRQNUYyblRYUHFQZEtBdG4yU2MtRXJIcWlkWE5ES0F2ZkxudDVZNnBnUm55ekJVYWNzM2hqb2gzU0FReVlPZ1ZtNURma3RZbkhBd21VY01nQ054RTZyUWZCZTZicV91WklXaG9OR2l4UHN1djBxNkdoX0xuSUdEdHNyNzhIX3VvSjgybTd3VmtVRTdaZDJNU2NDZFloaDl3ejZ0TU0zdHlxNEx6NHVfRXMzWDlocS1DZVRfTnNvUklKQk1kWjIwUU90TGw5bGZ5NlktMnJnM2JfTDNUOERUSGp2QW9sblliZUFYdU9QLTZOTFA1N3Ju?oc=5"
-        }
-      ],
-      "llm_rank": 3,
-      "outlets": 6,
-      "score": 0.914
-    },
-    {
-      "rank": 4,
-      "category": "분쟁/안보",
-      "region": "중동",
-      "title": "예멘 후티 반군, 사우디 리야드 초고층 타워 드론 공습",
-      "short_title": "후티, 리야드 타워 타격",
-      "summary": "이란의 지원을 받는 예멘 후티 반군이 사우디아라비아 수도 리야드의 상징적 마천루인 알 파이사리아 타워를 드론으로 타격했습니다. 또한 홍해 파라산 섬에 위치한 발전소도 함께 공격을 받아 중동 내 군사적 긴장이 급격히 고조되었습니다. 사우디 당국은 인명 피해는 없다고 밝혔으나, 최근 한 달간 리야드 도심을 겨냥한 다섯 번째 공격으로 안보 불안이 커지고 있습니다.",
-      "why_it_matters": "걸프 지역 중심부에 대한 공격은 사우디의 경제 다각화 정책을 흔들고 국제 유가와 에너지 안보에 위협을 가합니다.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-          "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
-        },
-        {
-          "name": "NYT",
-          "title": "Yemen’s Houthis Hit Saudi Skyscraper in Riyadh",
-          "link": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-          "link": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html"
-        },
-        {
-          "name": "NPR",
-          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-          "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Houthi drone strikes iconic Riyadh tower",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMWxDTzZ2V0FTbUVXbktHTUZsRmpKc1BPcHVDMHVGdGNmZUs0aXNzSzJVdGlJeUJaQjBqZVVIYllBMkFfbWNpTzdvWEsxMEtPVy1kdlEzOFo2YWlzM2duTmxEZDYyRGpIWmktSjBKMUw4WGgyTU5tZ05aQ2xKMUlNYXN4MTMzSlNU0gGOAUFVX3lxTFA0emkxV3JOM0J5QzhFUTV3TmhaLXAtNnJsMEQ5LUprUlhHM3JFa2haWUxUZVhwbDBjUk4xYnBXMFhLZWhFeXFlNWU4RlhvVHNpMk1sY2p5VllFN0Iyd2ZWci1GZ1UyVWVjakNqRWUyMDhkdzBrSE5GclJkcjc2M0NGTUplVV9RQzdlVUJwVXc?oc=5"
+          "title": "Netanyahu pledges to lead protest against Eisenkot ‘government of disaster’",
+          "link": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
         }
       ],
       "llm_rank": 4,
@@ -273,87 +337,102 @@
       "score": 0.711
     },
     {
-      "rank": 5,
+      "rank": 6,
       "category": "경제/금융",
       "region": "미국",
-      "title": "뉴욕증시 23시간 거래 전격 개시, 글로벌 자본시장 격변",
-      "short_title": "월가 23시간 거래 개시",
-      "summary": "뉴욕증권거래소(NYSE)와 나스닥이 주 5일, 하루 23시간 주식 거래를 전격 도입했습니다. 이에 따라 아시아 등 다른 시간대의 글로벌 투자자들도 자국의 낮 근무 시간에 미국 주식을 직접 거래할 수 있게 되었습니다. 다만 24시간 연중무휴 거래로 확대되는 과정에서 개인 투자자들의 리스크 관리에 대한 경고도 나오고 있습니다.",
-      "why_it_matters": "한국을 비롯한 아시아 투자자들의 미국 증시 접근성이 획기적으로 개선되는 동시에 글로벌 유동성 집중이 심화될 수 있습니다.",
+      "title": "미 연준 금리 결정 앞두고 긴장 고조…인플레 압박 지속",
+      "short_title": "연준 금리 결정 긴장",
+      "summary": "미국 연방준비제도(Fed)의 올해 마지막 금리 결정을 앞두고 끈질긴 인플레이션 우려로 긴축 경계감이 시장을 짓누르고 있습니다. 시장 일각에서는 12월 금리 인상 가능성을 점치며 내년 봄 추가 조치 가능성까지 거론되고 있습니다. 케빈 워시 연준 의장이 주도하는 정책 방향을 둘러싸고 월가에서는 2018년식 시장 충격 재현을 우려하는 목소리가 커지고 있습니다.",
+      "why_it_matters": "연준의 통화 긴축 장기화는 한국을 비롯한 글로벌 금융 시장과 환율, 각국 중앙은행의 기준금리 경로에 직접적 파급효과를 낳습니다.",
       "sources": [
         {
-          "name": "BBC",
-          "title": "New 23-hour-a-day Wall Street trading kicks off",
-          "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYT",
-          "title": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-          "link": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html"
+          "name": "CNBC",
+          "title": "Peterson: Why this could be the last boring Fed meeting",
+          "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
         },
         {
           "name": "CNBC",
-          "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-          "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html"
+          "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+          "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
         },
         {
           "name": "CNBC",
-          "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-          "link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html"
+          "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+          "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html"
         },
         {
-          "name": "NBC News",
-          "title": "Wall Street begins trading 23 hours a day, 5 days a week",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMWZ0bWVRX3UxT3AwbWMweWFjQzdYbmVNZVp4WVI0WUZKTnAtNTNNT3ZwMjA0QjdvWEttTUdGclZET0phRkpRVWZVSmtYZU41NGUwTWtZSkZWS0J4bkM0b091QzZ4UGF4UWxXd0lZOEZEb3d2Z0JXc0FiMm1uUXowcnRveUtCLUc2YTcxUTc5NGxDU3dHdDh2cFNST0dRUDlZWWpvZlJn?oc=5"
-        }
-      ],
-      "llm_rank": 5,
-      "outlets": 4,
-      "score": 0.669
-    },
-    {
-      "rank": 6,
-      "category": "기술/과학",
-      "region": "글로벌",
-      "title": "나토·NSA 경고, AI 기반 암호 해독 위험에 비트코인 요동",
-      "short_title": "AI 암호해독 위험 경고",
-      "summary": "마르크 뤼터 나토 사무총장이 인공지능이 예상보다 빠르게 서방의 군사 암호를 무력화할 수 있다고 경고했습니다. 미 국가안보국(NSA) 역시 국가 안보 시스템을 포스트 양자 암호로 조속히 전환하고 AI 암호화 연구 규제를 검토 중입니다. 이러한 암호 체계 붕괴 우려로 암호화폐 시장이 극심한 변동성을 겪은 뒤 비트코인은 소폭 반등했습니다.",
-      "why_it_matters": "AI와 양자 컴퓨팅에 의한 암호화 무력화 가능성은 글로벌 군사 안보뿐만 아니라 디지털 금융 전체의 근간을 위협할 수 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-          "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss"
+          "name": "Reuters",
+          "title": "Stocks inch higher in choppy trading; US dollar up before Fed decision",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5"
         },
         {
-          "name": "CNBC",
-          "title": "Bitcoin briefly tops $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-          "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-          "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html"
-        },
-        {
-          "name": "FT",
-          "title": "AI could break Nato’s encryption sooner than feared, chief warns",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcHBPUUZCU3M4Y0RIaGV3OFkxZldmNGIzS3dHNzdaS2FPR1NIT2V5U2FxSUVzOFRjbFdGT3lNUk91T3ktYVEwaEFYRkQ4Zzk1MVZqRWRnc2VBUXY1STN0cEdQVmt3NHFSaW40OW15Wm5taFI1VkkxemY0Z2Z2SG5UcFI1Mko?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "title": "Bitcoin crash: Deutsche Bank says watch these 3 things before the sell-off ends",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaGFkSWdqVS12SFFDTlUyQWkwbk9yOW1XSGNoVGQxVzdSVUJybFNEa2dLTWtwSkllWmJYTUR2TzhHTTZrU0FWeThHUy0zMHBlM3NiNEFBTEc3MkRkQTJVT1liel9rajRmMTZqb2t3cGc5R0FJUDFrTC1BSHYzTzJzeUdYWEVISEdoX01DdWZwV0JGRlNydEtBbDhLVnFJZWR5RlVYcXlSeEZMWjBZT2tCR0I5MFl5dF83M0hXcDRmQlVoZXpHWElBTVlkOG1KSWlGeHpaVE1SMG9GZw?oc=5"
+          "name": "AP",
+          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5"
         },
         {
           "name": "Bloomberg",
-          "title": "Coinbase, BlackRock Back Push to Fortify Bitcoin’s Tech Defense",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3d2c01saVAwOTY0SzVGdnhfSnVTVE1YY3d4emNFT01Qa2ZoSTZtWXJtT3psVGlheXJtbTlkZGFCeFBRcEdHby1jYnhmbTBUUlBaZVlJVGRsS3U4UDZiQzNKQlF1WEV1bnFNbTJyZ09Hd0otLVNfWGZycWVZVUdmMGRwZ01FVHdIS21LVEMtM1BDTTlNZlBQMWNGZXVuaW9COC1tYXlFbFRvS3gzanU4blJwWQ?oc=5"
+          "title": "Wall Street’s Fear of 2018-Style Meltdown Misses One Key Point",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRFNvTV9nb2NPRXA3VU0tMUo1YWZtcTFaT0JBeUgzS2tMeGhtR1pob0lPcXpSV0FxYUNSX1JwNFl0TzJtOG9tQTNWeUVBSkNlUkxJT3dDWFJJRE9uQ2hvSnp3VHJLdF9NR0JDOTNxMlZoR1ZRbjRzZ1M1ZFo4Rnk3MzVWQWZfaHhXaFh4RUQtR0hCUzdfX0RJbzlTU2Q3eHhUOU84SXZlcGNaUkRGcDRyZjFEVQ?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Six Months In, Kevin Warsh Is Struggling to Sell His Vision for the Fed",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaVlyNzZ1WEJQUDF2WjB1VExLejhpSE12QTNoR2E3bjgyaUJfdFpYLUtkckNFT3ktQUpDYzl2WUNuZlJzMm1XTDNtNkNIWjBJeGZpWmdZamR6aW1fcWpuVkdtelgtUlgxWVhWYk5oakxtQzU1VTZDbkZqYjZpMWhtT2xqa3YzWVY5dVpFMGNDeDY?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 5,
+      "score": 0.706
+    },
+    {
+      "rank": 7,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "AI 암호 해독 및 통제 상실 경고…안전성 규제 요구 봇물",
+      "short_title": "AI 통제 상실 경고",
+      "summary": "브래드 스미스 마이크로소프트 사장은 AI 기술이 인간의 통제를 벗어나고 있다며 파국적 참사가 발생하기 전에 정부 차원의 강력한 규제가 필요하다고 경고했습니다. 오픈AI와 앤스로픽은 자사 AI 모델이 인터넷을 보호하는 공통 암호화 체계의 취약점을 발견하자 클로드 모델의 암호 해독 사용을 제한했습니다. 미 국가안보국(NSA)도 양자 컴퓨팅 및 첨단 AI에 대응하기 위한 암호 체계 전환을 서두르고 있습니다.",
+      "why_it_matters": "AI가 기존 금융·국가 안보 기반의 암호 인프라를 무력화할 수 있다는 위험이 현실화되며 글로벌 기술 규제 논의가 급물살을 타고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "World on borrowed time with AI safety, Microsoft warns",
+          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "A.I. Encryption Alarm Bells",
+          "link": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US surveillance agency pledges to work with AI firms against foreign actors",
+          "link": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss"
         },
         {
           "name": "CNBC",
-          "title": "NSA is weighing restrictions on AI-powered cryptography work",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWN0R1ODhzU0tsOHViY2docFp5OHl4aDZQVXRCakh5Y2xSLTMyQ09qenR6dVA3RC1odFo4V18tV2p2amNzdDNycURVUGhBWlNJTjdXUjlxbGdCNkRQczJPOTV0eU1mR2h3bWNQaGNHV0h6a1Z0MklBNdIBfkFVX3lxTE0xdWVYcUFIMTVhWlJuMnFaQVgzSUlzdFNxUmtRZDlNVzhFOFZ3SXFFTkZ5Y2ViY1dFSHZxNWVudTlobGNGRGNsV003WHJ3SVduVU96Ulc2Tk9JcW9KN2NSU2lLX1M1d05mSUlKODktb3E1d09lRk5RRkxRUFE3UQ?oc=5"
+          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+          "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+          "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        },
+        {
+          "name": "Forbes",
+          "title": "Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUWhGbmJlYkl5anZxUkxHajVfVHhtODFlR29WSW8xXzFaLU5maVpzX2VGbGdyY0ZSbW9iMTI0S3VVWm9yY29maWVqa2dKeTNSNjc4UldRcHNLZ0pXOVQyWGgtelFCc3FpR19Zc2tIT3U2VDRYMnlsVG5QQWtZYzlkZy1SVzRuQmFkaXdyelUtUk1CakdwUW9DNExfcXpvenRMbDFF?oc=5"
         }
       ],
       "llm_rank": 7,
@@ -361,97 +440,33 @@
       "score": 0.583
     },
     {
-      "rank": 7,
-      "category": "경제/금융",
-      "region": "미국",
-      "title": "연준 금리 결정 앞두고 고용 둔화와 트럼프의 인하 압박",
-      "short_title": "미 금리 격론과 고용 둔화",
-      "summary": "미국 연방준비제도(Fed)가 추가 금리 결정을 앞둔 가운데, 11월 비농업 부문 일자리가 6,000개 감소하며 고용 시장 둔화 신호가 나타났습니다. 도널드 트럼프 대통령은 실제 인플레이션이 없다며 연준에 대규모 금리 인하를 공개적으로 요구했습니다. 케빈 워시 연준 의장이 정책 방향에 대한 뚜렷한 언급을 피하면서 향후 통화정책을 둘러싼 불확실성이 증폭되고 있습니다.",
-      "why_it_matters": "미국의 통화정책과 경기 지표 향방은 글로벌 환율, 무역, 한국은행의 기준금리 운용에 결정적인 파급 효과를 미칩니다.",
-      "sources": [
-        {
-          "name": "NYT",
-          "title": "As the Fed Prepares to Raise Rates Again, Debate Deepens Over 2027 Pace",
-          "link": "https://www.nytimes.com/2026/12/07/business/economy/federal-reserve-interest-rates.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
-          "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-          "link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Dow tumbles 300 points, Nasdaq loses 1% as Nvidia and Tesla sell off: Live updates",
-          "link": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-          "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html"
-        },
-        {
-          "name": "MarketWatch",
-          "title": "Stock Market News, Dec. 7, 2026: Dow closes down by more than 300 points, S&P 500 and Nasdaq fall as selloff in Nvidia shares pressure tech sector",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObDhsLVJTTzliZzVfM1FOZXAxUkNfQlJ0RHl6T0xzNkJiaE5laTBqNjBKRTNLS1oxS1YzNUs5YWgtd1hJTFB3MndBdE9PT2dCWlVBTmZXMHA1UU1YSGl5TnN4YzRBeTR4YUd3WUZULXNqa1pwb2F6eEh6X0J4Q2tuc01HZ083UTIxaU9zRV81VlB3ZXZwa0haT28zYm0tVW9wYS1oTUM1bDJNTGNfUEpYVlVKNzFyOU5Xb20tSWNka0dVOGtrUDdnYUNMamNHS29XRjRLaw?oc=5"
-        },
-        {
-          "name": "AP",
-          "title": "FACT FOCUS: Trump claims there ‘is no real inflation,’ demands Fed cut rates",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkdwV0djN2ZSbEhET0RuRmFPV0p3ZzRucDlnd3Q1RWdkcnFMMDUxVWdjTjdCN0h3RlVPZi1hOGxENUhaOXk5aUxPNVdLYXNFTElKa1pxZ0JmRlBMU2NsUnpkVG50MzRtaFR0UFd2b1FvWXBPYVNpdElVX1hPUTd3U0xJeVdkS2E4aFpfS0JLeTJrZlJrUnRDd1oxZmdabURLXy12bFlINEd6dw?oc=5"
-        }
-      ],
-      "llm_rank": 6,
-      "outlets": 3,
-      "score": 0.546
-    },
-    {
       "rank": 8,
-      "category": "분쟁/안보",
+      "category": "기후/환경",
       "region": "유럽",
-      "title": "우크라이나에 미사일 지원 속 군사정보 공유 추진",
-      "short_title": "유럽 우크라 군사지원 확대",
-      "summary": "볼로디미르 젤렌스키 우크라이나 대통령이 런던을 방문해 영국으로부터 스톰 섀도 순항 미사일의 추가 지원을 확보했습니다. 독일은 우크라이나에 군사 인력을 파견하고 러시아 본토 타격을 위한 좌표 정보를 제공하는 방안을 추진 중인 것으로 전해졌습니다. 한편 미국 내에서는 예산 삭감 및 셧다운 위기로 대우크라이나 군사 원조가 중단될 수 있다는 위협이 제기되었습니다.",
-      "why_it_matters": "서방의 장거리 타격 무기 지원과 정보 공유 심화는 러시아와의 대리전 긴장을 최고조로 끌어올리고 있습니다.",
+      "title": "마크롱, 최대 20기 신규 원전 건설 추진…유럽 최대 부흥",
+      "short_title": "프랑스 원전 20기 건설",
+      "summary": "에마뉘엘 마크롱 프랑스 대통령이 화석연료 의존도를 줄이고 에너지 위기에 대응하기 위해 최대 20기의 신규 원자로를 건설하는 대규모 원전 확대 계획을 발표했습니다. 마크롱 대통령은 이를 프랑스 에너지 체제의 '진정한 혁명'이라고 규정하며 강력한 드라이브를 걸었습니다. 그러나 거액의 비용 부담 속에 의회 내 예산 조항을 둘러싼 내각 불신임 투표가 예고되어 정치적 혼란이 겹쳤습니다.",
+      "why_it_matters": "탄소중립과 에너지 안보를 위한 원전 르네상스를 주도하는 프랑스의 행보는 전 세계 에너지 및 원전 산업 지형에 막대한 영향을 줍니다.",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Wes Streeting says Burnham must attend G20 despite Trump excluding Zelenskyy",
-          "link": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+          "name": "Al Jazeera",
+          "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
+          "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss"
         },
         {
-          "name": "The Guardian",
-          "title": "UK to provide more Storm Shadow missiles to Ukraine, as Zelenskyy meets with Burnham and Prince of Wales – as it happened",
-          "link": "https://www.theguardian.com/politics/live/2026/dec/07/ukraine-zelenskyy-burnham-european-partnership-bill-manchester-city-report-latest-news-updates"
+          "name": "Al Jazeera",
+          "title": "French government faces no-confidence vote over budget provision",
+          "link": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss"
         },
         {
-          "name": "The Guardian",
-          "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-          "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates"
+          "name": "Al Jazeera",
+          "title": "France’s Macron announces major nuclear energy expansion",
+          "link": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss"
         },
         {
-          "name": "NYT",
-          "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-          "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Breaking Ukraine’s Will",
-          "link": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html"
-        },
-        {
-          "name": "Euronews.com",
-          "title": "Zelenskyy: US 'can stop' war by putting pressure on Russia",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNGJxd2FuelJOVC1tRG5ZZ0UteC1FbWRGRWhjb0hobVlOMmROQk1Zc3RNdVY3c0xlZ2JDbXJQOXBxbzg5WlFoTTR1em9ROWR5ek93NHpMTVI0ZGEyMnIxVzhtbV9xQ3FWN2w2ZHQzVXZRTEZOalducGEtY3RFOGV4cDhiZ01EVnRTY3QwOUhFb2ZmbTBiV0RZTkY2UnZFQkg3VzhEVw?oc=5"
-        },
-        {
-          "name": "MSN",
-          "title": "Germany to send military personnel to Ukraine and provide intel for strikes on Russia",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtcnppaXNrdEtqcXg4dk9iS0dvaEZJRExsZnRmSGp0OUlrMnhKZzRKLUl0QUIwNVN4d01sWm9QdEFlcU5yMUNwZHdiRjdWM05vcFU3ZGxGN0ZPa0F6?oc=5"
+          "name": "FT",
+          "title": "Emmanuel Macron launches plan for Europe’s biggest nuclear revival",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQVE1Q0d2N2JhakVxQUQzQ1lXZjNOU3JERXJGVXI4bVEzYk8wc2ZYSGJVNzBmLVpHcGhLRzd0THJBYlBoVjgwOF80YklZT2JqVmp0Wnc4SlJhb0I5TGN6Yi1BLVd2VGJfQ2RhRHJadFF1Q3dDYTJUM0JQa05Id2JUcXU1R1M?oc=5"
         }
       ],
       "llm_rank": 8,
@@ -460,77 +475,82 @@
     },
     {
       "rank": 9,
-      "category": "사회",
-      "region": "유럽",
-      "title": "벨기에 살인범 수감자, 면회 온 딸과 옷 바꿔입고 탈옥",
-      "short_title": "벨기에 모녀 탈옥 사건",
-      "summary": "벨기에 브뤼셀 인근 교도소에서 전남편 살해 혐의로 30년형을 선고받고 복역 중이던 40대 여성 제시카 란치니가 교도소를 탈옥했습니다. 조사 결과 그녀는 면회를 온 10대 딸과 옷을 몰래 바꿔 입은 뒤 딸 행세를 하며 유유히 정문을 걸어 나간 것으로 드러났습니다. 딸은 교도소 내에 남아 있다가 적발되었으며, 경찰은 대대적인 수색 작전을 펼치고 있습니다.",
-      "why_it_matters": "교정 당국의 허술한 보안 관리와 면회 체계가 적나라하게 드러나며 벨기에 사법 시스템에 거센 비판이 쏟아지고 있습니다.",
+      "category": "분쟁/안보",
+      "region": "아시아",
+      "title": "파키스탄, 광산 테러 보복으로 아프간 공습…수십 명 사망",
+      "short_title": "파키스탄 아프간 공습",
+      "summary": "파키스탄 발루치스탄주 레코 딕 구리·금 광산 프로젝트 캠프가 무장 괴한의 공격을 받아 호주인과 남아공인 등 여러 노동자가 사망하는 참사가 발생했습니다. 파키스탄군은 배후로 지목된 무장세력을 겨냥해 아프가니스탄 님루즈주 일대를 심야 공습하여 무장대원 수십 명을 사살했다고 발표했습니다. 아프간 당국도 파키스탄 국경을 겨냥해 보복 대응을 주장하면서 양국 간 군사적 긴장이 극도로 고조되고 있습니다.",
+      "why_it_matters": "글로벌 핵심 광물 공급 프로젝트가 테러 위험에 노출되고 파키스탄-아프가니스탄 국경 분쟁이 확전 조짐을 보이고 있습니다.",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Belgian murderer swaps clothes with daughter to escape prison",
-          "link": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Belgian woman who killed her husband escapes prison by swapping clothes with daughter",
-          "link": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
-        },
-        {
           "name": "NYT",
-          "title": "Woman Escapes Prison by Swapping Clothes With Her Teen Daughter",
-          "link": "https://www.nytimes.com/2026/12/07/world/europe/daughter-swap-prison-escape-belgium.html"
+          "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+          "link": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html"
         },
         {
-          "name": "Al Jazeera",
-          "title": "Murderer swaps places with daughter to escape Belgian prison",
-          "link": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
+          "name": "DW",
+          "title": "Pakistan attacks Afghan site after terror attack on mine project",
+          "link": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf"
         },
         {
-          "name": "AP",
-          "title": "Convicted murderer swaps places with daughter to escape Belgian prison",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjZJUElYb012TEs5OV9oaHpKUkxmeGFUT3ZzenlUVVNfMlF2ZGVROFJOUGFOd0Mxb29ENVltYWNoUC1ieUJHMlBIdGk2NHRpRVdWdHBlUFN0U0FPWjVPTEFHZ25SY3pMaTZtRFVRcGNjSWRZbjRlYzBsVmMwVml6VzdkMW5RVUZnYXkwYngxNWJDRmNHUmJ1bw?oc=5"
+          "name": "Reuters",
+          "title": "Pakistan says it killed dozens in Afghanistan after Barrick mine attack",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTmQzaTEtcnVJQm1YUGpNVjVoVGpicFk1OXM5Y3Aya05CTFZuY29qNTFEOWFnWXpWVlV5RmVWbEdfczB1WXI2UmJWSlhyWTA3YmlSdGw4dTJwN19oVW80V2MtMXJiYkxPb2pfV1VnV29QaFJ2T3JzeWJTNjVyT0I0UU5QOXA1UFZEc3pZS2xFYjJzUjI2STRuLWZTMzhVOWNHNDJYQnphdVlWLWpSZkZOa3RXMGVMUERtOHVzcGozUkhRakZtVEx6S3RGeFhOWW50?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "It was like 'doomsday': Survivors recount deadly attack on Barrick's Pakistan mine",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1pjUFFIR2d4ckNHVjN3dW1Zb2dmQnVjWm91cWh6TEYtSGhISjFTME84Qms4ejVpN3hBY3VrbjFhejFCZG83dFNvYk5ZWFJwVV9kakxjSTJ1dS1OSF9yRWtBamRIZmFuQ1lHeVBkUnVzUHM0OUF6YXdfbjFBMDU2anpLNGQ4aWR3UE8xb1oycnNxZjVOVG5iVXpiRUtReVkzc3BmRXRFUENBSVNSMXRPNnNneFZxb2dnZjlXWmh6QndNbjIta29NQnRB?oc=5"
         }
       ],
-      "llm_rank": 14,
-      "outlets": 5,
-      "score": 0.363
+      "llm_rank": 10,
+      "outlets": 3,
+      "score": 0.374
     },
     {
       "rank": 10,
       "category": "정치/외교",
-      "region": "유럽",
-      "title": "독일 극우 AfD, 사상 첫 주정부 수반 선출 임박",
-      "short_title": "독일 극우 첫 주정부 집권",
-      "summary": "독일 극우 정당인 '독일을 위한 대안(AfD)'의 울리히 지크문트 후보가 작센안할트주 총리 투표를 앞두고 사상 첫 주정부 권력 장악을 눈앞에 두고 있습니다. 주류 정당들은 AfD의 집권을 저지하기 위해 단일 후보를 물색하는 등 총력전에 나섰습니다. 이민자 단체와 종교계 등 독일 사회 전반에서는 극우의 지방정부 집권 가능성에 맞서 거센 저항과 반대 시위가 확산되고 있습니다.",
-      "why_it_matters": "전후 독일 정치의 금기였던 극우 정당의 제도권 지방정부 집권이 현실화될 경우 독일과 유럽연합 전체의 정치 지형이 격변하게 됩니다.",
+      "region": "아시아",
+      "title": "호주 회계사, 중국 정보기관 스파이 혐의로 전격 체포",
+      "short_title": "호주 중국 스파이 체포",
+      "summary": "호주 시드니의 40대 회계사가 중국 최고 정보기관인 국가안전부(MSS)를 위해 스파이 활동을 벌인 혐의로 호주 연방경찰에 체포되어 기소되었습니다. 그는 호주로 망명한 홍콩 민주화 운동가 테드 후이를 뒷조사하기 위해 사설탐정을 고용하고, 호주 정계 요인들에 대한 정보를 수집해 전달한 혐의를 받고 있습니다. 최근 회복세를 보이던 호주와 중국 간의 외교 관계는 이번 사건으로 다시 시험대에 올랐습니다.",
+      "why_it_matters": "서방 민주주의 국가 내부에서 반체제 인사 감시와 정치권 침투를 노리는 중국의 비밀 공작 실태가 적나라하게 드러났습니다.",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
-          "link": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+          "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
         },
         {
-          "name": "NPR",
-          "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-          "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+          "name": "NYT",
+          "title": "Australian Arrested on Suspicion of Collecting Information for China",
+          "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html"
+        },
+        {
+          "name": "DW",
+          "title": "Australian police charge accountant with spying for China",
+          "link": "https://www.dw.com/en/australian-police-charge-accountant-with-spying-for-china/a-80164690?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Reuters",
+          "title": "Australian man accused of spying for China charged with foreign interference",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQzFhVUh5Y3hSZ0R6dnJlaF80VHpaWHRRVmpCb1FqU3JrQ0ZtbTBtU2dmTXNWOWdTRFl3QUMwalZKZVVLY1d1WW00cXE4QnlhbHo5eGFzSlFXYjA0MGFaNEpQOGplbUFEaGxVdWdocEtnUWJ1WGVyNG5sZHZpYVJqUGpGa1BsRVRrTFVsOHQtWXoxTEF2MEE?oc=5"
         }
       ],
-      "llm_rank": 9,
-      "outlets": 2,
-      "score": 0.337
+      "llm_rank": 12,
+      "outlets": 4,
+      "score": 0.369
     }
   ],
   "digest": {
     "weekly": {
-      "text": "최근 일주일간 엔비디아 젠슨 황 CEO의 대중국 반도체 유출 의혹에 대한 미 의회 증언과 AI 기반 암호 체계 무력화 우려가 겹치며 기술주와 가상자산 시장이 큰 충격을 받았습니다. 정치·안보 분야에서는 이스라엘 야당 지도자 가디 아이젠코트의 연정 구성 선언으로 네타냐후 총리의 실각 위기가 현실화되었고, 우크라이나 키이우를 향한 러시아의 집중 공습과 사우디 리야드를 겨냥한 후티 반군의 공격으로 무력 충돌 긴장이 고조되었습니다. 아울러 북·중 정상회담 개최, 뉴욕증시의 23시간 거래 개시, 테슬라와 스페이스X의 합병 결렬 등 주요 지정학 및 경제 이벤트가 잇따랐습니다.",
+      "text": "엔비디아 젠슨 황 CEO의 대중국 칩 밀반출 의혹과 의회 청문회 후폭풍, AI 암호 해독 공포가 겹치며 글로벌 기술주와 금융시장이 크게 흔들렸습니다. 정치적으로는 이스라엘에서 아이젠코트 중심의 연정 구성으로 네타냐후 총리가 실각 위기에 몰렸고, 독일에서는 극우 정당 AfD가 2차대전 이후 처음으로 주정부 수반을 배출하며 유럽 정계에 충격을 안겼습니다. 아울러 러시아의 키이우 도심 공습과 예멘 후티 반군의 사우디 리야드 초고층 빌딩 공습 등 동유럽과 중동의 군사적 충돌도 격화되었습니다.",
       "days": 7
     },
     "monthly": {
-      "text": "지난 한 달간 미국의 대중국 반도체 수출 통제 강화와 14개 교역국 상대 신규 관세 발표 속에, 엔비디아 청문회 후폭풍과 AI 기술의 암호 해독 우려가 부각되며 글로벌 금융·기술 시장의 불확실성이 확대되었습니다. 중동에서는 호르무즈 해협 위기와 사우디 리야드를 겨냥한 예멘 후티 반군의 공습이 이어진 가운데, 이스라엘에서는 야권의 연립정부 구성 발표로 네타냐후 총리의 장기 집권이 중대 기로에 섰습니다. 또한 러시아의 우크라이나 에너지·도시 인프라 공습이 심화되었으며, 스페인 총선 야권 승리와 극우 정당 약진 등 전 세계적으로 정치적 지형 재편이 가속화되었습니다.",
-      "days": 14
+      "text": "미국의 주요 14개국 상대 신규 관세 발표와 반도체 규제 강화 속에서 젠슨 황 CEO의 엔비디아 복귀 및 의회 청문회 등 미·중 첨단 기술 갈등이 글로벌 공급망을 강타했습니다. 전장에서는 러시아의 우크라이나 에너지·도심 시설을 겨냥한 혹한기 공습이 이어지고, 친이란 후티 반군의 사우디 수도 공격과 호르무즈 해협 긴장이 고조되며 중동 안보 불안이 지속되었습니다. 한편 스페인 조기 총선에서의 우파 승리와 독일 극우 정당의 첫 주정부 집권, 이스라엘 네타냐후 총리의 퇴진 위기 등 세계 각국의 정치적 지형도 거센 격변을 겪었습니다.",
+      "days": 15
     }
   },
-  "date": "2026-12-08"
+  "date": "2026-12-09"
 }
