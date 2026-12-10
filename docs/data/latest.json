@@ -1,19 +1,187 @@
 {
-  "headline_of_day": "미 연준의 기습 금리 인상과 독일 극우 집권 충격 속 글로벌 안보·기술 패권 갈등이 심화하고 있습니다.",
+  "headline_of_day": "이스라엘 정권 교체와 미 연준의 금리 인상, 푸틴의 핵 경고가 겹치며 전 세계 안보와 금융 시장의 긴장이 고조되고 있습니다.",
   "stories": [
     {
       "rank": 1,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "네타냐후 실각…가디 아이젠코트, 새 이스라엘 총리 취임",
+      "short_title": "아이젠코트 총리 취임",
+      "summary": "이스라엘 크네세트(의회)의 불신임 및 신임 투표를 통해 가디 아이젠코트 전 군 참모총장이 이끄는 새 정부가 공식 출범했습니다. 역대 최장수 총리였던 베냐민 네타냐후는 퇴진하게 되었으며, 아이젠코트 총리는 분열을 치유하고 국가의 진로를 바꾸겠다고 선언했습니다.",
+      "why_it_matters": "극우 연정의 붕괴와 중도 지도자의 등장은 가자지구 전쟁 구도와 중동 평화 협상, 대미 외교 관계에 전면적인 전환점을 가져올 수 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+          "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+        },
+        {
+          "name": "NYT",
+          "title": "Live Updates: Eisenkot Topples Netanyahu in Landmark Israeli Vote",
+          "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government"
+        },
+        {
+          "name": "NYT",
+          "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
+          "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.",
+          "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/netanyahu-israel-prime-minister"
+        },
+        {
+          "name": "NYT",
+          "title": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+          "link": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Yair Golan Could Replace Itamar Ben-Gvir in Israel’s New Government",
+          "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Gadi Eisenkot sworn in as Israel’s next prime minister",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-sworn-in-as-israels-next-prime-minister?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Gadi Eisenkot wins vote to become new prime minister of Israel",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/gadi-eisenkot-wins-vote-to-become-new-prime-minister-of-israel?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Who is Israel’s new prime minister, Gadi Eisenkot?",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Eisenkot addresses Knesset ahead of confidence vote to unseat Netanyahu",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Trump says Eisenkot will ‘be excellent’ shortly before Israeli govt vote",
+          "link": "https://www.aljazeera.com/news/2026/12/10/trump-says-eisenkot-will-be-excellent-shortly-before-israeli-govt-vote?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "GOP leaders at odds on how to fund government. And, Israel to swear in a new government",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158611/up-first-newsletter-government-funding-inflation-interest-rates-gadi-eisenkot-israel"
+        },
+        {
+          "name": "NPR",
+          "title": "What to know about Israel's new government",
+          "link": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        },
+        {
+          "name": "CNBC",
+          "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+          "link": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Israel’s Parliament to Vote on New Government That Would Oust Netanyahu: Live Updates",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE96dTN2NFhTN1dIV1NPazlrdW50YjE5NDJCdmROOE0yaFlhYjA3VlVvclkyY0hNa0xpRy1ubkNWNUk5YlQ3b1M5X2JFb3dtTkF2Qld1Y2dyMVpnclQ5dUltbDhxbnpDUEZHR3oyQzhoVi1rQXZCNUNNRm0xMFo?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Gadi Eisenkot is Israel’s new leader, winning key Knesset vote to replace Benjamin Netanyahu",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ09sV0l5SkxRZHkyckYzZHJGNTROajQ4UWdOZ014WE42ZXhOSFhmeU5HeUNpYTdzeDdpMnpSdnoxU21MbjkzTFdQdVJOeVFSamNLUENuQXdoUWhpMFdFM2tBalBkUVhpb2UtQ1RkaWgxVVFnY3NNeGNIbzdNaFluRE1iZHNwbzl2RV9WdDdvSFRoMHRrSERPWXdsOENOTjlTNTB6bXI5WQ?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 7,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "푸틴, 연례 기자회견서 우크라 점령 공언 및 유럽에 핵 위협 경고",
+      "short_title": "푸틴의 핵 경고",
+      "summary": "블라디미르 푸틴 러시아 대통령이 연례 기자회견에서 우크라이나 동부 돈바스 장악이 불가피하다며 전쟁을 승리할 때까지 지속하겠다고 밝혔습니다. 푸틴은 러시아의 전술핵 능력이 NATO를 능가한다고 과시하며 유럽 동맹국들을 상대로 광범위한 전쟁 확전 위험을 경고했습니다.",
+      "why_it_matters": "러시아가 군사적 목표 달성까지 타협하지 않겠다는 의지를 재확인하고 핵 위협 수위를 높이면서 유럽 안보 지형의 불안정성이 심화되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
+          "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Vladimir Putin discusses Xi, Macron, Burnham and Ukraine in annual televised news conference – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+        },
+        {
+          "name": "NYT",
+          "title": "Flaunting Nuclear Might, Putin Warns Europe of Risks of Wider War",
+          "link": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Putin’s year-end news conference: What are the key takeaways?",
+          "link": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
+          "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+        },
+        {
+          "name": "CNBC",
+          "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
+          "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual press conference",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNa19DTVFQczFHS3ZiVTF3SkxLa214ZW5pYkdkZGMtM2daT0VnX3gtMC15bXdVeUFmNjU5R1FFelNwa0o1UFF3cXBING1EM1pmTWN4cW10enhac1JsQ01hMDRzb1VMNDNmcm1pcDR0MUl1cFdiZkVVZUFacm1TTjF0WHNJa3BzYVNrQ2c1UXpXTWQyZDBSOHdwdlJFZ3FweDJWSlB3Y3pCQklzaDB1bFN3bkJmZkFqWVphQnc?oc=5"
+        },
+        {
+          "name": "FT",
+          "title": "Vladimir Putin vows to expand Crimea corridor and fortify Kaliningrad",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQc3JMRGMwVE5HN1paWmM2c01tUEpmRUpwZVBPaXFKMkhuTnFVLTF2YTJ4WFZwNWw4SjljdXpRd3NSTDZ0a1VYWk43WnN5ek13NU9DRGlDaXNmMFVHR2NGbGhpdkczUUNTTU1pU20waTlXOHFhRkVwYW0wTGRSX2l0WWhja2c?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 7,
+      "score": 0.914
+    },
+    {
+      "rank": 3,
       "category": "경제/금융",
       "region": "미국",
-      "title": "미 연준, 트럼프 인하 압박 뚫고 금리 인상 단행",
-      "short_title": "미 연준 금리 인상",
-      "summary": "미국 연방준비제도(Fed)가 도널드 트럼프 대통령의 강력한 금리 인하 요구를 뒤로하고 기준금리를 0.25%포인트 인상했습니다. 연준은 고착화된 인플레이션 대응을 위해 2027년에도 추가 금리 인상이 단행될 수 있음을 시사했습니다.",
-      "why_it_matters": "백악관의 거센 정치적 압박 속에서도 중앙은행의 독립성을 확인한 결정으로, 전 세계 금융시장과 환율에 막대한 파장을 미칠 전망입니다.",
+      "title": "미 연준, 트럼프 인하 압박에도 금리 인상…뉴욕 증시 급락",
+      "short_title": "미 연준 금리인상",
+      "summary": "미국 연방준비제도가 트럼프 대통령의 금리 인하 요구를 일축하고 기준금리를 인상했으며 향후 추가 인상 가능성을 시사했습니다. 11월 물가상승률이 3.7%로 여전히 높은 수준을 유지한 가운데, 시장 긴축 우려로 다우지수가 1,500포인트 급락하는 등 뉴욕 증시가 일제히 폭락했습니다.",
+      "why_it_matters": "미국의 고금리 장기화 기조와 중앙은행 독립성을 둘러싼 백악관과의 충돌은 글로벌 환율, 무역, 한국 등 주요국 통화정책에 강력한 긴축 압박을 가합니다.",
       "sources": [
         {
           "name": "BBC",
           "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
           "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "US inflation steady at 3.7% - here's what is happening with prices",
+          "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "BBC",
@@ -27,6 +195,21 @@
         },
         {
           "name": "NYT",
+          "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+          "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+          "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Kevin Warsh’s New Challenge at the Fed",
+          "link": "https://www.nytimes.com/2026/12/10/business/dealbook/warsh-fed-rates-inflation-trump.html"
+        },
+        {
+          "name": "NYT",
           "title": "Takeaways from the Fed’s meeting and decision to raise rates.",
           "link": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates/takeaways-from-the-feds-meeting-and-decision-to-raise-rates"
         },
@@ -36,68 +219,53 @@
           "link": "https://www.nytimes.com/2026/12/09/business/economy/trump-interest-rates.html"
         },
         {
-          "name": "NYT",
-          "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-          "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Fed Is Widely Expected to Raise Interest Rates at December Meeting: What to Watch",
-          "link": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
-          "link": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "US Federal Reserve raises interest rates in final meeting of the year",
-          "link": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
+          "name": "CNBC",
+          "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
+          "link": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
         },
         {
           "name": "CNBC",
-          "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-          "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html"
+          "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+          "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html"
         },
         {
-          "name": "CNBC",
-          "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-          "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html"
+          "name": "WSJ",
+          "title": "Stock Market Today: Stocks Slide After CPI Data Cements Expectations of Fed Hikes",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVUJyRHhaNkN2MERKeEVXTjA4dEVhTEFNazhzNlN0OWs0NVp1YUpxR3A2Y3FZUHNzYVA5RnNkX3UwR3dEWE04ZjMxWm5MWU53NVUweFY4SDFGaXdyQXhLYk9MdlJCTHBPWWlTcEtURmUtVVE1aGlPUXduVE45SEFrakhtWQ?oc=5"
         },
         {
-          "name": "CNBC",
-          "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-          "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+          "name": "Fox Business",
+          "title": "Trump chastises Fed chair after interest rate hike: 'He doesn't want to take on the board'",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUGZJVjdUeURUaUdGOFZNU25rbVNXVXNfVk85WGZhYzNtN2ZHcVJTZkU0b1dmMkd6ang5YUlPNG5UbS0xbmx4Vl9uOG9EMEtiS3U2dHprQ0tCaFpDQzcybmcwcVJUMTdpU3ZlZF9IaGtDbEZWSHRiWnVxTTVMVThJUFlfcGhIVXdXb0ZaYUFtT2YwTXFEZ0wzYkRBSFRCUUlfQjAyZTRFaHUtRmVfQUZ5Y05R0gG3AUFVX3lxTE5uelZlM21WODJEN1dCVkNEa19OcGQzOFJvMHdvVkZuSkYweUt0ckhvRS1iOUFTbEZpeE1pTGQtblNHMGZ6VWtBZWtFcExaOFNiVUlmNDltLUF3SHowMTVPa3BUYXZwTU5tcU1vUXZNZDlFX3l3M2Y1NUYtVlE2cXJVTU1xdEhUMDdsTE8tX0dnaWpMWElOMHBWUnhVV2tMZU1fMWd1SHJwYml1N0dheWtBd2FGNWdYMA?oc=5"
         },
         {
-          "name": "Yahoo Finance",
-          "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
-          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL?oc=5"
-        },
-        {
-          "name": "Bloomberg",
-          "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5"
+          "name": "Reuters",
+          "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
         }
       ],
-      "llm_rank": 1,
+      "llm_rank": 2,
       "outlets": 5,
-      "score": 0.92
+      "score": 0.877
     },
     {
-      "rank": 2,
+      "rank": 4,
       "category": "기술/과학",
       "region": "글로벌",
-      "title": "미 법무부, 엔비디아 AI 칩 중국 밀반출 일당 기소",
-      "short_title": "엔비디아 칩 유출",
-      "summary": "미국 법무부가 싱가포르 기업 메가스피드를 통해 수십억 달러 규모의 엔비디아 최첨단 인공지능(AI) 칩을 중국으로 불법 유출한 혐의로 임원 등 3명을 기소했습니다. 미 의회는 젠슨 황 엔비디아 최고경영자(CEO)를 비공개 청문회에 소환하며 대중 기술 규제 강화를 예고했습니다.",
-      "why_it_matters": "미·중 기술 패권 전쟁의 핵심인 AI 반도체 유출 경로가 드러나면서 글로벌 반도체 공급망 통제와 수출 규범이 대폭 강화될 것으로 보입니다.",
+      "title": "엔비디아 '대중 칩 밀수' 파문…황 CEO 연봉 1달러 삭감 및 쇄신안",
+      "short_title": "엔비디아 밀수 파문",
+      "summary": "엔비디아의 AI 칩이 중국으로 밀수출된 혐의로 미 당국의 조사가 본격화되자 젠슨 황 CEO가 의회에 출석해 판매 모델의 전면 개편을 약속했습니다. 황 CEO는 연봉을 1달러로 삭감하고 2028년까지 보너스를 받지 않기로 합의했으며, 규제 당국의 제재 가능성까지 겹치며 관련 주가가 급락했습니다.",
+      "why_it_matters": "미·중 기술 패권 경쟁 속 첨단 반도체 수출 통제의 실효성과 AI 반도체 공급망 전체의 규제 리스크를 단적으로 보여줍니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-          "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "BBC",
@@ -105,181 +273,59 @@
           "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Guardian",
-          "title": "Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed",
-          "link": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+          "name": "BBC",
+          "title": "What Jensen Huang's $1 Nvidia salary actually means",
+          "link": "https://www.bbc.co.uk/news/videos/c5742ymzkpyxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NYT",
-          "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-          "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html"
+          "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+          "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"
         },
         {
-          "name": "NPR",
-          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
-          "link": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
-        },
-        {
-          "name": "CNBC",
-          "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-          "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+          "name": "DW",
+          "title": "Nvidia chief Jensen Huang's salary slashed to $1",
+          "link": "https://www.dw.com/en/nvidia-chief-jensen-huang-s-salary-slashed-to-1/a-80186297?maca=en-rss-en-world-4025-rdf"
         },
         {
           "name": "CNBC",
-          "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-          "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
+          "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+          "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
         },
         {
           "name": "CNBC",
-          "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOd1V3S1YwcG9LbU13T3F5ellfWUNjbWwxLWs4Y2lYalVHaURCM0xfTTRDSzg2QnlPSTY4N2RXU1hlajNWNHQzZHZvRGdyV0YzZ0VsWkpLY2NvbU1SQ0IxMGhBNTJVMkgxRFBUOEJwbzRlUkl0QnI5NDg2QkJPbllWODB0MEpoYzVNNlA5Y24zT0liUdIBlwFBVV95cUxQRGJhYlFoTEozZ3BXOUVLVW5QUWQ2ZXp4c2hpZEEya2c0dzB0WDQwM0gtdnI1dmdYSDNBVHRBb3RsUEVkVEtXT0tTRUN3cGhuZndxVWJtdVZhd3d5M0J4dkdEeUJvSWE3eVJxVmZmZFNWcUx2UHI0WUNFSklyaHRlSU5ud3dneThRcHh2RHRuNnEtYjAxb0Jz?oc=5"
+          "title": "Nvidia’s China problem: A map through the indictments",
+          "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Jensen Huang Pledges to Remake Chip Business to Prevent Smuggling",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5"
+        },
+        {
+          "name": "NYT",
+          "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0lMSFRXWHBQNk8tZ0dfM0JCeDM3dXh6bTJGTUFvYldkenc3N19VZ2gxM1VGWXRpMmJLbFdIenY0cFB5N3hSRU9DZzFEUmNVeEdJYmhBb1J0RkpPTVM2dV9IcTZWcENCMHphTlJsN2tZRXZKNDJ0NDVVYVRSUnBCT0h4bXFLR1NVMWc?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "NVIDIA Stocks Move Lower 0.53% as Delayed 10-Q Discloses SEC, DOJ and Commerce Probes",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5mREYzMjQtSHg0Vlp0dkdWYVlDYlpIQnJLRV81SDNZaHBkNzhPakVNQzZRdTFTejhTa283MTlnazh0MzNUSjJGdTlvREpZNENxWEV5RnpaQWpDS1JRQ2JpMmdwU25hb1BBa0tsejdYVVZ1aXVDd1UwRWlLS0Q?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia CFO Colette Kress gets eye-popping payout for 11-day stint filling in for CEO Jensen Huang",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSXJZZFF4NW94eVJaZ3h1QzhBdm53Yk9Hb0F3b2p0QmVJYU5CdkNMalhBM0NMS2FUX0dHTVdOcHN3ZEgxYU9ZblRfcHlFRk45NldKOTZnWkEtbkc3V2NzNWpFVmdpTk9fOUF1RXBtRTRVV1NUcnV2MzZucmF6SUF5RUhqRmFaWVpfRG1iX3NvaGJNNmRQWkJsYlBB?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia just put a giant warning label on its own stock",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMlN5TW5rVlNNRE1qNFlRV0IwZ21SUkEtTXVQVHJTWUVhWUFHWTRXcExwTHpxaU9oSTUtUmVKRkFDb0hYUkhiem5SYnJuLUlGcXRiMjZ6enBSYUJQN1psUS15eWxoaWJqdnpoVFZEWGRYVi1SZEJWZXdXNUxHM0hUR29mcno0bF9CTEl6M2M2VWpFZ0ViMkxmSWE5ZFU0UUhEdFlSQmk1RTJCTmk0amVCaQ?oc=5"
         },
         {
           "name": "Ars Technica",
           "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
           "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVzQzaERYSTM2amtaVGlUWmZnREk2SXBuU01FVDBKLXpWdmRTN0ZWMm12WF9wT19lZFcyMVNMNGpva2Q1bVVYVXNoU2h3c3Y3U3pRdnBUelNZMWlIbloxTjJwcTBtTE9zcldrbjhXcXhhVlFTYzg3RzdZemY4d3QzZ3o0NmxfdzNxVFJtU0F3Tm0yMG1lMjFSZ2xHemtjdTVsb2c4QU41QWZEN0M3b0dGd083ZDYybnpzTjVYZGdTcXhfOXc?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "title": "US House to consider bill with new China tech curbs amid Nvidia scandal",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c?oc=5"
-        }
-      ],
-      "llm_rank": 3,
-      "outlets": 6,
-      "score": 0.914
-    },
-    {
-      "rank": 3,
-      "category": "분쟁/안보",
-      "region": "중동",
-      "title": "예멘 후티, 사우디 수도 킹덤타워 타격해 13명 부상",
-      "short_title": "후티 사우디 타격",
-      "summary": "예멘의 친이란 후티 반군이 사우디아라비아 리야드의 상징적인 99층 초고층 건물인 킹덤타워를 발사체로 공격해 최소 13명이 다쳤습니다. 후티 반군은 사우디의 예멘 공습에 대한 보복이라고 주장했으며, 사우디 주도 연합군은 즉각 예멘 내 후티 거점에 반격을 단행했습니다.",
-      "why_it_matters": "걸프 지역 핵심 인프라를 겨냥한 직접 타격이 이어지면서 원유 수송로의 안전성과 중동 전역의 안보 위기가 한층 고조되고 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-          "link": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Houthis hit Saudi Arabia’s Kingdom Tower in latest attack on Riyadh",
-          "link": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
-        },
-        {
-          "name": "NYT",
-          "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-          "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Saudi-led coalition, Yemeni government attack Houthis after Riyadh strike",
-          "link": "https://www.aljazeera.com/news/2026/12/9/saudi-led-coalition-yemeni-government-attack-houthis-after-riyadh-strike?traffic_source=rss"
-        },
-        {
-          "name": "NPR",
-          "title": "Iran-backed Houthi rebels strike skyscraper in Saudi capital",
-          "link": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
-        },
-        {
-          "name": "DW",
-          "title": "Houthis hit Saudi Arabia's iconic Kingdom Tower, 13 injuries reported",
-          "link": "https://www.dw.com/en/houthis-hit-saudi-arabia-s-iconic-kingdom-tower-13-injuries-reported/a-80174459?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "Washington Post",
-          "title": "A 99-story skyscraper is struck as Houthis attack symbols of Saudi power",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEFDcW9uMzVseXJFall2Y1BIbXVrWlloV21aNlR2b0JvMjJXYVczUTdCTGFlTDQ3VlVSRDN0enlvalItYW14dHVUd3FvX2ZaaDNsZDNLR1o2Qk1XMzJoTUFTalIzMXZvTEFPVkljbWhnMkVGdkZaV1FJTzVUVG51YmR6d2dpSjJRQ2lZcDlNOEhxNHRMX1BTdmFmd0Z2YUlUMkE?oc=5"
-        }
-      ],
-      "llm_rank": 5,
-      "outlets": 7,
-      "score": 0.829
-    },
-    {
-      "rank": 4,
-      "category": "정치/외교",
-      "region": "유럽",
-      "title": "독일 전후 최초 극우 AfD 주정부 장악에 유럽 충격",
-      "short_title": "독일 극우 집권",
-      "summary": "독일 작센안할트주에서 극우 정당인 독일을 위한 대안(AfD)이 표 대결 끝에 승리하며 제2차 세계대전 이후 처음으로 주정부 권력을 잡았습니다. 이에 따라 프리드리히 메르츠 총리는 당내 반란표 통제 실패와 리더십 부재라는 거센 비판에 직면했습니다.",
-      "why_it_matters": "독일 전후 정치의 불문율이 깨지면서 유럽 전역에 극우 포퓰리즘 확산과 정치적 불안정이 가속화될 위험이 커졌습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
-          "link": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
-          "link": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Who’s who in the all-male AfD cabinet appointed by Ulrich Siegmund in Saxony-Anhalt?",
-          "link": "https://www.theguardian.com/world/2026/dec/09/whos-who-in-the-all-male-afd-cabinet-appointed-by-ulrich-siegmund-in-saxony-anhalt"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Farage says he would speak to Germany’s AfD – and Burnham should too",
-          "link": "https://www.theguardian.com/politics/2026/dec/09/nigel-farage-germany-far-right-afd-andy-burnham"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
-        },
-        {
-          "name": "NYT",
-          "title": "The Far Right AfD’s Win in Germany Rattles Europe",
-          "link": "https://www.nytimes.com/2026/12/09/world/europe/germany-afd-far-right-saxony-anhalt.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Why has the far-right won power in Germany?",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
-        },
-        {
-          "name": "DW.com",
-          "title": "Germany: Merz vows to protect rights of everyone, including minorities",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR0loNzhPVjB1YThxRHNCZ2pJbUd3MHgxMFFZcmI4enJjZFNFQWRsNzdnTUh6SlZVUDQ4MG5jcndDd0kyR1U3WHBkM3JFQkNMT2RrNlYxenF2b0plR1g4bm1nVUd0TlRVWVJubHY0VDJrMjFqNG5ITlRfOVdKVVZLY1JSV245T3FfLTRFMTduUHQtZjJYVzFYZFlsYjd6eGFWYXRaNXQzWQ?oc=5"
-        }
-      ],
-      "llm_rank": 2,
-      "outlets": 4,
-      "score": 0.797
-    },
-    {
-      "rank": 5,
-      "category": "정치/외교",
-      "region": "중동",
-      "title": "이스라엘 아이젠코트, 연정 합의로 네타냐후 축출 눈앞",
-      "short_title": "이스라엘 총리 교체",
-      "summary": "이스라엘 야당 지도자 가디 아이젠코트가 초정통파 정당과 연립정부 구성에 합의하며 베냐민 네타냐후 총리를 대체할 과반 의석을 확보했습니다. 크네세트(의회)는 목요일 네타냐후의 사법 개혁 무력화와 새 정부 신임 투표를 진행할 예정입니다.",
-      "why_it_matters": "오랜 기간 지속된 네타냐후 집권기가 종식될 가능성이 커지면서 가자지구 및 중동 전쟁의 향방에 중대한 전환점이 마련될 수 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-          "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Knesset to vote on installing new Israeli government on Thursday",
-          "link": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
-        },
-        {
-          "name": "NYT",
-          "title": "Eisenkot Clinches Key Deal for Israeli Government Without Netanyahu",
-          "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html"
-        },
-        {
-          "name": "Reuters",
-          "title": "Israel's Eisenkot set to oust Netanyahu after sealing deal with religious party",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU29ReEU0Mk1mV0NnQ0N6bFF0MHVXOG53N0lEYk5sUG5rN0pHV0JTaW5rNWVKNFJSUDUyeVlhQmdsRUFDT1FHdVBGLUtKRTFaUk10dlZjZHljdkpTU29nQ09sbjNlV1NnRzJVMHVwWEJLMnB4di0yMnNqVmhrTUkzWTNrd2NvaFFPNHkzRTlxUFZ3b3NpbWVzeXFkdVR4UnJkRllfUEdibm0xczhIZGNpcm4xbnZqQQ?oc=5"
         }
       ],
       "llm_rank": 4,
@@ -287,180 +333,179 @@
       "score": 0.711
     },
     {
-      "rank": 6,
-      "category": "사회",
-      "region": "중동",
-      "title": "이란, 미 공격 여파 가스 부족과 독감 확산에 전국 폐쇄",
-      "short_title": "이란 전면 셧다운",
-      "summary": "이란 정부가 가스 부족 사태와 치명적인 독감 확산에 대응하기 위해 관공서와 상업시설을 전면 폐쇄하는 셧다운을 선포했습니다. 당국은 미군의 가스 인프라 타격으로 정제 능력이 마비돼 올겨울 심각한 난방 위기가 닥칠 것이라고 경고했습니다.",
-      "why_it_matters": "미국의 군사·경제 압박에 따른 에너지 인프라 붕괴가 이란 국내 사회 혼란과 체제 불안정으로 직결되고 있습니다.",
+      "rank": 5,
+      "category": "기후/환경",
+      "region": "글로벌",
+      "title": "지구 평균 기온 사상 첫 2도 초과…내년 역대 최고 기온 전망",
+      "short_title": "지구 기온 2도 첫 돌파",
+      "summary": "전 세계 평균 기온이 관측 역사상 처음으로 산업화 이전 대비 2도 이상 상승한 것으로 나타났습니다. 기상학자들은 기록적인 엘니뇨 현상과 온실가스 배출로 인해 다가오는 2027년이 지구 역사상 가장 뜨거운 해가 될 것이라고 경고했습니다.",
+      "why_it_matters": "파리 기후협정의 마지노선으로 여겨지던 2도 제한이 깨지면서 전 지구적 기후 재난 위험이 임계점에 도달했음을 시사합니다.",
       "sources": [
-        {
-          "name": "BBC",
-          "title": "Iran in public shutdown over flu outbreak and gas shortages",
-          "link": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "name": "The Guardian",
-          "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
-          "link": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+          "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+          "link": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change"
         },
         {
-          "name": "NYT",
-          "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-          "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-          "link": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html"
-        },
-        {
-          "name": "Reuters",
-          "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5"
-        }
-      ],
-      "llm_rank": 8,
-      "outlets": 5,
-      "score": 0.62
-    },
-    {
-      "rank": 7,
-      "category": "기술/과학",
-      "region": "글로벌",
-      "title": "AI의 암호 해독 위험성에 전 세계 사이버 보안 경고",
-      "short_title": "AI 암호 해독 경고",
-      "summary": "앤스로픽과 오픈AI의 최신 AI 모델이 인터넷 공통 암호 체계를 깰 수 있는 가능성을 보이자 앤스로픽이 보안 시스템 공격 차단 조치에 나섰습니다. 마이크로소프트 브래드 스미스 사장은 인류가 AI 안전에 있어 '빌려온 시간'을 살고 있다며 재앙적 위기 이전 규제 마련을 촉구했습니다.",
-      "why_it_matters": "기존 인터넷과 금융망을 지탱하는 암호 체계가 AI로 무력화될 수 있다는 우려가 현실화되면서 국가 차원의 사이버 방어 전략 수정이 시급해졌습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
-          "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "World on borrowed time with AI safety, Microsoft warns",
-          "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYT",
-          "title": "A.I. Encryption Alarm Bells",
-          "link": "https://www.nytimes.com/2026/12/08/world/ai-encryption-germany-aoc.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Inside the Freakout Over Encryption",
-          "link": "https://www.nytimes.com/2026/12/09/podcasts/the-daily/encryption-cybersecurity-ai-nsa.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-          "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html"
-        },
-        {
-          "name": "NYT",
-          "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc01GZWVoMGl2bHpPOHB6ZzZuSy0zYmFMaTBYNDVHdEd1b2t4T0Y1N01GalZjRWVwU3M0UzlVU0VOeEZlNVQxZWdkems5YmtlZFBqNjcxMnVlWkp1ZDZxRC1EeGh3blg3UkVRWWZkSHp5dFJfMVlLOXVPNGVUYjZQSVZCb2x5VHo4S19Qbg?oc=5"
-        },
-        {
-          "name": "Forbes",
-          "title": "Made Up AI Language ‘Neuralese’ Becoming Increasing Threat, Microsoft President Says",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPOVRvUkdFMGxHRmxSTVJwR3J2S2FXM2RubmdCYnRtR2lMRjJQay1KaGhrNzlTc3E2dzNEai1SS1FFdG0yZnhwbjVVUmt3dWQyYndoUkhhTFN0cjkwcHhieGlKeHlQNVpzNGo5VXhXUEhwdGw0SllvbUExMlByWTlES1RXdkQ5cFFXNzg4dmhoU1JhMkI4Z2ZaLXJiNTk1dGQ5QVQybUd1UFlBQlBCdWNkMldTTTRVUDF4VDE4aTVOamhiN1R6Mi1DRnpTLWFSTGlNZWJ3djBfdklkZw?oc=5"
+          "name": "Al Jazeera",
+          "title": "Global temperatures exceed 2 degrees for first time on record",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0hlX0hkOUdyV2VWaGRFMEJtWDBpV2I2aUJMMEZBX3AtclpGbE5VdGtxNGVGNG9idUo5Z1p4LVFjWm5rY2psVUVzd3dyN1BhYWZqdFlCMjFTZk9La0ZFbF96UjkwYzFBNmQ5RDdzUGJjbWdpTVBfRHo2VEtCREJsbG9ESk1RZlRvZUh1Z25KdzZxRWpaYU9xR1AydXBLUm40X2NzYmFB0gGrAUFVX3lxTE1GT1E3UDlNVUdodFJYSzlGa3F0WDZfQkFMcHJrN2hHVWNUZlpQUzNGVGVrc1JVVGYwS0YxOVlBZkRMMVpub3lFeXZ6bTAzVGZLN216U1VVdmF0SnZWaWFLek45RllwUG9sbHNRa2gybWN1Z01CcHltaHVqczh5UWFXaFl6dEI2U044bXEtbTBhd2ZuYV9JVlVUdUhmdjFjRUp2aEozUDdPcnhjZw?oc=5"
         }
       ],
       "llm_rank": 6,
-      "outlets": 3,
-      "score": 0.546
+      "outlets": 2,
+      "score": 0.466
     },
     {
-      "rank": 8,
+      "rank": 6,
       "category": "정치/외교",
-      "region": "미국",
-      "title": "미 루비오, 트럼프 비판한 젤렌스키에 \"배은망덕\" 직격",
-      "short_title": "미·우크라 갈등 격화",
-      "summary": "마르코 루비오 미 국무장관은 트럼프 행정부가 우크라이나의 승리를 원치 않는다고 주장한 볼로디미르 젤렌스키 우크라이나 대통령을 향해 '배은망덕하다'고 맹비난했습니다. 루비오 장관은 우크라이나 원조 중단 및 철군 위협을 시사한 트럼프 대통령의 방침을 전적으로 지지한다고 밝혔습니다.",
-      "why_it_matters": "미국과 우크라이나 간 신뢰 균열이 공개적으로 표출되면서 향후 대러 종전 협상에서 우크라이나의 입지가 크게 위축될 위기에 처했습니다.",
+      "region": "글로벌",
+      "title": "캐나다, 미국 의존 탈피 위해 사상 첫 해외 전담 정보기관 창설",
+      "short_title": "캐나다 해외정보기관",
+      "summary": "캐나다 마크 카니 총리는 동맹국과의 관계 균열 및 지정학적 변화에 대응하기 위해 사상 첫 해외 비밀정보기관을 신설한다고 발표했습니다. 캐나다는 G7 중 유일하게 CIA나 MI6 같은 독립 해외 정보기관이 없었으며, 이번 조치는 국가적 전략적 자율성을 확보하기 위한 결정입니다.",
+      "why_it_matters": "미국 중심의 전통적 정보 동맹 체제에서 벗어나 서방 주요국들이 독자적인 정보력과 안보 주권을 강화하려는 흐름을 보여줍니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-          "link": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+        },
+        {
+          "name": "NYT",
+          "title": "Canada Will Create Its First Foreign Spy Agency, Carney Says",
+          "link": "https://www.nytimes.com/2026/12/10/world/canada/canada-intelligence-spy-agency.html"
         },
         {
           "name": "Al Jazeera",
-          "title": "Rubio urges Zelenskyy to show US ‘gratitude’ after Trump remarks",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
-          "link": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss"
-        },
-        {
-          "name": "Meduza",
-          "title": "Zelensky says Trump administration doesn’t want Ukraine to win the war because it fears what would happen if Russia lost",
-          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPdkRWZFJrZ2tNaG1OYTlaNzlOY2RpenV3c3NCVWszeWRWZmRuZGtUUzVSLWx5WW90TXBNa3JXTW5pZktCRDRpdWhUa1ZpN1g3R1ROYTJLcFhPak1nOEt6LUtNMm5Pd0pmSVk4TFB0S3l3ZE1CQ3R6NnpFMlpDQTh2T1d3UG1KRU9oeF9UNW93YUlfZVVzOWQtNnMxT3JDQlI2dGJqOXNnT01yTTdzQ1haQUR1X0M0NXdzYjRsWFV2emkzQi1YUWhDMW00ejl6V2lxdEd5RnRYeWF2WmdwaU82LXQxdldoN3VNTUFYYV9Kd3Uwd9IB9wFBVV95cUxQMS1OTGt2cTM3Uy0yUlZjeDI5RDhrdC1vTEJwSkUtNVZocmNFRXJRX2NVSjZZSHlVcDFLZE1KRlhVWUZ0YUpNa0FpLVFuQ2JaaHliVUlwZy1sVmkzOG5kN28xTDBPYnExU2U1dS1RYmpPekQxa3FEaWluenQ5OFdmbkhoU0dHR1h2eXoteVJVck1Ob1poRnpIczl5eDk5b0NFU0FId0tiQVMwSld5S0R1ZEdHUW5naEttbzJOdXVlVUdnM0s4cHdNa0gzR3ctd0JDY2tiZHlVdlk1WUQ1UThzMDFRLXQxcV92enNHRkxkWV96emxQMkU0?oc=5"
+          "title": "‘Gap is being filled’: Canada’s Carney to launch foreign spy service",
+          "link": "https://www.aljazeera.com/news/2026/12/10/gap-is-being-filled-canadas-carney-to-launch-foreign-spy-service?traffic_source=rss"
         }
       ],
-      "llm_rank": 7,
-      "outlets": 2,
-      "score": 0.423
+      "llm_rank": 10,
+      "outlets": 4,
+      "score": 0.454
+    },
+    {
+      "rank": 7,
+      "category": "정치/외교",
+      "region": "동아시아",
+      "title": "한국 국회, 계엄 사태 관련 대법원장 탄핵소추안 가결",
+      "short_title": "한국 대법원장 탄핵",
+      "summary": "대한민국 국회가 비상계엄 사태와 관련된 혐의로 헌정사상 최초로 대법원장에 대한 탄핵소추안을 가결 처리했습니다. 이번 결정으로 대법원장의 직무가 정지되며 한국 사법부와 정치권의 대립과 긴장이 극도로 고조되고 있습니다.",
+      "why_it_matters": "비상계엄 후폭풍으로 한국의 최고 사법 수장이 탄핵 심판에 넘겨짐으로써 국내 정치적 불확실성과 사법 공백이 중대한 시험대에 올랐습니다.",
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "South Korea parliament impeaches chief justice over martial law cases",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQb3VFdTgyblVQQng5OU0yUERHMlJvRlJrMU5yNnFCRFNvaUtEZmZHVmZxLXJNdlA1ZUFkZTJmX0k5OW9yOXo0NlRPLURBWDBjRFJGRXl6V05ZeGNjak10MjQ0WVE3ZkJSUTVpR0o3dHFtbDJNaTlYNzRYZDNKWG9WRDZIc3k3dkRJRTdkMUpvOTRyN2hGZkRzdVhKcmpnSl9HcVBTa2x4LWVycUIzZ0k2UHVXT1czZ3hwRXRv?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 1,
+      "score": 0.429
+    },
+    {
+      "rank": 8,
+      "category": "분쟁/안보",
+      "region": "글로벌",
+      "title": "콜롬비아 대통령 전용 헬기, 드론 폭탄 공격 표적…1명 사망",
+      "short_title": "콜롬비아 대통령 피습",
+      "summary": "콜롬비아의 아벨라르도 데 라 에스프리에야 대통령이 탑승한 전용 헬기가 파스토시 상공에서 드론 테러 공격의 표적이 되었습니다. 드론이 인근 주택가에 추락해 여성 1명이 숨지고 부상자가 발생했으며, 정부는 이를 명백한 테러 공격으로 규정했습니다.",
+      "why_it_matters": "저비용 무인 드론이 분쟁 지역을 넘어 국가 원수 암살 시도와 도심 테러 무기로 확산되고 있는 위험한 현실을 드러냈습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Colombian president says his helicopter was targeted in drone attack that killed woman",
+          "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Colombia president says his helicopter targeted in drone attack",
+          "link": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+        },
+        {
+          "name": "NYT",
+          "title": "Twin Drone Attacks in Colombia Signal Growing Targeting of Cities",
+          "link": "https://www.nytimes.com/2026/12/10/world/americas/drone-attacks-colombia-pasto-catatumbo.html"
+        },
+        {
+          "name": "DW",
+          "title": "Colombia president says he was targeted by drone strike",
+          "link": "https://www.dw.com/en/colombia-president-says-he-was-targeted-by-drone-strike/a-80186004?maca=en-rss-en-world-4025-rdf"
+        }
+      ],
+      "llm_rank": 12,
+      "outlets": 4,
+      "score": 0.369
     },
     {
       "rank": 9,
       "category": "분쟁/안보",
-      "region": "동아시아",
-      "title": "북한, 동해상으로 탄도미사일 여러 발 기습 발사",
-      "short_title": "북한 미사일 도발",
-      "summary": "북한이 김정은 국무위원장의 방중 직후이자 미·중 정상회담을 앞둔 시점에 동해상으로 여러 발의 탄도미사일을 발사했습니다. 한국 군 당국은 추가 도발에 대비해 감시태세를 강화하고 비행거리 등 세부 제원을 정밀 분석하고 있습니다.",
-      "why_it_matters": "미·중 정상의 외교적 대화를 앞두고 존재감을 과시하며 한반도 및 동북아 정세를 둘러싼 긴장감을 끌어올리려는 의도로 풀이됩니다.",
+      "region": "중동",
+      "title": "예멘 후티 반군, 사우디 리야드 초고층 빌딩 타격…13명 부상",
+      "short_title": "후티 사우디 수도 공격",
+      "summary": "예멘 후티 반군이 사우디아라비아 수도 리야드 중심부의 상징적 건축물인 킹덤 타워를 직접 타격해 13명이 부상했습니다. 미국의 대이란 제재 강화 국면에서 발생한 이번 공격으로 걸프 지역의 군사적 긴장이 다시 급격히 고조되었습니다.",
+      "why_it_matters": "사우디 본토의 핵심 도심이 직접 타격받음에 따라 중동 지역의 안보 위협이 다시 산유국 핵심 인프라로 확산될 위험이 커졌습니다.",
       "sources": [
         {
-          "name": "Reuters",
-          "title": "North Korea fires multiple ballistic missiles towards sea, South Korea says",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTk5HNC1yMGlxRXVhS3FnYS13N0RRQTdid1VLZUozNmxzanl1WmRVNjVzRU5iNE5aV2FrXzBmUmI0TVdjdDhFZVNLNWVOTkFRTmZhbU45RzdqTWhuczI0azNXR2laNG02bjh6Q29MZG5xTDlwcTVDYjh0SjdITldZMEt0R2t2d0l2UWZ6QTE2aUhUQWcyZDdOcU9ZeU9qWHk3ZUx0X29VWEJCNFNIWHlEa25kUVVnSExHWFZoSW1qck1GZ2h3ek1ZTkJNelI?oc=5"
+          "name": "PBS",
+          "title": "Houthis strike central Riyadh with direct hit on Saudi landmark",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSURoSGMxSm56OUliS19sRE5hTE43VzJxLXhHUXB6MTVUOXZmS29HTFdRamY1R3ZNazdtRXB0NUJON1FJTEhUVVh3RkVGWjJqRjM5UHZjUnpGYjZLWUNNc0prS0dfejlYVVROeUdQUlI2dzA5SzVjcUotRk1pWE5WOFhqNS1jdVRaOW9SRlF2UF9nVWVJemRKM0ozeWtReEtYRU8yVUdBS0M5T0ZFMG9SMA?oc=5"
         }
       ],
-      "llm_rank": 9,
+      "llm_rank": 7,
       "outlets": 1,
-      "score": 0.257
+      "score": 0.343
     },
     {
       "rank": 10,
       "category": "정치/외교",
-      "region": "기타",
-      "title": "캐나다, 대미 의존 탈피 선언…'노스 스타' 외교안보 발표",
-      "short_title": "캐나다 대미 탈피 선언",
-      "summary": "캐나다 카니 정부가 20년 만에 전면 개편된 새로운 외교 정책 '노스 스타'를 발표하며 특정 파트너국에 과도하게 의존하지 않겠다고 선언했습니다. 이는 트럼프 행정부의 거듭된 관세 위협에 대응해 유럽과의 관계를 주춧돌로 삼고 중국·인도와의 관계를 다변화하려는 전략입니다.",
-      "why_it_matters": "가장 가까운 동맹이던 미국과 캐나다의 관계가 재편되고 서방 진영 내 다자외교 지형이 흔들리고 있음을 보여줍니다.",
+      "region": "유럽",
+      "title": "영국, 난민 송환 분쟁으로 에리트레아인 입국 비자 전면 금지",
+      "short_title": "영국 에리트레아 비자",
+      "summary": "영국 정부가 범죄자 및 거부된 난민 신청자의 송환을 거부했다는 이유로 에리트레아 국적자 전체의 방문 비자 발급을 전면 금지했습니다. 특정 국가 전체 국민을 대상으로 방문 비자를 금지한 것은 영국 역사상 전례가 없는 초유의 강경 이민 규제 조치입니다.",
+      "why_it_matters": "서유럽 내 반이민 정서와 강경 난민 정책이 전례 없는 국가 단위 입국 금지 조치로까지 비화되고 있음을 보여줍니다.",
       "sources": [
         {
           "name": "The Guardian",
-          "title": "Canada unveils new ‘North Star’ foreign policy plan to reduce reliance on US",
-          "link": "https://www.theguardian.com/world/2026/dec/09/canada-north-star-foreign-policy-plan-reliance-us"
+          "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits"
         },
         {
-          "name": "AP",
-          "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5"
+          "name": "NYT",
+          "title": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+          "link": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Why is the UK blocking visitor visas for Eritreans?",
+          "link": "https://www.aljazeera.com/news/2026/12/10/why-is-the-uk-blocking-visitor-visas-for-eritreans?traffic_source=rss"
+        },
+        {
+          "name": "CNN",
+          "title": "For the first time, the UK has banned citizens of an entire country from visiting",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FeS1CNHFxWWlaYTN3cG9ER1NBSm5vLUVEeGxUNXZfb0RoQUF1TExpSDVMbzRVamRtTU9xTWx3c0lWdXVUaE10MnZYaXNHcTMyRWVkRzA2ZldQd3VuWE41b3F4dlJmYVVIUy0tNHRvVkRGTFp5YnNSS2p2Rzg?oc=5"
         }
       ],
       "llm_rank": 11,
-      "outlets": 2,
-      "score": 0.251
+      "outlets": 3,
+      "score": 0.331
     }
   ],
   "digest": {
     "weekly": {
-      "text": "최근 한 주간 국제사회는 인공지능(AI) 기술의 급격한 발전과 지정학적 위기가 맞물려 큰 혼란을 겪었습니다. 오픈AI와 앤스로픽의 최신 AI 모델이 인터넷 암호 체계를 무력화할 수 있다는 위험성이 제기되면서 글로벌 사이버 보안에 비상등이 켜졌고, 엔비디아는 AI 반도체의 불법 대중국 유출 혐의로 법무부 기소와 의회 청문회 공방에 직면했습니다. 한편, 독일에서는 제2차 세계대전 이후 처음으로 극우 정당 AfD가 주정부 권력을 장악했고, 이스라엘에서는 가디 아이젠코트 야당 지도자가 연정 합의를 이루며 베냐민 네타냐후 총리의 축출을 목전에 두는 등 거대한 정치적 지형 변화가 이어졌습니다.",
+      "text": "이스라엘에서는 가디 아이젠코트가 이끄는 새 연정이 출범하며 베냐민 네타냐후 총리가 전격 실각했고, 독일에서는 전후 최초로 극우 정당이 주정부 권력을 장악하며 유럽 정치 지형을 뒤흔들었습니다. 미국 연방준비제도가 도널드 트럼프 대통령의 인하 압박 속에서도 기준금리 인상을 단행해 글로벌 증시가 급락한 가운데, 엔비디아의 대중국 AI 칩 밀수 파문과 AI 암호 해독 위험으로 기술 안보 불안이 증폭되었습니다. 아울러 예멘 후티 반군이 사우디아라비아 수도 리야드의 상징적인 마천루들을 연이어 타격하고 러시아가 유럽을 겨냥한 핵 위협 수위를 높이는 등 국제 안보 위기가 심화했습니다.",
       "days": 7
     },
     "monthly": {
-      "text": "지난 한 달간 세계 정세는 미국 트럼프 행정부의 출범과 고강도 관세 조치를 축으로 급격한 변동성을 보였습니다. 미·중 갈등이 심화되는 가운데 엔비디아의 젠슨 황 CEO가 대중국 AI 칩 우회 수출 논란과 의회 청문회로 타격을 입었고, 미 연준은 인플레이션 압력에 대응해 금리 인상을 단행했습니다. 중동 지역에서는 예멘 후티 반군의 사우디 주요 시설 드론 공습과 호르무즈 해협의 군사적 긴장이 고조되었으며, 우크라이나 전선에서는 혹한 속 에너지 인프라 파괴와 함께 서방의 지원을 둘러싼 마찰이 이어졌습니다. 아울러 유럽에서는 스페인 조기 총선과 독일 작센안할트주의 극우 정당 집권 등 정치적 우경화 흐름이 뚜렷해졌으며, AI의 암호 체계 해독 위험과 양자 컴퓨팅에 따른 전 세계 보안 위협이 새로운 글로벌 화두로 떠올랐습니다.",
-      "days": 16
+      "text": "미국의 광범위한 신규 관세 발표와 연준의 기습적인 금리 인상, 엔비디아를 둘러싼 대중국 AI 칩 밀반출 수사로 인해 글로벌 통상과 기술 공급망의 불확실성이 극에 달했습니다. 정치적으로는 스페인 총선에서 우파가 약진하고 독일에서 전후 첫 극우 주정부가 탄생한 데 이어, 이스라엘에서는 장기 집권하던 네타냐후 정권이 붕괴하는 대대적인 지각변동이 일어났습니다. 동시에 러시아의 우크라이나 에너지 시설 및 수도 공습 강화, 예멘 후티 반군의 사우디 본토 타격과 호르무즈 해협의 긴장 고조로 전 세계적 분쟁 리스크가 가속화되었습니다.",
+      "days": 17
     }
   },
-  "date": "2026-12-10"
+  "date": "2026-12-11"
 }
