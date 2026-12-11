@@ -1,0 +1,461 @@
+{
+  "headline_of_day": "이스라엘 정권 교체와 우크라이나 연말 휴전 합의 등 국제 정세가 요동치고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "이스라엘 아이젠코트 총리 취임, 네타냐후 극우 정권 퇴진",
+      "short_title": "이스라엘 총리 교체",
+      "summary": "군 참모총장 출신 가디 아이젠코트가 이스라엘의 새 총리로 취임하며 베냐민 네타냐후 전 총리의 극우 연립정부가 교체되었습니다. 아이젠코트 총리는 국가적 분열을 치유하고 대외적 신뢰를 회복하겠다고 약속했으나, 네타냐후 측은 새 정부 타도를 공언하며 강력 반발하고 있습니다.",
+      "why_it_matters": "가자지구 분쟁과 중동 정세를 이끌어온 네타냐후 정권의 실각은 중동 평화와 이스라엘 대외 정책의 중대한 전환점이 될 수 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Watch: Eisenkot is Israel's new PM, so what now for Netanyahu?",
+          "link": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
+          "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot’s first day as PM",
+          "link": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+        },
+        {
+          "name": "The Guardian",
+          "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+          "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change"
+        },
+        {
+          "name": "The Guardian",
+          "title": "World leaders welcome Eisenkot’s election – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+          "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot, Israel’s New Prime Minister, Faces Pressure to Change Course Quickly",
+          "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
+          "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
+          "link": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division"
+        },
+        {
+          "name": "NYT",
+          "title": "Palestinians React to New Israeli Government and Netanyahu’s Ouster",
+          "link": "https://www.nytimes.com/2026/12/10/world/middleeast/palestinians-gaza-israel-government.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Can Gadi Eisenkot deliver political change in Israel?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Israel’s ambassador to the US to resign amid change of gov’t: Reports",
+          "link": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+          "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+        },
+        {
+          "name": "CNBC",
+          "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+          "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
+        },
+        {
+          "name": "CBS News",
+          "title": "Israel's new prime minister Eisenkot likely to visit White House within weeks, U.S. ambassador tells CBS News",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLS01NlVsRDJyYmxtd29ELU1GSGcwVEtZVFBtYTdKMEZ2T3Z2MmVQYzQ5a2N1WTBXaFg0SFViVWV0YVhrcDFnanJOZWY4NlN1YnVRLXlsZmp0UlZrbVdydVNNdS1HeXBuMkt3TXhtUFVkcjZyRjFOSTVuNDludk9uM1M0M1M0R1I1MUg1Ull1a0NjVXlqXzBzdg?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORFB0N2g5dm1sN29aNDkwOHdDdEV4RFVPU0MzZFBBTkhEd0ppQVBjSW5pZHRBSTRKeHVVS3otUDJCNUpZSXI5ckVQN3NHV0dCdFdtQkhwVENHc2YtLXR1WE45RkVoVlVGMHB4cm9CWmhmYTBrb2p5ejhCM2NIX2VQdkhPdjR2M3lWdmNlTTM0UDlyQkJhck01OERaSWk4M2Z2THEtQ3FiS0N5eEFCUU1fMlhmb1nSAboBQVVfeXFMTWhkOTRKcl9iWWZxa1FsaWpaa25xejM5MHlFMVpxU2MwUkMtT0dmY3d6MEpzTFZRaFF0Nk9lQmd4bUxNclY4eUF3dEFhRkhjWlRJLXBJWTRYaEg2dUttZVhtNEdQVGJuWUphdDJHV2dsSTllNU5jX045NlVCb2NsaTZUdGVTSEIyLWdRNzFKV3J4NTRWcEpiQnluZTRIS3hQbnNzeEJsbXltVzFiN2JacFZPQjc4UTQ4Q2h3?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 7,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "키이우 차량 폭탄으로 장성 사망·자포리자 버스 폭격 참사",
+      "short_title": "키이우 폭탄·버스 폭격",
+      "summary": "휴전 발표 직전 우크라이나 수도 키이우 중심가에서 발생한 표적 차량 폭탄 공격으로 군 장성을 포함해 4명이 사망했습니다. 같은 날 남동부 자포리자에서는 러시아군의 공습이 민간 대중교통 버스를 덮치며 최소 20명 이상이 목숨을 잃었습니다.",
+      "why_it_matters": "임시 휴전 발표 이면에서 고위 군 지휘관 암살과 무차별 민간인 폭격이 동시에 벌어지며 전장 불안이 극에 달해 있음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+          "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+          "link": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed in Kyiv – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing",
+          "link": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+        },
+        {
+          "name": "NYT",
+          "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital",
+          "link": "https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Kyiv car bomb kills general, 25 people dead in 'insane' bus strikes",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMU1KYk95V0tLdEVTTDZkd0wxNVJ5TUh1X2xfTnkzd21BRFNUTjZVQWt3dDZ1Smt5Vk9NMmpCZzVncndlUl9qemEtSGZmUzRIRjMwWkVFczA2cDRNaWtuaTdWVy1TMURMaXdoazBjLXRINHZIbG1RLUtYN3Bnb2MyRXJFMTFIdjJTOE54THE2NkxjUUpXSVIwazlJUnJnQQ?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 5,
+      "score": 0.834
+    },
+    {
+      "rank": 3,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "트럼프·푸틴, 우크라이나 연말 휴전 및 대규모 포로 교환 합의",
+      "short_title": "우크라 연말 휴전 합의",
+      "summary": "도널드 트럼프 미국 대통령과 블라디미르 푸틴 러시아 대통령이 새해 및 정교회 성탄절 연휴를 맞아 우크라이나 전선에서의 임시 휴전에 합의했다고 발표했습니다. 이번 합의에는 양국 간 3,404명 규모의 대규모 포로 교환 계획이 포함되었으며 볼로디미르 젤렌스키 우크라이나 대통령도 지지 의사를 밝혔습니다.",
+      "why_it_matters": "소모전으로 치닫던 우크라이나 전쟁에서 당사국 간 첫 실질적 임시 휴전이 성사됨으로써 종전 협상 재개의 시험대가 될 전망입니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+          "link": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+          "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+          "link": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
+        },
+        {
+          "name": "CNN",
+          "title": "Trump says Putin has agreed to two temporary ceasefires in Ukraine war over the holidays",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5iY1g3RUYxV3hwNVNSalIwdlk3c0FOZjNVYjNHRjM5NVJEclJmU2hweWJ5Yno3WDc5V0FuVnFBakg0YmNDUXplRjNmRU5tRnFfMU9kZ1lIcjJJMEZvTmh2eHJLcl9wTkdlQ0pTbGFOc295STFFeFBYbA?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 3,
+      "score": 0.717
+    },
+    {
+      "rank": 4,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "미 연준, 인플레이션 악화 경고하며 추가 금리 인상 시사",
+      "short_title": "미 연준 금리인상 경고",
+      "summary": "미국 연방준비제도 당국자들이 인플레이션 고착화와 AI 인프라 구축 등에 따른 서비스 물가 불안을 지적하며 추가 금리 인상 필요성을 제기했습니다. 시장은 추가 긴축 가능성에 흔들렸으며, 금리 인하를 지속 요구해 온 트럼프 행정부와의 긴장도 고조되고 있습니다.",
+      "why_it_matters": "미국의 고금리 기조 장기화 우려는 글로벌 금융시장의 유동성을 위축시키고 한국을 비롯한 세계 각국 통화정책에 큰 부담을 줍니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+          "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+          "link": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+          "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+          "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+          "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5"
+        },
+        {
+          "name": "TheStreet",
+          "title": "Goldman Sachs sees a troubling signal in the Fed’s latest decision",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmlKblNVUGQ0NlFiUFBsTUNDcWU1OUZKVE80Z0cyNkNIS1FXb3NwamMwYURibk9oWnRsMWxWVVB0RkxnQ0R4OUNhUmdJeHZ0TXB4dkhMeTU1SEo1WHZ3bkZsUWx1aFRORkhCRmEtMTNMTnJvb0ZLR2NpS2otTm04WVJB?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd3hYcFR3M0xlWlJSS2lsNVZIbGt0NnhWaGdxajhOQzRkaHpkZlRXX0NTcTdzQ3pOVHBPTXNSYmtkTWFJS1hlSk5xTnZOUTNjOHN6Wkcyb0RPX2UzS21NVWJRaDhhRGFJZ0dXSndrZEdhanRyWlpQakV0R1FNVlBLNXlpZXI?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWG1xWnlZeS1jYmtBc0NHLTNhRW1MWDZkUDU4TF9YdllHQ2xMWGNobHpqOHR1amEyN1lqaUEzTDZiMHZuV2lDVy1zYm9GeXRLakoxbFVwUnh2M0tQY2dEVDdzTWtzR1JsQW95YVplMllqZ3ROdC04TTZPZ0g5ZmxwX1FJamphcExmVF9IRXFWbkVDck1fbnFPaXhldm44RGdMR3ZzcmRsNll4b0HSAbABQVVfeXFMTzAzMnlFTTNGbm9RS29jb1NTTHJTLTdDSUlHS1diU1pfaVppRTN3SGE5UzRNWVpybUo4UlNQcmtVS3l2bWVURmZhS1ZJSVhfaTRRMVc5RnZpYk92dXZpMWtLaTRvLVctdUdONG03Q3Y5aGx6TmRTaTMyRnltbDE4VnJaQWlVbHJsSHBmRWxnaTRzYmhLRmJERkZaTVl3eVJ4SWlOR1E2QmE5MkFST0prcks?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 4,
+      "score": 0.669
+    },
+    {
+      "rank": 5,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "젠슨 황, 엔비디아 AI 칩 대중 밀수 의혹에 미 의회 질타 직면",
+      "short_title": "엔비디아 CEO 의회 질타",
+      "summary": "엔비디아의 젠슨 황 CEO가 비공개 미국 의회 청문회에서 자사 AI 칩의 중국 밀수 문제 및 보안 규정 미준수 의혹과 관련해 의원들의 거센 질타를 받았습니다. 황 CEO의 쇄신 약속에도 불구하고 국가안보를 경시했다는 비판이 확산하며 엔비디아 주가는 급락세를 보였습니다.",
+      "why_it_matters": "미·중 AI 패권 경쟁 속에서 핵심 하드웨어에 대한 미국의 대중 수출 통제 압박이 한층 거세질 것임을 예고합니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+          "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Nvidia’s Bid to Allay Security Fears May Hit Its Customers",
+          "link": "https://www.nytimes.com/2026/12/11/business/dealbook/nvidia-huang-chips-neoclouds.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
+          "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+          "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Jensen Huang had another bad day in Congress",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQS1ZwcHN0N0hvMU05MDRRTWpxU0VNRV8wV0IxN1MtNy1ZeHpXRUp6Ulo5YVRfaWxNZUpiU0hMZ2Rkc1pHVmZSSDBQdHZMbmhhQk54VlREOC1fc0RBN1dha1RNWTRVWGdnRzBXZVNtN0RsaGRjd0EwVWNYUkpSNVRNNVBBMHcyUQ?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia stock tests a 13-year floor at a valuation not seen since 2008",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdWltTW9fV201REpzYzB0SmQwSDFtVmNoQTZjZjF3MFB4emdZSTV4dFVlVmhoLXlydl9ucExTLTZjRnFSRmQwQkE4cXpNZThfS24zNEUtSmtfRmI3aWxZaDVLblhZR1pVUXU3Zm93WE1MbVg5bjhlVDAxdXg2VHhUc21wVkIxbDFiV1FldjBReHZ6S0QxQW9hWVNnR1FERjlWNEtzejRwSGxydnJReUhqcFVQdUR6Q2xKbVNWNDhfdzBkZU04?oc=5"
+        },
+        {
+          "name": "The Independent",
+          "title": "Jensen Huang’s 11-day replacement as Nvidia CEO paid eye-popping $77,000 an hour",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZzRmRkVWeDZOanZPMUppekljSGFRREZyZVFwNlBlYWdwYkFNYXNkei1ySzNOMEdQWG9tU25rNlI4aUtXU1hTelpPOG5HYU50VDhMTnVRakNLcGdWaEVFQlZIeW1NRFNTMnNkRlFucmxMbnRJV3BPVkp6YlY1UTlmS1NpUXY2WXZUNHVlR3ZXTWlSX2lrRjdQQ0NTNThnSTMyVlFHLVVENl8yVlJuM3VNRkZMa2hXeWtyWGxz?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 3,
+      "score": 0.631
+    },
+    {
+      "rank": 6,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "6개국 출입국망 해킹…정상·유명인 여권 데이터 대규모 유출",
+      "short_title": "세계 정상 여권정보 유출",
+      "summary": "한 사이버 보안 연구자가 6개국 출입국 관리 시스템의 취약점을 파고들어 수백만 명의 여권 및 여행 정보를 열람할 수 있었음을 폭로했습니다. 피해 정보에는 에마뉘엘 마크롱 프랑스 대통령, 나렌드라 모디 인도 총리, 영국 해리 왕자 부부, 빌 게이츠 등의 민감한 개인정보가 포함되었습니다.",
+      "why_it_matters": "국가 핵심 출입국 인프라의 심각한 결함이 드러나며 전 세계적 국경 보안과 주요 요인의 신변 안전 관리에 비상이 걸렸습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
+          "link": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Prince Harry, Meghan, Modi and Altman named in massive passport data leak",
+          "link": "https://www.aljazeera.com/news/2026/12/11/prince-harry-meghan-modi-and-altman-named-in-massive-passport-data-leak?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Harry and Meghan among millions whose passport data may have been breached",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 4,
+      "score": 0.626
+    },
+    {
+      "rank": 7,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "미 연방정부 셧다운 위기 직면…임시예산안 의회 대치 지속",
+      "short_title": "미 정부 셧다운 위기",
+      "summary": "미국 연방정부의 자금 고갈 시한이 임박한 가운데 상·하원이 임시예산안(CR) 통과를 두고 막판 진통을 겪고 있습니다. 이란 관련 전비 제한 문제와 서머타임 표준화 법안 연계 등 돌발 쟁점들이 불거지며 예산 공백에 따른 정부 폐쇄 우려가 커졌습니다.",
+      "why_it_matters": "미국 정부 기능이 마비될 경우 연방 서비스 중단과 공무원 급여 동결 등으로 미국 내수는 물론 글로벌 금융시장에도 악재로 작용합니다.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
+          "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "title": "What is a US government shutdown?",
+          "link": "https://www.dw.com/en/what-is-a-us-government-shutdown/a-71119963?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC",
+          "title": "Daylight saving push jeopardizes government funding deal",
+          "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+        },
+        {
+          "name": "BBC",
+          "title": "Senate moves closer to averting US government shutdown",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RbWxKS3Y0cE84RzAyRm54RVV0cWNDRXBoekwwRlY1OEVZWWxxQ0d6WVQ0aEZST2VSU2ZWRGdOZDVLVEl3UERLSzdSaEh1MWhhMkw0TVM0MEtRNVk?oc=5"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 4,
+      "score": 0.454
+    },
+    {
+      "rank": 8,
+      "category": "경제/금융",
+      "region": "글로벌",
+      "title": "중동 긴장 완화 기대로 국제 유가 4개월 만에 최저치 폭락",
+      "short_title": "국제 유가 최저치 급락",
+      "summary": "이스라엘 새 정부 출범과 미국·이란 간 군사적 충돌 완화에 대한 기대감이 확산하면서 국제 유가가 4개월 만에 최저치로 떨어졌습니다. 글로벌 공급 과잉 전망과 중동의 지정학적 위험 프리미엄 축소가 맞물려 원유 선물 시장의 하락세를 견인했습니다.",
+      "why_it_matters": "유가 하락은 글로벌 인플레이션 압력을 낮추는 긍정적 요인이지만, 에너지 수출국 및 정유·석유화학 업계의 수익성에는 직접적 타격을 줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Oil Prices Drop to Lowest Level in Months",
+          "link": "https://www.nytimes.com/2026/12/11/business/oil-stocks-iran-israel.html"
+        },
+        {
+          "name": "Barron's",
+          "title": "Israel Replaces Netanyahu. Why Oil Prices, Exxon and Chevron Stocks, Are Slumping.",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LVzlJcjN6d2JCZDN4TGxBdFVGNDVmUlZ4WXlZb0dKbElYTEhxQjNOT2pKNV93RWRFVUg2andkLTFnTFF5UGNwU080RndWa3d1WW1Wd3YtS0dGRkZseDR0cld6MW5GMzdwY1k1SE1LVEhzWmxTLWFXSzlMWjA?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 9,
+      "category": "정치/외교",
+      "region": "북미",
+      "title": "캐나다, 최초의 독자 해외정보기관 창설 공식 발표",
+      "short_title": "캐나다 첫 해외스파이청",
+      "summary": "캐나다 정부가 국가 안보의 자주성을 확보하기 위해 사상 처음으로 독자적인 해외 비밀정보기관 창설에 나섰다고 밝혔습니다. G7 국가 중 유일하게 미국 CIA나 영국 MI6 같은 독자 해외 정보망이 없던 캐나다는 지정학적 동맹 균열에 대응해 전략적 자율성을 키우겠다는 계획입니다.",
+      "why_it_matters": "전통적 파이브 아이즈(Five Eyes) 동맹에만 의존하던 캐나다의 정보 체계가 독자 정보 수집 체제로 전환되는 중대한 변화입니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Canada has been quietly building its first ever foreign spy service, Carney says",
+          "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Canada launches first foreign spy agency ‘to determine own destiny’",
+          "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 2,
+      "score": 0.38
+    },
+    {
+      "rank": 10,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "EU 예산안 협상 결렬로 우크라이나 추가 지원 불투명",
+      "short_title": "EU 예산안 합의 불발",
+      "summary": "유럽연합(EU) 회원국 간의 극심한 이견으로 차기 EU 장기 예산안 협상 마감이 다시 연기되었습니다. 이탈리아와 스페인 등 국내 정치적 갈등과 지출 우선순위를 둘러싼 대립이 겹치면서, 우크라이나에 대한 유럽 차원의 지속적인 재정 지원이 불확실성에 빠졌습니다.",
+      "why_it_matters": "미국의 지원 축소 우려 속에 유럽마저 예산 갈등으로 발이 묶이며 서방의 대우크라이나 연대에 심각한 균열이 발생하고 있습니다.",
+      "sources": [
+        {
+          "name": "DW",
+          "title": "EU's delayed budget showdown puts Ukraine support in 'limbo'",
+          "link": "https://www.dw.com/en/eu-s-delayed-budget-showdown-puts-ukraine-support-in-limbo/a-80202489?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Politico",
+          "title": "The EU’s year of chaos arrives a month early",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzJqQXdHbmhvWnkyQnJURTVJSUVMcDZleFZYU0JyMTYyN19ZZHY0Rm1VMkJHa2lTYXowTlc1T2dkNWYtaE5qRGM4MVhqTXhXdlp1RFdZc0YtME5WNjRfZy1TYl91WUc3VFN0YkpHakJWc1p2Rk5adDJjbUZ1cEtXb2xfT0Y0dlNhdUJvN0ZPc04zclAtWXBaU0ZIMzBjZDdqQ1JHSlBkVTdSeHJLNXNXdlY1TEJiVVFrTXRJ?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 2,
+      "score": 0.337
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "text": "이스라엘에서 가디 아이젠코트가 새 총리로 취임하며 베냐민 네타냐후의 장기 집권이 막을 내렸고, 트럼프와 푸틴 간 합의로 우크라이나 전선에서는 연말 임시 휴전과 포로 교환이 추진되었습니다. 반면 미 연준은 트럼프 대통령의 인하 압박을 뚫고 기준금리를 전격 인상해 금융시장에 충격을 주었으며, 엔비디아는 AI 칩의 대중국 밀수출 의혹과 젠슨 황 CEO의 의회 청문회 파문으로 심각한 후폭풍을 겪었습니다. 또한 인공지능 모델의 기존 암호 체계 해독 위험이 가시화되면서 글로벌 사이버 보안과 가상자산 시장이 크게 요동쳤습니다.",
+      "days": 7
+    },
+    "monthly": {
+      "text": "미국의 관세 부과와 대중국 반도체 규제 강화 속에서 엔비디아 AI 칩의 중국 밀반출 의혹과 젠슨 황 CEO 청문회 출석 등 미·중 기술 패권 갈등이 경제 전반을 뒤흔들었습니다. 정치적으로는 이스라엘에서 네타냐후가 실각하고 아이젠코트 연립정부가 출범했으며, 스페인 총선 야당 승리와 독일 역사상 첫 극우 AfD 주정부 장악 등 유럽 전역에서 우경화 바람이 거세게 일었습니다. 아울러 러시아-우크라이나 전쟁과 사우디를 겨냥한 후티 반군의 드론 공습 등 지정학적 분쟁이 격화되는 가운데, 끈질긴 인플레이션에 대응한 미 연준의 금리 인상 조치로 글로벌 금융시장의 긴장감이 최고조에 달했습니다.",
+      "days": 18
+    }
+  },
+  "date": "2026-12-12"
+}
