@@ -1,0 +1,491 @@
+{
+  "headline_of_day": "G20 개막을 앞두고 미·러·중 긴장과 중동 및 발칸반도의 안보 위기가 교차하고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "세르비아 방산 폭약공장 연쇄 폭발…사망 14명·공급망 비상",
+      "short_title": "세르비아 폭발 참사",
+      "summary": "세르비아 수도 베오그라드 인근 바리치의 군용 폭약 제조공장에서 대형 폭발이 발생해 최소 14명이 숨지고 1,700명 이상이 다쳤습니다. 당국은 추가 폭발 위험에 주민들을 대피시키고 3일간의 국가 애도 기간을 선포했으며, 파괴 공작 가능성을 포함해 정확한 원인을 조사 중입니다.",
+      "why_it_matters": "발칸 최대 방산 제조국의 핵심 시설이 파괴되면서 유럽과 미국의 탄약 및 무기 공급망 차질 우려가 커지고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Smoke rises from site of Serbia blast as cause remains unclear",
+          "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Volunteers give mattresses and food to those displaced by Serbian blast",
+          "link": "https://www.bbc.co.uk/news/videos/cw0k6myvv1ldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+          "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+          "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Death toll rises to 13 as Serbia seeks causes of deadly blast at explosives factory – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+        },
+        {
+          "name": "NYT",
+          "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
+          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+          "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Death Toll Rises to 13 in Serbia Explosions",
+          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Serbia’s Arms Industry Sold to Ukraine for Years, Audit Shows",
+          "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+          "link": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Aid pours in for survivors of Serbia’s deadly factory blasts",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aid-pours-in-for-survivors-of-serbias-deadly-factory-blasts?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Massive explosion rips through Serbian sky early Saturday morning",
+          "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning"
+        },
+        {
+          "name": "DW",
+          "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+          "link": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC",
+          "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+          "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html"
+        },
+        {
+          "name": "AP",
+          "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHRyTDRlTndmQnFDVFBvY1ZwaHdXNVpjdmZkQ2N2VXBoV19VUFFrMjJWVkxOWldBTEVtb21xQ19JMV8yb0Z1cVhIZWdzQXlfZFN1cUl2UUZwQzhmTHZTXzJHODNKcDBoc1ZubEdEOWdkRGN6RXdRRVlJYkp4VXlVRzVPU0FtaENLT21HckQzalpOYk1OTXlQSVRPUzNqak5uZ1VqVw?oc=5"
+        },
+        {
+          "name": "Fortune",
+          "title": "Destruction of Serbian explosives plant leaves US and European military supply chains vulnerable",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOOUtaUzZYaTEwUzF6V1ZndEJEUGRlU2JpTjZVamE3a3Jyc3RVNFFpaUEwMldONG16YVozRHVBWHJWSm5EZGdLblpSZEtUMHk5a0c5YW1KaFdHRC1iSjFaakpKWHBXbTUxMVk2TXZwaTRQV25oVVRmOFRXRHdIb0NQX3F4SWJRdmIwam9jN2VqajRabDFMTGdRUUFQZUxrZXh5SjdxM1pzSTd3N2FQQkZXNHFfQ0xEdGg2cDFFd0w3V0x6OUFtcW5BVmhIbXE4ZnR0d09ldFMzei0?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 8,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "이스라엘 아이젠코트 정부 출범 직후 네타냐후 지지층 격렬 시위",
+      "short_title": "이스라엘 정권교체 갈등",
+      "summary": "가디 아이젠코트 신임 이스라엘 총리가 취임해 내부 통합과 서방과의 관계 회복을 선언했으나, 텔아비브 등지에서 전임 네타냐후 지지 수천 명이 폭력 시위를 벌였습니다. 유럽연합(EU) 등 서방은 신정부와의 외교 리셋을 추진 중이지만, 가자지구에 대한 군사 타격은 지속되고 있습니다.",
+      "why_it_matters": "네타냐후 퇴진 이후에도 이스라엘 내부의 극심한 분열과 중동 안보 전략을 둘러싼 불확실성이 지속되고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Benjamin Netanyahu endorses violent, racist Israeli anti-government protest",
+          "link": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
+          "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Thousands Heed Netanyahu’s Call to Protest Israel’s New Government",
+          "link": "https://www.nytimes.com/2026/12/12/world/middleeast/tel-aviv-israel-protest-netanyahu.html"
+        },
+        {
+          "name": "NYT",
+          "title": "A Chance for a U.S.-Israel Reset",
+          "link": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+          "link": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Israel FM Lapid says violent West Bank settlers are ‘terrorists’",
+          "link": "https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Jerusalem Daily: Israelis protest new government",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+          "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Protest against Israel's new government leads to arrests",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+        },
+        {
+          "name": "Axios",
+          "title": "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5lSjQtZ21OQnNyNEsyS3ZDaFVRbW9tVnRzUzF0UndYWjlRY3FGUWhXTEFuMjM5LUNZWFM0NVVhUGI4OEZfbE9UQkVDaW9za0pMdHlBbGZ0WlFvWUlEOWVmTjlZRWRZZ3hqZnFtdV9rZGZ4ZDdveVdzUFdR?oc=5"
+        },
+        {
+          "name": "FT",
+          "title": "Benjamin Netanyahu says bid to return to power has ‘only just begun’",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc25vY3otaEcxS0JYZFhUQWlydDBYN3NSd3ctSXJfcFZPb0FwaTY0SlRXQUs1UWNWRnhiemNXN1Zpdk5uYi1PVmtPWklkMG12WmpTdnF3Q0l5dGdlZHp5c1ZQdldxYnNiZldBeWdBTTNBam1YeFEyWjNIMTE0LVc0R2p2R3g?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Israel seeks diplomatic reset with the West under Eisenkot, but continues Gaza strikes",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaDhXWnh2X2YxR0ZvMUUxb1ZMd1JCd0psUDdCLTdFamVDay1RRW1jUHk2WnBuVlphaGplRXl6YWViTUJWWHFnZFAwelMzSDM4Zy1HZnRkRFlvYjZLMTZSN25lakRTLVdhWkNKTmVMbHpwZ2l2YkxnUDgwZmxEUUN3VnlMRTItUVh0Umt6dzlmZTZIb2w4dWVrNEg5U292TmtNZFRONlgxMXFhREVmenpBa09vTUs?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Eisenkot announces an Israeli inquiry into Oct 7 security failures, and other Mideast news",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q21TbHNjVTMxUzBXdEZ2cngwTzVsemRaNFVZWFN6LVBhX2lfM1JBSUR0ZzRnWW9qcGFMMHJNWFVkdUJFOTFNcjdzWm5PQlR1Q2VfUEx1T19tMnBxUkdOVTJKZVFBWUtrdTY1aGI4ZmNrRExNOTFrS0xvZlU?oc=5"
+        },
+        {
+          "name": "Politico",
+          "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUlBfYmNvRzJnQjdBVnNGODUtVHAyWmlOR0MwNTVaQzhBaVAxcjBhOExadk8zc3N5X0FTT29vVEtfR05VQWFvQVZOSkppczRVNERSSTVJbnFmVWJUZ1ZLTHB2Z2FsRVRsMWdrWFZQOXZhbktaT0pMU3Y4ZHRyR05MVS1wMUIzc0d3SUFFYjVSWkhtUVVvbi05RERGeTU?oc=5"
+        },
+        {
+          "name": "Ynetnews",
+          "title": "Eisenkot fires Netanyahu-appointed military aide, names his former chief of staff as replacement",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5TXg4bkMySzg2TWJXNWhrWUdJTjVXeTV5Unpfb0J3MFJlelo3ZHlpOXdBT0gtbmVXTVF6NUdLWEVFS2NYX2JkenkyR0ZLbldQeEtnWGVR?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 9,
+      "score": 0.957
+    },
+    {
+      "rank": 3,
+      "category": "정치/외교",
+      "region": "글로벌",
+      "title": "G20 정상회의 개막 임박…푸틴 화상 참여 논란·외교전 격화",
+      "short_title": "G20 개막과 외교전",
+      "summary": "미국 플로리다에서 열리는 G20 정상회의를 앞두고 블라디미르 푸틴 러시아 대통령의 화상 참석 계획이 알려지며 정상 간 긴장이 고조되고 있습니다. 앤디 번햄 영국 총리는 회의장을 이탈하지 않고 푸틴을 직접 대면해 휴전을 촉구하겠다고 밝혔습니다.",
+      "why_it_matters": "트럼프 2기 행정부의 미국 우선주의 기조 속에 우크라이나 종전 구상과 글로벌 다자 협력 체제의 향방이 결정될 시험대입니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+          "link": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
+        },
+        {
+          "name": "NYT",
+          "title": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
+          "link": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html"
+        },
+        {
+          "name": "NPR",
+          "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+          "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
+          "link": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html"
+        },
+        {
+          "name": "Washington Post",
+          "title": "To influence diplomacy in the Trump era, nothing beats a trip to Florida",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnMtUmd5b3NmUklOX0dQWnNyZjZQYXV2bGpIaHpFczJRNlI0aGJHbUZmTmV3Xy1FSU8xNFpYQ2Y1TWVlS2UwaVdYU0Yzd05IU2hNMEFZV2lVdHpKXzV4Y00yS3JlNjRRbU5nZU05Tk53ZmNCb0FSbjctbElaaWVxZUlDZnVYU2h3b1dzR3FwaGgtT1ZGbjM1bkJCWEc?oc=5"
+        },
+        {
+          "name": "Washington Post",
+          "title": "Putin will join G-20 on Zoom, Trump says",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcm9YanpTY3BpMGVGSDBrU2tLZEtqNFA1RE5KTVFPUFJ4RVBfZ29nejREd3cwZlI5ZzAzeF9Yc0JnWF8xM0RYMC0zMUFWTmdHNnhYaGlFeWFtY2hfT1Zvai1icUhuX21QY2dxa2E5OWdNMk44blFrNHo2TWNKYW1mWDNDM2FLR1NyNUlNSlhwVkZUZw?oc=5"
+        },
+        {
+          "name": "Politico",
+          "title": "Burnham says he will try to confront Putin over video call at G20",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVJzcm5LM2I1cWNsdm1FaF9uSTZvZVFPYmkzaXBPZ0UzNHhRU1VTanQyMU5CWlNFdjJtWHB4ZEs1cVk5ZjRzMEVCdVZ5Y2xLSGZ6bTZ3UzVzOThXek9ac2VUR09rNHJ5SVlFbDV0dXQ0T2gzYVlSelNITmh4T1RJRHRqVENvR3ZJb3R6Q1ZnVS1sV2hOUjVucjczR3B4SXFMck1saGhR?oc=5"
+        },
+        {
+          "name": "Politico",
+          "title": "Trump wants to sell the G20 on US energy. His own moves have made that harder.",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9NZnRlMmhaYXVfVmNUeVR5SW5UWE1iWXFMSml4cnEyZ3k2bmo4c19fSGx0VzVxbFhsRG9xM2lsQUR4U21pQWNMMDZCdXRoUTIxRTlhMGVSS0dVcm5jd2R5X0RRYmFTY2VtYmFDamtBaXZJVUpE?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 6,
+      "score": 0.871
+    },
+    {
+      "rank": 4,
+      "category": "경제/금융",
+      "region": "글로벌",
+      "title": "캐나다-인도, 전격 무역협정 체결…양국 관세 95% 철폐",
+      "short_title": "캐나다-인도 무역협정",
+      "summary": "오랫동안 외교적 갈등을 겪어온 캐나다와 인도가 양국 교역 품목의 95%에 달하는 관세를 철폐하거나 인하하는 포괄적 무역협정을 최종 타결했습니다. 마크 카니 캐나다 총리는 이번 협정이 양국 교역 규모를 대폭 확대하는 역사적 계기가 될 것이라고 밝혔습니다.",
+      "why_it_matters": "글로벌 보호무역 기조 속에서 신흥 대국 인도와 서방 선진국 간의 공급망 재편 및 통상 연대가 진전되고 있음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Canada and India will cut or eliminate most bilateral tariffs, Carney says",
+          "link": "https://www.bbc.co.uk/news/articles/cqp9deerlrgdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Canada and India Reach Sweeping Trade Deal",
+          "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "India and Canada strike landmark trade deal after years of tensions",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/india-and-canada-strike-landmark-trade-deal-after-years-of-tensions?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+          "link": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html"
+        },
+        {
+          "name": "Washington Post",
+          "title": "Canada and India reach trade deal to eliminate almost all tariffs",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdGtnQUFnaGhPel9UZTY2TG1fMlMyUHlqZnpPakpGYUhVNEsxTUtaaEsxeGtDU0Rrb2pfUnFNYy1UMzZmYUhWaHFuLW01ekc3SlhEWGRNQXZBR3RCb1RFYmlNVWcxYTl0RmpjaWMtQ21wTjR0ZWdhcXVSbUlDT1BiV3M2UUVBN0poZDVLOG96S1ppUHR5NmNuM242LUdNNDd1?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 5,
+      "score": 0.749
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이란 '호르무즈 유조선 5척 피격' 주장…미국은 즉각 부인",
+      "short_title": "호르무즈 해협 긴장",
+      "summary": "이란 혁명수비대는 주요 원유 수송로인 호르무즈 해협에서 유조선 5척이 기뢰에 부딪혀 화재가 발생했다고 주장했습니다. 반면 미군은 호르무즈 해협 내 피격 사실을 즉각 전면 부인하며 진실 공방이 벌어지고 있습니다.",
+      "why_it_matters": "글로벌 원유 수송의 동맥인 호르무즈 해협의 군사 충돌 위기는 국제 유가와 에너지 안보에 직접적인 타격을 줄 수 있습니다.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+          "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+          "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "Iran says five tankers hit naval mines in Strait of Hormuz",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5"
+        },
+        {
+          "name": "Institute for the Study of War",
+          "title": "Iran Update, December 12, 2026",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMENkMGk3bVRzWExsZkJyUHJvRkRUX3JhUkdyVkFPeE1uVDR3Z0hNQk5WNE82NzB0dkFobUR2a1lsMU1ERE9xSFctV2s2Ukx6OHBWVERyVFdlUU9kLU9vSjd2VEY2VlBrVU9DWGVXd0daanhncGxsbk00Qzc0WTdMaUJWbDQxZw?oc=5"
+        },
+        {
+          "name": "Axios",
+          "title": "Scoop: Saudi defense minister to meet Trump, urge deescalation in Iran",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdUNNMmZCNXo5WTE1RWMxREJkUVN0QUV5YUJHSW1haFVKMU9ZWUt0N1lZY1lsWnpFYkxJNHlHaHBjV1p2RlN2T0dEYVFGZEJtazNsazluVDVKQm42NllYcnVhSDZpNFlya0JGRDZ3UEhlUDBFNFJIakE5TnB3SHFDNkFPdmtRcHdLQjJoUA?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 3,
+      "score": 0.674
+    },
+    {
+      "rank": 6,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "엔비디아 AI 칩 중국 우회 수출 논란…미 의회 전면 조사",
+      "short_title": "엔비디아 칩 유출 조사",
+      "summary": "미국 정부의 대중국 반도체 통제를 우회해 엔비디아의 첨단 AI 칩이 중국으로 유출되었다는 정황이 포착되며 미 의회의 조사가 확대되고 있습니다. 하워드 러트닉 상무장관 내정자를 향한 비판과 함께 행정부 고위 인사들에 대한 증언 요구가 잇따르고 있습니다.",
+      "why_it_matters": "미·중 기술 패권 전쟁 속에서 반도체 공급망 통제의 실효성과 글로벌 테크 기업의 대중국 규제 준수 여부가 핵심 쟁점으로 떠올랐습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+          "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT3VfTHQ1UzJ3em1qUHVwcTdOd1hfQk4zZXZNb3dlOU0yTUMyNmRKa3lBbDUzNnhrZG1oSnp2UlVkZWpXNC02cVkyQl80V0szVzdfdF9BUVlSWUpFRzBDejZzb2pNTzNJc1lqVmREZ0VEZVJ6LW9UYU5xYmtYZDNlTWxnc2tINnduU2t6U2JHR3NwM3BZWm56NUcySlJWMGxRM1BkMGFORGVuallUdFo3YnFZUHZ5U3Fs?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia investors may be walking into a dangerous trap",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSm5BOGhJX3ltZ2ZwSW45NENzcjlYTTJnWFBpS3RlQndUV0tEWXNTM2g3cTBXOVVQVUNCMUJkZlJzcHRWMjA5Vm8yQl90TEYwZmVIWkxaNUI4REJfSURieXNpYnZ5aWI5bk13VkxiZm5YRTJyRFBTZFFKc19nMVN0ZFZFSzVUOWJ2Um5heTBIUktwRGg2Wm84N00zRm01LTdJMEstWW5zWEJXN19zdU5Oa2JyLUdxblB0?oc=5"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMmJWOWJxSGFYeWxjUTA2Q1A0X2cybklidU9mYlU2QUlhWGRtclNDUzQxRGRjUFhTQUpLRlFLa2g1bGJrV2VDZ0Q1bG5MakpHVDA0UmpJSnlmYkx0eWtPdlBWNWU3RERaQm1hYTFlbGpOWC1KNHhud19Sb0FrRUR2bERVNG55NE9nTEROMHlXZGhHdndCTGFuWk4xYU9ja1k0YlozbzFBMGJNenpWVHp4dzR5cU45bW1iZWZxVDZpNXY0dw?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWFV4WFBEM2lnZ2F1MDVQYklRN1hTeDJWa2Q3cXVrN0ZjN3MzeHJkMzh6WHJmSEl3R0xac2VKQ2tDeUx5eG5XWFktb1BuRjdONVpsb09VZG9FZGF3QzJzcmZ3Sll3b2dkX3ZUNWFENmI3T3IyMTdzWmxHcmNIX01jTzJMQ0hwSHpsRHNLQmp3NUthMDJfYkJPRFo4MXdjdkIyZmxUSkZYWQ?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "The AI infrastructure trade set for 2 key rebuttals as Lutnick heads for Congress: What to watch this week",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbk42UlJmMHRMQm5nMTlCSWRvMTNQdXhEdmZSbnh0cWhxTWZVRUJaUmNzdUZYRlNGblBRMVVHWFFHdlAzeUdXWGR4TnpqeG9rVmNKT1pHa0VUTmtwNWxmeHlYbHN2aWJmVXBBVXNzY3dyZjg3ZUlyam9QWl90WG1lQVNnWFNNYjBlMDItNlhLM1cyZ1Y0NHBURFVsZ0ZnaXdaek1Ca1ZPcE8wVEE5OHF5eUZxNFlzd3dyZ3VtckFNS0FlMVBfOEpsd2pwZ3dQdFd0RHF3N1Z4ZUdBM0J5SElKdk4ydmxPUlNka2hKbENPZkEzVHdi?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 3,
+      "score": 0.46
+    },
+    {
+      "rank": 7,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "미국 중간선거 최종 마무리…공화당, 루이지애나 결선 2석 확보",
+      "short_title": "미 중간선거 최종 확정",
+      "summary": "루이지애나주 하원의원 2개 지역구 결선 투표에서 공화당 후보들이 모두 승리하며 2026년 중간선거의 모든 선거 일정이 종료되었습니다. 이로써 향후 2년간 의회 권력 지형과 민주당의 하원 다수당 규모가 최종 확정되었습니다.",
+      "why_it_matters": "선거 결과가 최종 확정됨에 따라 트럼프 2기 행정부 후반기 입법 추진력과 의회 내 대치 구도가 윤곽을 드러냈습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
+          "link": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Republicans win final two seats in US Congress",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/republicans-win-final-two-seats-in-us-congress?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
+          "link": "https://www.cnbc.com/2026/12/13/republicans-louisiana-runoffs-midterms.html"
+        },
+        {
+          "name": "Washington Post",
+          "title": "Size of Democrats’ historic House majority is set after final midterm races",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDRudUtReVJHTDd3QV9qdEdPR0JsbWR3dlF4VEViSjlqWkpBb21uMnpaSEI5U0pLN1RkTjd2Ti1WaXplYU5ubnRpQmxxTTh1Tmtyb20wRk1URVNYU3lpTzAtaWh1M19WUGJMUHpVQjNwc2NCeVVZbXZLLVBsaHdzUkxHWFZ3RlRjeFdSWlFnR0R3Njh6S2N3WjF1ZUFDUHlfTUszdFc0c3Y4MHBKREVzOVRzaHZBd3UzM0xaWFR6X19rS2xBQ0NJ?oc=5"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 4,
+      "score": 0.454
+    },
+    {
+      "rank": 8,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "벨기에 총리, 예산 협상 파행 끝 사임…정국 혼란 심화",
+      "short_title": "벨기에 총리 사임",
+      "summary": "바르트 더베버 벨기에 총리가 수개월간 이어진 연립정부 내 예산안 협상 결렬에 책임을 지고 국왕에게 사직서를 제출했습니다. 벨기에 국왕이 사임을 수락함에 따라 국가 재정 계획 수립이 멈추고 새로운 연정 구성이나 조기 총선 가능성이 커졌습니다.",
+      "why_it_matters": "EU 본부가 위치한 벨기에의 정치적 공백과 재정 갈등은 유럽 내 재정 건전성 압박 문제를 다시 부각시키고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Belgium's prime minister resigns after failed budget negotiations",
+          "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+          "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 9,
+      "category": "분쟁/안보",
+      "region": "러시아/유라시아",
+      "title": "푸틴, 차세대 ICBM '사르마트' 실전 전투 배치 공식 선언",
+      "short_title": "사르마트 실전 배치",
+      "summary": "블라디미르 푸틴 러시아 대통령이 '사탄 2'로 불리는 차세대 대륙간탄도미사일(ICBM) '사르마트'를 실전 전투 임무에 공식 배치했다고 밝혔습니다. G20 정상회의를 앞두고 서방을 향한 핵 억제력 과시와 경고 메시지를 극대화한 것으로 풀이됩니다.",
+      "why_it_matters": "다탄두 탑재가 가능한 신형 전략핵미사일의 실전 배치는 미국과 나토를 겨냥한 핵 위협 수위를 한 단계 끌어올렸습니다.",
+      "sources": [
+        {
+          "name": "The Moscow Times",
+          "title": "Putin Says Russia Has Put Sarmat Nuclear Missile Into Operational Service - TASS",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObUY2T1ZhZUN5ZmlhVzdXbkJGazd0eTJnODVWMXUxeExPbGVNckZCTUtfb0E3NHo2cllyemFxS1E2elo5MEM1NTZ2aFBmRmQ0RVd2N203THN4Wkg1eVJST1BUYnQyZzhyX2U5UUFWNV9TNlk1ZE54bHhHN18wT2d4N1o2YnJhTDVobG5uQW5LbFEzSUpNeXlIcEpqWUl5bHFfbUVYb3hVZk9nZnMycGFHSzhnQUlodUktYjZxd1M3OS03blBJeXlj?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 0,
+      "score": 0.386
+    },
+    {
+      "rank": 10,
+      "category": "경제/금융",
+      "region": "글로벌",
+      "title": "엑손모빌, 450억 달러 규모 글로벌 LNG 플랜트 승인 추진",
+      "short_title": "엑손 대규모 LNG 승인",
+      "summary": "글로벌 에너지 대기업 엑손모빌이 모잠비크와 파푸아뉴기니 등지에서 총 450억 달러 규모의 대형 액화천연가스(LNG) 생산 시설을 최종 승인할 예정입니다. 엑손모빌은 미국 내 설비 확장과 LNG 트레이딩 강화를 병행해 글로벌 가스 패권을 확고히 할 계획입니다.",
+      "why_it_matters": "전력 수요 급증과 에너지 전환 과도기 속에서 글로벌 천연가스 장기 공급망과 에너지 시장 판도에 중대한 영향을 미칩니다.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+          "link": "https://www.cnbc.com/2026/12/13/exxon-lng-plants-mozambique-papua-new-guinea.html"
+        },
+        {
+          "name": "FT",
+          "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPR2dYNzJKR1NxTnZPSHJhdXRjUW1aVDlyWmJvOERsOFNPUEJwOGV5VzNIWnNPV2ZaWXZIQjBlb1c5Tk0wTUpYcFdIMUNhMEwxa01LcmxkUUt2TU5PcjV1bUZyQjZpbko1YWJxM29ndFROZVB2Yll6NWh2Qnk3dkpNdjFJZlM?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 2,
+      "score": 0.337
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "text": "이스라엘에서는 가디 아이젠코트 신임 총리가 취임하며 베냐민 네타냐후 극우 정권이 교체된 반면, 우크라이나 전선에서는 연말 임시 휴전과 대규모 포로 교환 합의가 추진되는 등 안보 지형의 변화가 나타났습니다. 경제 및 기술 분야에서는 미국 연방준비제도가 고착화된 인플레이션에 대응해 기준금리를 인상한 가운데, 엔비디아의 대중국 AI 칩 밀반출 의혹에 대한 사법 당국의 기소와 미 의회의 조사가 이어지며 시장 불안이 심화되었습니다. 또한 독일에서 극우 정당인 '독일을 위한 대안(AfD)'이 전후 최초로 주정부 권력을 장악하고, 세르비아 방산공장 연쇄 폭발과 예멘 후티 반군의 사우디 수도 공습 등 지정학적 위기가 지속되었습니다.",
+      "days": 7
+    },
+    "monthly": {
+      "text": "지난 한 달간 세계 정세는 이스라엘에서 네타냐후 총리가 실각하고 아이젠코트 중심의 새 정부가 출범했으며, 우크라이나 전선에서는 상호 공습 격화 끝에 연말 임시 휴전 협상이 모색되는 등 중대한 전환점을 맞았습니다. 미국발 대중국 반도체 통제와 엔비디아를 둘러싼 의회 조사 및 AI 안보 논란이 기술주를 흔들었고, 인플레이션 압박 속에 단행된 연준의 금리 인상과 미국의 신규 관세 발표는 글로벌 금융·무역 환경의 불확실성을 키웠습니다. 아울러 독일 극우 정당의 역사적인 주정부 집권, 스페인 정국 혼란, 예멘 후티 반군의 사우디 핵심 시설 공격 등 주요 지역의 정치·군사적 불안정이 지속적으로 이어졌습니다.",
+      "days": 20
+    }
+  },
+  "date": "2026-12-14"
+}
