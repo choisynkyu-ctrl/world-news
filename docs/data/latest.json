@@ -1,118 +1,98 @@
 {
-  "headline_of_day": "플로리다 G20에서 우크라이나전과 기술 패권을 둘러싼 글로벌 분열이 격화되고, 자연재해와 인프라 안보 위기가 겹치며 세계 질서의 불확실성이 커지고 있습니다.",
+  "headline_of_day": "미국발 통상·외교 지각변동 속에 러-우 대규모 포로 교환과 중동 불안, 첨단 기술 규제 변화가 맞물린 하루",
   "stories": [
     {
       "rank": 1,
       "category": "정치/외교",
       "region": "글로벌",
-      "title": "G20 정상회의 개막, 푸틴 화상 연설 두고 우크라이나전 정면 충돌",
-      "short_title": "G20 우크라이나 설전",
-      "summary": "미국 플로리다에서 개막한 G20 정상회의에서 블라디미르 푸틴 러시아 대통령이 화상으로 참석해 전쟁 책임을 부인하자 서방 정상들의 거센 반발이 쏟아졌습니다. 영국과 호주, 독일 등 각국 정상들은 푸틴에게 즉각적인 살상 중단과 종전을 촉구하며 거세게 압박했습니다.",
-      "why_it_matters": "트럼프 행정부 주도하에 열린 G20 무대에서 우크라이나 전쟁 출구 전략을 둘러싼 진영 간 균열이 정면으로 노출되었습니다.",
+      "title": "미국 G20 정상회의 폐막, 우크라이나 성명 제외로 동맹 균열",
+      "short_title": "G20 성명 우크라 제외",
+      "summary": "미국 마이애미에서 열린 G20 정상회의에서 발표된 선언문에 우크라이나 전쟁과 러시아의 침공에 대한 언급이 완전히 빠져 논란이 일고 있습니다. 독일 프리드리히 메르츠 총리 등 유럽 정상들이 러시아에 대한 압박을 강조하고 푸틴의 화상 연설을 비판한 반면, 트럼프 행정부는 독자적인 외교 노선을 추진했습니다.",
+      "why_it_matters": "전통적 서방 안보 공조 체제에 균열이 가시화되고 있음을 보여줍니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-          "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
+          "title": "'Some of them I do not like': Trump on G20 leaders",
+          "link": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "BBC",
-          "title": "Trade wars, real wars and the economics of the G20",
-          "link": "https://www.bbc.co.uk/news/videos/c6regrpnyv11o?at_medium=RSS&at_campaign=rss"
+          "title": "Diplomacy and Trump branding collide at G20 summit",
+          "link": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "title": "‘It needs to end now’: Albanese joins chorus of G20 leaders demanding Putin stop Ukraine war",
-          "link": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+          "title": "G20 declaration makes no mention of Ukraine war after Lavrov controversy",
+          "link": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
         },
         {
           "name": "NYT",
-          "title": "G20 Live Updates: Divisions Over War in Ukraine Show as Putin Addresses Summit",
-          "link": "https://www.nytimes.com/live/2026/12/14/us/trump-g20-summit"
+          "title": "G20 Live Updates: Trump Answering Questions After Summit Ends",
+          "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
         },
         {
           "name": "NYT",
-          "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-          "link": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html"
+          "title": "With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates",
+          "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Rubio, Vance and Musk Party With Russia’s Lavrov at G20 Dinner Hosted by Trump",
+          "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-rubio-vance-russia-g20-summit.html"
         },
         {
           "name": "Al Jazeera",
-          "title": "Russia-Ukraine war dominates discussions at G20 summit",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss"
+          "title": "Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"
         },
         {
           "name": "Al Jazeera",
-          "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss"
+          "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20?",
+          "link": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss"
         },
         {
           "name": "NPR",
-          "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
-          "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit"
+          "title": "Trump puts himself at the center of G20 in Miami",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
         },
         {
-          "name": "CNN",
-          "title": "G20 summit live: Global divisions over AI and wars are on display at G20 as Trump lets cameras inside session",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRkxRXzNFbGY1QkN0Z3F6cHV0ejdKMC01dXBIcm0wM1hDUnZNRExKaDAtNHp2RE1DVjM2TkdVUW1RZnl6ZkJSczVxb3luR3lmSFVlc2diazRQeTVCSnlubEt1YnRMMDUwd0NBVmdCalJLcFpSY21FeGltWEdyUkhydw?oc=5"
-        },
-        {
-          "name": "NYT",
-          "title": "G20 Summit Live Updates: Putin and Trump Spark Divisions Over Ukraine",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12c2xZTmV5NnRFMi1lY1hTWGpmWXpfUHlhWlN0djZLR2lfMUhZb0Rob1I2YkgwaVptVzY5eGk5b2QyNWVlbndIbUo4N0VObXNNcXp2anFnWjhJUDctSWtGdFBsck8zdHNkRm04?oc=5"
+          "name": "NPR",
+          "title": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
         },
         {
           "name": "Reuters",
-          "title": "Tensions over Ukraine war dominate opening of Trump's G20 summit",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5"
+          "title": "World leaders chart independent course at Trump's G20 summit",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5"
         },
         {
-          "name": "Reuters",
-          "title": "Western leaders denounce Putin over Ukraine at Trump's G20",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5"
-        },
-        {
-          "name": "DW.com",
-          "title": "G20: Germany's Merz confronts Russia's Lavrov over 'pointless' war",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObWdjX2lEdGFVNVNDbDJYbmN3ZlEwQkZuZ2xOTHNsQlFuT0xXeTVUbWY5Mng0RkRGYTFBb0RORHZhZkRydFF3Q3BkbkMwU3NTSnliaUpCNDNJWFVScTFTTjZaQXQ1c0VxdXNGVnFrYThWNXpjOW1wSUdKM0tZTUZsSThwZEJtaEI2QVhEQkFTOVplR3FsR1otSEJVU2VJUQ?oc=5"
+          "name": "Bloomberg",
+          "title": "Merz Basks in Trump’s Praise for His Dressing Down of Putin",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzFHV3Nva182NG1KZ2QtNmJUOVFncjZnMlZDYzdmNjhOS3F2M2M4bllpcU5RMHFQLTlqVGZrcnp6UzMwWThDX1dTbWFmOXllMnd0MnNIYk1LdEQ0OVpwNGZpNmJTZlRXWDkxY3ViWnFadHlGYjhCbzg3TWJodnMxRzJXRzdDX1VKa2VWRHlLVVlDM28xUmtaNDVic1l3TXpPVkRPckNLcXotbWR4clY0?oc=5"
         }
       ],
       "llm_rank": 1,
-      "outlets": 6,
+      "outlets": 7,
       "score": 1.0
     },
     {
       "rank": 2,
       "category": "정치/외교",
       "region": "중동",
-      "title": "이스라엘 새 내각, 10·7 하마스 기습 참사 공식 조사 착수",
-      "short_title": "이스라엘 10·7 조사",
-      "summary": "가디 아이젠코트 신임 총리가 이끄는 이스라엘 내각이 2023년 10월 7일 하마스 기습 공격 당시 당국의 안보 실패를 규명할 국가 조사위원회를 승인했습니다. 이에 베냐민 네타냐후 전 총리는 정치적 면피용 조사라고 강력히 반발하며 지지 세력을 결집하고 있습니다.",
-      "why_it_matters": "네타냐후 퇴임 이후 새 정부가 안보 실패 책임 추궁에 나서면서 이스라엘 내부 정치 구도와 대외 외교 노선이 급변하고 있습니다.",
+      "title": "이스라엘 새 총리 아이젠코트 취임 및 10·7 참사 공식 조사 개시",
+      "short_title": "이스라엘 새 총리 조사 착수",
+      "summary": "네타냐후를 꺾고 정권을 잡은 가디 아이젠코트 전 군 참모총장이 신임 총리로 취임하며 서안지구 정책 전환과 EU 관계 개선에 나섰습니다. 새 정부는 네타냐후 재임 기간의 과실을 포함해 10월 7일 하마스 기습 공격에 대한 전면적인 국가 조사에 전격 착수했습니다.",
+      "why_it_matters": "이스라엘 내부 정치 지형과 중동 분쟁 향방을 뒤흔들 중대한 권력 교체입니다.",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
-          "link": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
-          "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Trump to host new Israeli PM in Florida next week",
-          "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "The Guardian",
-          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
-          "link": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "link": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame"
         },
         {
           "name": "NYT",
-          "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-          "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html"
+          "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+          "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html"
         },
         {
           "name": "NYT",
@@ -120,152 +100,29 @@
           "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html"
         },
         {
-          "name": "NYT",
-          "title": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
-          "link": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html"
-        },
-        {
-          "name": "NYT",
-          "title": "A Chance for a U.S.-Israel Reset",
-          "link": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html"
+          "name": "Al Jazeera",
+          "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss"
         },
         {
           "name": "Al Jazeera",
-          "title": "What are the powers of Israel’s new October 7 commission?",
-          "link": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "EU’s Kallas headed to Israel for talks with new gov’t on potential reset",
-          "link": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Israel’s new prime minister announces October 7 investigation",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss"
-        },
-        {
-          "name": "NPR",
-          "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-        },
-        {
-          "name": "The Times of Israel",
-          "title": "Netanyahu rejects Oct. 7 state inquiry as a ‘political whitewash’; bereaved families welcome probe",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSko2RTduX1ZKcHNod180R0tVa1AxSGtGT0owY1QwYlVpbk5kQk1IY1ZTeHJGMnN1aXFOWVBWZHBTdTBuR0JPRTVnNUY5Y084cGJGUDg2M3BfNEM2UGVuUTc0TXBHR0d5NGZTMFpWSlFIOC1DNVN1RklUT3V5akthMng4eW0tbE1kbm00TlljZVVTaTQwZWIteWZzR1prN1ZxVC1nVG53OFd0ZDNkR2N3cDFCYTZ0b0hkN2luMDhuYWxTaGPSAcgBQVVfeXFMTUxfSWh1QXp6SkJPdTNnb2tEWjJGUFhJQWkxdVU0eVpPbDFZSTh2OEQ3TWRXX21xRkVHM2tjVE9iYzJWOGFnVm9ncXlycEdQTjVRT2NZYkFqblpTX1J3VEpuYldVaFZCc1VJSTl1Z3V2Vkt4WloyT19MZGZvbl9zd2pJWUgwWkMzTDlUTGpvc1JSUGI1VkRYNTF5ZXkzY1A5NTlzQzZsbEhXNjJ6TTRadG1vM0ptRFNiRXVFajJkWlNZbmlDSUt0bHY?oc=5"
-        },
-        {
-          "name": "Washington Post",
-          "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRmRzMEtfMVpCNVZEbVh4MnVaaXIzWkQza2NPZ2lNSWlzRl9TSXo1UTVzbklQQldQV01UZ2JKdW1seS1POXk4U3laY1U4Uk1iUkdwSl84bU4zVHFLdU5UTkFWTkpHTHU0V3dHdnBRaC1zdHRma1AtaEgzMmtyYW55QmViZ3padmRZT1h3ak5Nd1ZieldGemVsbjVwUHV1QVRNcGhSR2VQTlNwSlFHeWRuZjV0cnZpWk5CeEpQOUp3bmlzY2xu?oc=5"
-        },
-        {
-          "name": "Politico",
-          "title": "Von der Leyen: Europe ‘ready to reset’ with Israel’s new government",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUlBfYmNvRzJnQjdBVnNGODUtVHAyWmlOR0MwNTVaQzhBaVAxcjBhOExadk8zc3N5X0FTT29vVEtfR05VQWFvQVZOSkppczRVNERSSTVJbnFmVWJUZ1ZLTHB2Z2FsRVRsMWdrWFZQOXZhbktaT0pMU3Y4ZHRyR05MVS1wMUIzc0d3SUFFYjVSWkhtUVVvbi05RERGeTU?oc=5"
-        },
-        {
-          "name": "Euronews.com",
-          "title": "Israel to return ambassador to Spain as Eisenkot government seeks to mend ties",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV05lb1F1clNJUlV1aVNuR3JsTG1kVnd3Mlc3czdqX2xhLXlaTmRhbkY3ekx4NHQwdEVEZ3ExOE9OV2Z1Yjl4a3hZaEJDUHIzZlRxUUptTWxWV0x1ZUpKNElCREZzbzRmQlM1ZU5iRTZNOE9MajlDQWJaTkcyRXY0c0tic180eWFwaVFsMmNyd2lwNlpCUEZSUTRRZTFkS0dFWFRuQXN1NHoyc2VyaThuYTE0LWY?oc=5"
-        }
-      ],
-      "llm_rank": 3,
-      "outlets": 7,
-      "score": 0.914
-    },
-    {
-      "rank": 3,
-      "category": "사회",
-      "region": "동아시아",
-      "title": "중국 간쑤성 강진 발생…영하 혹한 속 최소 60여 명 사망",
-      "short_title": "중국 간쑤성 강진",
-      "summary": "중국 북서부 간쑤성의 산간 농촌 지역에서 규모 5.4~5.8의 강력한 지진이 발생해 수천 채의 가옥이 무너지고 최소 62명이 숨졌습니다. 120명 이상의 부상자가 보고된 가운데 구조 당국은 영하의 혹한 날씨 속에서 잔해에 갇힌 주민 수색 작업을 벌였습니다.",
-      "why_it_matters": "혹한기 취약 계층이 밀집한 산간 농촌 지역에 지진 피해가 집중되면서 대규모 인명 피해와 인도적 위기가 발생했습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-          "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Scores killed as earthquake strikes mountainous Chinese region",
-          "link": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
-          "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
-        },
-        {
-          "name": "NYT",
-          "title": "Earthquake in Northwest China Kills at Least 62",
-          "link": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html"
-        },
-        {
-          "name": "NPR",
-          "title": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-          "link": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-        },
-        {
-          "name": "NBC News",
-          "title": "Trump urges respect for Putin at G20 and powerful earthquake kills more than 60 in rural China: Morning Rundown",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEh2RzkyQ084YWVRY3pienRTQnhSbkVDVzFwT0s3eHVqY2VKY0JVcWdYVmtMcTZlZE44bmFrVTZSaUh6ZTA1b2p1QWZBaHRSaXcyNjg5cmVHa3ZnMUJCRTd4S29yYS1HNV92OTZZZXMxYm9la1Z1SkxScW1TYjhTTUZzeEI1MVdDNzdleFQ4aVhJeU9RZWVzNkpIYnZfT2lGbjM2NEUxZG1KV2Y2ekhXak9ENnUta2lZM0E?oc=5"
-        }
-      ],
-      "llm_rank": 2,
-      "outlets": 5,
-      "score": 0.877
-    },
-    {
-      "rank": 4,
-      "category": "분쟁/안보",
-      "region": "유럽",
-      "title": "세르비아 화약 공장 연쇄 폭발로 14명 사망…사보타주 의혹 증폭",
-      "short_title": "세르비아 폭발 참사",
-      "summary": "세르비아 바리치의 국영 폭발물 공장에서 대규모 폭발이 일어나 최소 14명이 사망하고 1,700명 이상이 부상을 입었습니다. 위성 분석 결과 2,000채 이상의 건물이 파손되었으며, 수사 당국과 유럽연합(EU)은 배후에 국가 차원의 사보타주나 테러가 개입했을 가능성을 열어두고 조사 중입니다.",
-      "why_it_matters": "유럽 전역의 탄약 및 화약 공급망에 직접적인 타격을 입히는 동시에 배후 공작을 둘러싼 동유럽 내 안보 긴장을 고조시키고 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
-          "link": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Satellite images reveal scale of Serbia blast damage",
-          "link": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Serbians return to devastated homes to collect belongings after deadly factory blasts",
-          "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
-        },
-        {
-          "name": "NYT",
-          "title": "Serbian Factory Blasts Fit a Pattern of Mayhem",
-          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-russia-ukraine.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
-          "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html"
+          "title": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+          "link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss"
         },
         {
           "name": "DW",
-          "title": "Serbian prosecutors probe deadly blast at explosives factory",
-          "link": "https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf"
+          "title": "Israel's new PM Eisenkot stirs hopes, reservations across the region",
+          "link": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-rdf"
         },
         {
-          "name": "FT",
-          "title": "EU calls for ‘terrorism’ probe into Serbia arms factory blast",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVzhvcjJpRWNYemxGRXdIcFN2akpmQ2ZPVGU0eFM4ZVZFTFJaVTZwaHh4bmVUaXY3U1AyX0pDSnNLQzY1NWxTMVhqOGg4Rk5ibUxpUnM3SHJVVWZPUWdsbVg5d2VmaUlxOXcyRGdxT2Z5YzdROGMtRW9nYWUzNzV0RERPVXE?oc=5"
+          "name": "Al Jazeera",
+          "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0xNWERLYmwtYVNXbzdnWGlpX01mWUdJRE0wSjVINkQtYWhHRUU4VTdFZEU1NkRRX3ZXSk9sRFU4X1dSV0JTQVNxbWY0NXFKMldFSjk4UW1RVDZHQWVYQ25sSDk0S0VjMzc2eTlEVXpXbk5hbFRSazlBaXRJbnEzYnlidV9HbmFveS1iVGN2b0MzUEVTUUhTZU5RZ0otM05mT0Nn0gGoAUFVX3lxTE9saHlSdzdQS21kcVRWZmtYNVU4SF9kcXpJanpTSTJ3dlFyektKNk9SWVF5VWlFZWtDRGZmM094dmVSRFNxN01lS3F1T1ZzOGg3YXh5M19uODJXajE3ZWl1UWZXR1B0cy1xeExxYURxNV9xX2dVU2V5WFR0TGM5b1pMVW43cWpHeWNHdG9ZUmNHbUd0TElERjZSa1NLRTJCSnY2ZW12N2I4Sw?oc=5"
+        },
+        {
+          "name": "PBS",
+          "title": "Israel launches Oct. 7 inquiry after years of Netanyahu resistance",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdUNuWXo1clVIb2NWMUMtOFZjTElST0xnSFBISmpURjRMYVJGXzFKakxJd2d1VDlzM1MyOEJTUXZlMVZyTm5wVUplRElmR2tpTC1hMUtwMkFxaE5qMXhkYUZjRG9SczBPRlZndTNVLWhOb3h0ejdnYmg5a1FQUnBBUTd6Nkc3TnY2TGJmalZJTVVGNUd2WnA1WGlBZjNLaVpT?oc=5"
         }
       ],
       "llm_rank": 5,
@@ -273,62 +130,67 @@
       "score": 0.749
     },
     {
-      "rank": 5,
+      "rank": 3,
       "category": "분쟁/안보",
       "region": "유럽",
-      "title": "영국 \"러시아가 에너지망 사이버 공격\" 지목…군사 대비태세 강화",
-      "short_title": "英 에너지망 러 해킹",
-      "summary": "영국 정부는 지난여름 자국 에너지 전력망을 겨냥한 사이버 공격의 배후가 러시아 연방보안국(FSB)이라고 공식 발표했습니다. 영국군 수뇌부는 주요 군사 장비 교체 공백기 속에서 러시아의 하이브리드 공격에 대응하기 위한 새로운 방어 및 전투 준비 계획을 수립했다고 밝혔습니다.",
-      "why_it_matters": "국가 핵심 인프라를 노린 러시아의 하이브리드 위협이 실체화되면서 나토 회원국들의 국방 및 사이버 안보 체계 전면 재편이 불가피해졌습니다.",
+      "title": "러시아·우크라이나, 개전 이후 최대 규모 포로 교환 단행",
+      "short_title": "러·우 최대 포로교환",
+      "summary": "러시아와 우크라이나가 아랍에미리트(UAE)와 미국의 중재로 벨라루스에서 전쟁 발발 이후 최대 규모의 포로 교환을 시작했습니다. 양측은 첫날 각각 500명씩 총 1,000명의 포로를 맞바꿨으며, 향후 3,000명 이상이 송환될 예정입니다.",
+      "why_it_matters": "종전 협상이 교착된 상황에서도 인도주의적 차원의 대규모 합의가 성사된 드문 진전입니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Some UK defence capabilities will soon be at lowest point, military chief warns",
-          "link": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+          "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "The Guardian",
-          "title": "UK has new plans to defend itself and Nato from Russian attack, defence chief says",
-          "link": "https://www.theguardian.com/politics/2026/dec/14/uk-has-new-plans-to-defend-uk-and-nato-from-russian-attack-defence-chief-says"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
-          "link": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer"
+          "name": "BBC",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "NYT",
-          "title": "U.K. Leader Blames Russia for Cyber Attack on Energy Sector",
-          "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html"
+          "title": "Russia and Ukraine Swap Record Number of POWs",
+          "link": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html"
         },
         {
-          "name": "CNBC",
-          "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-          "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html"
+          "name": "Al Jazeera",
+          "title": "Russia and Ukraine free 1,000 prisoners of war",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
         },
         {
-          "name": "AP",
-          "title": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5"
+          "name": "Al Jazeera",
+          "title": "Russia and Ukraine conduct largest prisoner swap of war",
+          "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
+        },
+        {
+          "name": "DW.com",
+          "title": "Russia and Ukraine exchange more than 3,400 prisoners of war",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSzlzOVdrcmcyMExzNllpLWludlpvUXh5MUo3Szlkby1ncExFNmhaQUQ3VElpMFpqYk1ZY01GbnplVEVtSWJnY3QyUEhtSkhCZ3VDNjZ1ak01YW1lODMyVHFyZW1pYVhvdlJWYnpZdDkzM24zMkVYLVdpbFdiVHRRMjRUblJobEhwV1JYNW8zaw?oc=5"
         }
       ],
-      "llm_rank": 6,
-      "outlets": 5,
-      "score": 0.706
+      "llm_rank": 2,
+      "outlets": 3,
+      "score": 0.717
     },
     {
-      "rank": 6,
-      "category": "경제/금융",
-      "region": "글로벌",
-      "title": "G20 미·중 담판 앞두고 희토류 대란과 반도체 통제 긴장 고조",
-      "short_title": "미·중 희토류·반도체",
-      "summary": "G20 계기 미·중 정상회담을 앞두고 미국이 첨단 반도체 수출 통제를 강화하자 중국이 희토류 수출 제한 카드로 맞불을 놓을 수 있다는 경고가 나왔습니다. 일부 핵심 광물 가격이 급등하는 가운데 네덜란드 등 동맹국 기업 ASML의 대중 판매 규제를 둘러싼 외교적 이견도 격화되고 있습니다.",
-      "why_it_matters": "핵심 광물 공급망과 차세대 AI 반도체 공급이 지정학적 무기화되면서 글로벌 빅테크 및 반도체 공급망 전반에 비상이 걸렸습니다.",
+      "rank": 4,
+      "category": "정치/외교",
+      "region": "동아시아",
+      "title": "트럼프·시진핑 G20 회동 앞두고 미·중 기술 패권 긴장 고조",
+      "short_title": "미·중 정상 올해 4차 회동",
+      "summary": "트럼프 미국 대통령과 시진핑 중국 국가주석이 G20 정상회의 계기로 올해 네 번째 양자 회담을 갖습니다. 백악관은 이번 회담에 대한 기대치를 낮추고 있으나, 양국은 AI 가드레일 논의와 반도체 수출 통제 등 첨단 기술 분야를 둘러싼 갈등을 협상 테이블에 올릴 전망입니다.",
+      "why_it_matters": "양국 정상의 만남 결과에 따라 글로벌 반도체 및 첨단 기술 공급망의 불확실성이 좌우됩니다.",
       "sources": [
         {
+          "name": "BBC",
+          "title": "What's at stake as Trump and Xi meet for the fourth time this year?",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "name": "NYT",
-          "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-          "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html"
+          "title": "G20 Live Updates: Trump Answering Questions After Summit Ends",
+          "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit"
         },
         {
           "name": "NYT",
@@ -336,122 +198,34 @@
           "link": "https://www.nytimes.com/2026/12/14/business/dealbook/g20-trump-xi.html"
         },
         {
-          "name": "CNBC",
-          "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-          "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html"
-        },
-        {
-          "name": "SCMP",
-          "title": "China could restrict rare earth exports if US passes new chip controls: analyst",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUGdWcEl6MU00X000Q0htdzI5YlloY1pDYXhnbS1DVnJnTzVvbTJ3anV0WGhUSDRHNjUtYjBtd0d4MW51M181UmNpeS0wRXB0TFVtb3NERnk3bVN4ZTZIelpzS1dBMjJzZndCWm1MM3NCcUR2N3lJNHROTndqdUo5ZEtnakFQYWJsTnhmRV91SXFCS3piRy1uZnNrU2VDUjR4THhxaUJBVjc1eWxqYXlFX1RsYU53Y2JzWEJjQzBhcmJUdzNlUURQU0lhaE5idkpNUGQ40gHTAUFVX3lxTE5EdTFURDlkRU1WQV9zeUVBZVdYazZ0Ui1YUG1ILXhXS3lFcmpUd0w1Nm5ZY3g3ckVLVUNrT3U4N1k5SWVrNEpwaU5ZWXJPMU5yRDJZeDN6YVlDaUtMS05vWGZBbGJISFNoODhweTU2ZW5EZ081Yi1EMDRvRVJ1d1RTOUdTWjkwT0tRTEp0QlJEUkNZYzF3NUJTdHdSczgyWjFpemZMeFNNT1VTcUFmdlBjdFhSZC14YnRPWXhpMTlob1FQdUdhN3N6VTBuV0c0eERUQkU?oc=5"
-        }
-      ],
-      "llm_rank": 4,
-      "outlets": 3,
-      "score": 0.631
-    },
-    {
-      "rank": 7,
-      "category": "경제/금융",
-      "region": "유럽",
-      "title": "BP, 60년 만에 영국 북해 철수…36억 달러 매각 합의",
-      "short_title": "BP, 북해 사업 철수",
-      "summary": "영국 에너지 거대기업 BP가 60년간 운영해 온 북해 유전 사업을 현지 세리카 에너지에 36억 달러를 받고 전량 매각하기로 전격 합의했습니다. 이번 결정은 수익성 중심의 사업 재편 전략에 따른 것으로, 내년 말 거래가 완료될 예정입니다.",
-      "why_it_matters": "유럽 해양 시추의 상징이었던 주요 메이저의 철수는 영국의 장기 에너지 안보 전략과 탈탄소 전환 정책에 중대한 전환점을 의미합니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-          "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "What's happening with BP's sell-off in the North Sea?",
-          "link": "https://www.bbc.co.uk/news/videos/cm5y15w1x743o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "BP announces $3.6bn deal to exit North Sea after more than 60 years",
-          "link": "https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"
-        },
-        {
-          "name": "NYT",
-          "title": "BP Strikes $3.6 Billion Deal to Sell Its Last North Sea Business",
-          "link": "https://www.nytimes.com/2026/12/14/business/bp-north-sea-serica-energy.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-          "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
-        }
-      ],
-      "llm_rank": 8,
-      "outlets": 4,
-      "score": 0.54
-    },
-    {
-      "rank": 8,
-      "category": "분쟁/안보",
-      "region": "중동",
-      "title": "이란의 미군 기지 타격과 트럼프의 공세 경고로 중동 전운 확산",
-      "short_title": "이란·중동 긴장 고조",
-      "summary": "이란이 미군이 주둔하는 쿠웨이트 공군기지를 드론으로 타격했다고 밝힌 가운데, 트럼프 미국 대통령은 이란에 대한 공세적 대응 가능성을 시사했습니다. 동시에 예멘 후티 반군과 사우디 주도 연합군 간의 유혈 공방이 이어지며 지역 전체로 충돌이 번지고 있습니다.",
-      "why_it_matters": "미국과 이란 간의 군사적 긴장이 재고조되면서 주요 원유 수송로와 글로벌 에너지 안보가 다시 위협받고 있습니다.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-          "link": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "How do the Houthis keep attacking Saudi Arabia?",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Yemen coalition launches dozens of attacks on Houthis along Taiz front",
-          "link": "https://www.aljazeera.com/news/2026/12/14/yemen-coalition-launches-dozens-of-attacks-on-houthis-along-taiz-front?traffic_source=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-          "link": "https://www.aljazeera.com/news/2026/12/14/opec-can-deal-with-instability-from-conflict-in-iran-and-yemen-al-ghais?traffic_source=rss"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss"
-        },
-        {
-          "name": "CNBC",
-          "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-          "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html"
+          "name": "AP",
+          "title": "Trump expands his Armenia-Azerbaijan peace push at the G20 as 3 nations join the Trump Route effort",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5"
         },
         {
           "name": "AP",
-          "title": "Iran claims a drone attack on a Kuwaiti air base used by the US military",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNR0JvRUVPY0pqMGg3SGpldHFaTTlsdnZ2NnVtUFBVNEF4VXdzdDNxZEx0NmQ1THRWQjBnXy1FOUtnOGl0MVVxd0pBSzUyS1RaUEZEVTBIckZqNUhGdm9SckZoeDdvOTA5NzJ6RmxrYnY1dnRhaDJKNjMyb0dua1JYV0ZsVVVjTXFNbVhjSjZvSWtnVmRUTlZj?oc=5"
-        },
-        {
-          "name": "The Jerusalem Post",
-          "title": "Iran-aligned Houthis say Saudi strike on Hodeidah hospital kills seven people",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52dnhmbXR6SE9sLTI0WGVfbzZfTUc4VG45REI4YjRteVViMW9rX2JDcWd3Y1NxYU94STFYWVFkWEwtM0NyWmxYMldIVFNEcVdHaUtJaDg0U1VWUDdY?oc=5"
+          "title": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5"
         }
       ],
-      "llm_rank": 9,
-      "outlets": 4,
-      "score": 0.497
+      "llm_rank": 3,
+      "outlets": 3,
+      "score": 0.674
     },
     {
-      "rank": 9,
+      "rank": 5,
       "category": "기후/환경",
-      "region": "중남미",
-      "title": "'아마존의 수호자' 브라질 원주민 지도자 라오니 추장 별세",
-      "short_title": "아마존 수호자 타계",
-      "summary": "아마존 열대우림 벌채 저지와 원주민 권리 보호 운동을 세계적 의제로 끌어올렸던 카야포 부족의 라오니 메툭티레 추장이 향년 94세로 세상을 떠났습니다. 그는 수십 년간 국제사회 및 환경운동가들과 연대하며 지구의 허파를 지키는 상징적 인물로 헌신해 왔습니다.",
-      "why_it_matters": "기후변화 대응과 생물다양성 보전의 상징이었던 거목의 타계로 글로벌 환경 운동과 원주민 영토 보호 정책에 큰 공백이 생겼습니다.",
+      "region": "글로벌",
+      "title": "‘아마존의 수호자’ 브라질 원주민 지도자 라오니 추장 별세",
+      "short_title": "라오니 추장 별세",
+      "summary": "아마존 열대우림 파괴에 맞서고 원주민 권익을 전 세계에 알려온 카야포 부족의 라오니 메툭티레 추장이 94세로 세상을 떠났습니다. 1980년대 팝스타 스팅과 함께 세계 순회 캠페인을 벌였던 그는 반세기 동안 환경 보존 운동의 상징으로 활동했습니다.",
+      "why_it_matters": "글로벌 생태계의 허파인 아마존 보호 운동을 이끌어온 상징적 거목의 타계입니다.",
       "sources": [
+        {
+          "name": "BBC",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "link": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "The Guardian",
           "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
@@ -471,46 +245,202 @@
           "name": "DW",
           "title": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
           "link": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-world-4025-rdf"
-        }
-      ],
-      "llm_rank": 11,
-      "outlets": 4,
-      "score": 0.411
-    },
-    {
-      "rank": 10,
-      "category": "기술/과학",
-      "region": "미국",
-      "title": "미국 NASA·에너지부 등 핵심 연방기관, 신종 AI 해킹 피습",
-      "short_title": "美 정부기관 AI 해킹",
-      "summary": "미국 항공우주국(NASA)과 에너지부, 특허청 등 주요 정부 기관들이 윈도 취약점을 파고든 신종 AI 기반 사이버 공격에 동시다발적으로 노출되었습니다. 이번 해킹 여파로 여러 주 정부의 실업급여 전산망이 마비돼 비상사태가 선포되는 등 공공 서비스 차질이 이어졌습니다.",
-      "why_it_matters": "AI 기술이 결합된 사이버 무기가 국가 행정망과 핵심 공공 인프라를 직접 타격할 수 있음을 보여주는 심각한 사례입니다.",
-      "sources": [
-        {
-          "name": "Reuters",
-          "title": "EXCLUSIVE: US space, energy and patent agencies hit by new AI hacking wave, data shows",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5"
         },
         {
-          "name": "Semafor",
-          "title": "Cyberattacks disrupt public services across US states",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUmhDd3FfWHV4REtpd3JPbFlmV1cyUklaZHRMSzVUSlZkZWF5TnVCSC1NVUVmb1U1bm4xbGtZN0o5dEdMQm4tSDJ6ODdkN0tpTzc4SnVQcUlSTk1iSW1PWm54QU9LSWlaVnVueUpPSkVvUGFiOXF1OUVwVGxFRDcxOE5YdEdqZlJfaFdRdGJ0TUJPRmw5NkZvTnVOYVk?oc=5"
+          "name": "Washington Post",
+          "title": "Raoni Metuktire, Indigenous leader who campaigned to save the Amazon, dies",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYVZ1aUxNQzJsSXJ5Z2ZIVmxPYTlOaU1Fa0pDaWl0Q0JZVWpXeFVvYzNfOWdEYjdDZ0pGbXFuNHhFeGZEdGRZUlVRU3VIOTdoMjcyNkNxUjc3NXRSa1E5d002WEVYSEQ0eExmb0N2emN1ZjdCVTVrNmU2c2tycWd1ajJHV1ZhNUZSNVd5Q1RrZURVOEtNVVNvNEJ1LW83MnVraVo2aGJzeHAwdExaYncyX255ZWI?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 6,
+      "score": 0.657
+    },
+    {
+      "rank": 6,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "호르무즈 해협 유조선 연쇄 공격과 후티 미사일에 중동 위기",
+      "short_title": "호르무즈 유조선 피격",
+      "summary": "핵심 해상 수송로인 호르무즈 해협에서 다수의 유조선이 이란의 공격을 받는 사건이 잇달아 발생했습니다. 동시에 사우디아라비아 연합군은 수도 리야드로 향하던 예멘 후티 반군의 탄도미사일과 드론을 요격했다고 밝혔습니다.",
+      "why_it_matters": "원유 수송 요충지의 안보 불안은 국제 유가 급등과 글로벌 해상 물류 차질로 직결될 수 있습니다.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Who’s in control of the Strait of Hormuz?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/15/whos-in-control-of-the-strait-of-hormuz?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+          "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY2xfVFBuMTFrSGF3MHdOa0ozYU5PejlxdGFXTlotQl9rX0p2N21iM3dMUXU1TmxFZE5BbG5pNnJOX18wWHJUM044ZHQ0RWpJVXkxUTRsWWFpdUs3YXZqWnJBUnJDRS1ZOWhzOFU4aERXdWVlel9BYjhiT0xpMDNyZG9NS2FKUl9md0tlbTJ3Sko0SUdhNHpMZVFjeDBaZXM3R2tHZnVuU1JoeWR6SHZwOUE0Y2NVNnY1NGF1TExtTDgzd250dF9nNXVVaVk?oc=5"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVUhhLUhMVHFrRjdMTGp1b1NOS1RJd3lxanl0RDRqeElEd3JweElQbnFWV1BFN3BXbzJKcWQ0R2RnZFMycGtzSEY0RDB1MV9NQmFKVUZIQWdMZG9LZl9zOHdSRkRuc0lwZjltOXhwcTRMUjZUVU4wS1hpTzk1N0Nic29kVTlHdWc4b01Dc2Q4MzYwSHJQdjlHbXQzSkFVT0xpdHFLbTU3UTdUNlg3SUgyc9IBtgFBVV95cUxOOE9YSS16akNNT0txOWVxY0FyN0ZNTHlLQnpLTm9tSnZuanFvTDlQWFNoRWhmX0xxT2ZYSjBVSG83TTFoZmgzMUNwM0xVRjRtSnZQeWhQT1k3OUgyZVd5R0haVmkwdHItcFBLLURmeDUzZldKY1RTUVBSUnJJZjB0TExNT01wV29YNjBNU0l0QXpPMzVpYlRjMVY2YUgxZ3VWNjhsRDZwT0VQNDRWSV9wVmNTTGdQQQ?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 3,
+      "score": 0.631
+    },
+    {
+      "rank": 7,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "엔비디아 주가 급락 속 대중국 AI 칩 공급 일시 중단",
+      "short_title": "엔비디아 칩 공급 중단",
+      "summary": "엔비디아가 미국 수출 규제 기준을 준수하던 일부 AI 칩의 중국 선적을 일시 중단한 것으로 전해졌습니다. 미 의회의 칩 밀수 조사와 기술 유출 감시가 강화된 가운데, 뉴욕 증시에서 엔비디아 주가가 하락세를 거듭하며 10월 고점 대비 시가총액이 절반으로 줄었습니다.",
+      "why_it_matters": "글로벌 AI 랠리의 핵심 기업이 미·중 기술 통제 압박에 직접 타격을 입고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+        },
+        {
+          "name": "DW",
+          "title": "Can the US stop Nvidia's AI chips reaching China?",
+          "link": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC",
+          "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
+          "link": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia stock declines 3%, erasing 50% of its market cap value since October peak",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Nvidia reportedly pauses AI chip shipments to China",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdC1qRXNoVTlOdWNvV0tNaXhqbzJHSUtkdVRSMGlPSHdkeVhreUVVc29VQzRGa19mZlRoSGM5eEVRZzFXU1hYRm01TzZRX01yUFk0Yk50NTZYOXpfZDJiYkxYeXQ2bmV1N2RpMnIyenpXYlYwMmItMExZalR3eldrbU5fd2NEQ3lJTVFSUWZ5MklJa0o4OE5lQ2N2ZFM?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 4,
+      "score": 0.54
+    },
+    {
+      "rank": 8,
+      "category": "사회",
+      "region": "동아시아",
+      "title": "인도 서벵골주 탄광 폭발… 광부 50여 명 매몰 속 유독가스 난항",
+      "short_title": "인도 탄광 폭발 매몰",
+      "summary": "인도 서벵골주 아산솔 인근의 한 석탄 광산에서 강력한 폭발 사고가 발생해 광부 50여 명이 갱도 깊은 곳에 갇혔습니다. 사고 현장에 고농도의 일산화탄소 등 치명적인 유독가스가 가득 차 구조대의 진입이 지연되고 있습니다.",
+      "why_it_matters": "열악한 산업 안전 기준이 낳은 참사로 대규모 인명 피해 우려가 커지고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Massive search operation after mine explosion in West Bengal",
+          "link": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Teams race to rescue at least 50 trapped miners after India coalmine blast",
+          "link": "https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine"
+        },
+        {
+          "name": "NYT",
+          "title": "Dozens of Miners Missing After Deadly Blast in India",
+          "link": "https://www.nytimes.com/2026/12/14/world/asia/india-coal-mine-explosion.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Toxic gas stalls rescue of 50 miners trapped in India coal mine",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+          "link": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast"
+        }
+      ],
+      "llm_rank": 12,
+      "outlets": 5,
+      "score": 0.449
+    },
+    {
+      "rank": 9,
+      "category": "기술/과학",
+      "region": "유럽",
+      "title": "테슬라 운전자 보조 시스템, 유럽연합 전역서 승인 획득",
+      "short_title": "테슬라 주행보조 EU 승인",
+      "summary": "테슬라의 운전자 보조 주행 기술이 유럽연합(EU) 전역에서 공식 판매 및 사용 승인을 받았습니다. 테슬라 측은 영국 출시를 위한 긍정적 계기라고 평가했으나, 시민단체들은 도로 안전에 대한 우려를 제기하고 있습니다.",
+      "why_it_matters": "유럽 전기차 시장에서 자율주행 보조 기술의 규제 문턱을 넘은 결정적 사례입니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tesla's self-driving system approved for whole of EU",
+          "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Tesla wins key EU nod for assisted driving tech, a boost in EV battle",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Tesla gets green light to sell its assisted-driving software across the EU",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQ1kza2xSWXJKZzAzd1UzOXpsSVlUX2JLdVBUTm5pemQyNXFpdXVZaFg4Mi1za3RiRGNsMVdDb2YwMWg4ZUN2NXZUdlMyZmstbUdwcWNUZnNtNjFjeHZDaTR1bmMtQ2M2akstOXhLYk8wVndINExZek9KdjJ1YTdDMXZ3Z195bjY0Qld0QUFqdzRyblZnQm5ZNW5QOTlJVTBUN2hEcEUxM3JNeGhlNGc?oc=5"
         }
       ],
       "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 10,
+      "category": "보건",
+      "region": "미국",
+      "title": "미 FDA, 여러 암 조기 판별하는 혁신 혈액검사 최초 승인",
+      "short_title": "다중 암 혈액검사 승인",
+      "summary": "미국 식품의약국(FDA)이 50세 이상 성인을 대상으로 여러 종류의 암을 한 번에 스크리닝할 수 있는 다중 암 조기 발견 혈액검사(MCED)를 처음으로 승인했습니다. 다만 암 전문의들 사이에서는 위양성 판정으로 인한 불필요한 후속 검사 위험 등 실효성에 대한 논쟁도 이어지고 있습니다.",
+      "why_it_matters": "혈액 한 번으로 조기 암을 발견하는 정밀 의료 상용화의 획기적 이정표입니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Blood Test Risks Fruitless Hunts for Cancer, Experts Warn",
+          "link": "https://www.nytimes.com/2026/12/15/science/grail-galleri-blood-test-cancer-confusion.html"
+        },
+        {
+          "name": "NYT",
+          "title": "F.D.A. Approves Blood Test to Detect Multiple Cancers",
+          "link": "https://www.nytimes.com/2026/12/15/business/cancer-detection-blood-test-grail.html"
+        },
+        {
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "title": "FDA approves 1st blood test to help detect multiple types of cancer",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGs2aDFVSUdLSHc1UlFVVTE5TTk1MVR0ZWxEZWI1UXQ3aVlUSU5tUGxrR3RXRllJVTU5Zkg2enFIS0YzM18wQlNfX043R3VTZVgzZU1sQjVrbUsxeVJjZ2ctcXdtOGtxT2ZSQTJmdDg2LVJaT0NNNExFM3NkNU8wUVFHUWVBaW9RdWRDMTE0a1ZGYUdxa0paX2JZYXRWd1hDSDZ4WmYzM21zUGvSAbABQVVfeXFMTkJGMUhyaUliekYxVDJBa1dvZmhmSGRtZnJWa1VDWi0xM3Q5VWxwa2ZBLU15WVo2YjVzRmJIWmdfbE5sT1VETW9WdmloM3J2YnZ0aVBMVmxsaFFxcVoybHFrUHZjb3BGNkpVWlpoNzg4WkxPRVZ1Sk9SbENUblBGVy02a0x4enBtbXVqNnpIdjB0WmRRMzEwSkdJMnJDcnpzMG8xWnBYWHFVVnhBbmR1cVk?oc=5"
+        }
+      ],
+      "llm_rank": 6,
       "outlets": 1,
-      "score": 0.343
+      "score": 0.386
     }
   ],
   "digest": {
     "weekly": {
-      "text": "이스라엘에서는 가디 아이젠코트 신임 총리가 이끄는 새 연립정부가 출범하며 베냐민 네타냐후 총리가 실각하는 등 중동 정세의 대격변이 일어났습니다. 경제·기술 부문에서는 미 연준이 트럼프 행정부의 압박 속에서도 추가 금리 인상을 단행한 가운데, 엔비디아의 첨단 AI 칩 중국 밀반출 혐의 기소와 보안 인가 논란으로 기술 규제 수위가 최고조에 달했습니다. 한편 트럼프 대통령의 중재로 우크라이나 연말 임시 휴전 합의가 발표되었으나, 세르비아 방산공장 연쇄 폭발과 후티 반군의 사우디 도심 타격 등 전 세계적인 안보 불안은 이어졌습니다.",
+      "text": "최근 7일 동안 미·중 간의 기술 패권 갈등이 심화되는 가운데, 미국과 EU는 AI 반도체 수출 통제 및 공급망 규제를 둘러싸고 긴장을 이어갔습니다. 중동 지역에서는 이란과 후티 반군의 공세로 호르무즈 해협과 사우디 리야드가 타격받는 등 지정학적 불안이 고조되었습니다. 또한 G20 정상회의에서는 우크라이나 전쟁과 러시아에 대한 제재를 두고 서방과 러시아 간의 정면충돌이 발생했습니다.",
       "days": 7
     },
     "monthly": {
-      "text": "미국의 주요 교역국 상대 신규 관세 부과와 연준의 기준금리 인상, 엔비디아의 대중국 칩 유출 의혹을 둘러싼 의회 조사와 주가 급등락이 겹치며 글로벌 경제와 기술 패권 경쟁의 불확실성이 심화되었습니다. 정치권에서는 장기 집권하던 이스라엘 네타냐후 총리가 실각하고 아이젠코트 연정이 들어섰으며, 독일 작센안할트주에서 2차대전 이후 처음으로 극우 정당이 주정부 권력을 잡는 등 각국의 권력 재편이 가속화되었습니다. 또한 우크라이나 전쟁의 혹한기 격전 속에서 연말 임시 휴전이 타결되는 한편, 예멘 후티 반군의 사우디 주요 시설 타격과 호르무즈 해협의 긴장 고조로 중동의 군사적 위기도 지속되었습니다.",
-      "days": 21
+      "text": "지난 한 달간 전 세계는 미국의 대중국 고강도 반도체 제재와 인공지능(AI) 기술 유출 의혹으로 글로벌 공급망과 기술주가 큰 혼란을 겪었습니다. 중동에서는 이스라엘 내각이 교체되고 예멘 후티 반군의 사우디 및 해상 공격이 격화되면서 정세 불안이 지속되었습니다. 아울러 러시아와 우크라이나 간의 공방이 이어지는 가운데 전 세계 평균 기온이 사상 처음으로 산업화 이전 대비 2도를 초과하는 등 기후 위기와 안보·경제적 격변이 겹쳤습니다.",
+      "days": 22
     }
   },
-  "date": "2026-12-15"
+  "date": "2026-12-16"
 }
