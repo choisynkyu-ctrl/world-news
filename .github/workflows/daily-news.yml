@@ -13,12 +13,15 @@ concurrency:
   group: daily-news
   cancel-in-progress: false
 
+env:
+  DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 45
-    env:
-      DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+    outputs:
+      kakao: ${{ steps.kakao.outcome }}
     steps:
       - uses: actions/checkout@v5
 
@@ -46,6 +49,8 @@ jobs:
         run: sleep 90
 
       - name: 카카오톡 전송
+        id: kakao
+        continue-on-error: true   # 실패하면 아래 kakao-retry 작업이 다른 서버에서 다시 보낸다
         env:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
           KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
@@ -68,3 +73,56 @@ jobs:
             fi
             rm -f "$F"
           fi
+
+  # GitHub 서버에 따라 카카오 접속이 안 될 때가 있어, 새 서버(작업마다 새로 배정)에서 최대 2번 더 보낸다
+  kakao-retry-1:
+    needs: run
+    if: needs.run.outputs.kakao == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      kakao: ${{ steps.kakao.outcome }}
+    steps: &kakao_retry_steps
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}   # 방금 커밋한 오늘 데이터까지 받는다
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 카카오톡 전송
+        id: kakao
+        continue-on-error: ${{ github.job != 'kakao-retry-2' }}   # 마지막 시도까지 실패하면 실행을 실패로 표시
+        env:
+          KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
+          KAKAO_CLIENT_SECRET: ${{ secrets.KAKAO_CLIENT_SECRET }}
+          KAKAO_REFRESH_TOKEN: ${{ secrets.KAKAO_REFRESH_TOKEN }}
+          NEW_REFRESH_TOKEN_FILE: ${{ runner.temp }}/kakao_refresh_token
+        run: python -m src.main notify
+
+      - name: 카카오 refresh token 자동 갱신
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+          F: ${{ runner.temp }}/kakao_refresh_token
+        run: |
+          if [ -s "$F" ]; then
+            if [ -z "$GH_TOKEN" ]; then
+              echo "::warning::refresh token이 갱신됐지만 GH_PAT이 없어 Secret을 업데이트하지 못했습니다. README의 토큰 재발급 절차를 따르세요."
+            else
+              gh secret set KAKAO_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$F"
+              echo "KAKAO_REFRESH_TOKEN Secret 업데이트 완료"
+            fi
+            rm -f "$F"
+          fi
+
+  kakao-retry-2:
+    needs: kakao-retry-1
+    if: needs.kakao-retry-1.outputs.kakao == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps: *kakao_retry_steps

@@ -1,6 +1,7 @@
 """카카오톡 '나에게 보내기'로 TOP 10을 보낸다."""
 import json
 import os
+import time
 from datetime import date
 
 import requests
@@ -8,6 +9,19 @@ import requests
 TOKEN_URL = "https://kauth.kakao.com/oauth/token"
 MEMO_URL = "https://kapi.kakao.com/v2/api/talk/memo/default/send"
 TEXT_LIMIT = 200  # 텍스트 템플릿 최대 글자 수
+RETRY_WAITS = [10, 20, 40]  # 카카오 서버에 연결하지 못했을 때 다시 시도하기 전 대기(초)
+
+
+def _post(url: str, **kwargs) -> requests.Response:
+    """연결 실패(GitHub 서버 → 카카오 접속 불가)면 잠시 기다렸다 다시 시도한다.
+    응답 대기 중 시간 초과는 이미 전송됐을 수 있어(중복 전송 방지) 다시 시도하지 않는다."""
+    for wait in RETRY_WAITS:
+        try:
+            return requests.post(url, timeout=20, **kwargs)
+        except requests.ConnectionError as e:
+            print(f"[kakao] 연결 실패({type(e).__name__}), {wait}초 후 다시 시도", flush=True)
+            time.sleep(wait)
+    return requests.post(url, timeout=20, **kwargs)
 
 
 def refresh_access_token() -> str:
@@ -20,7 +34,7 @@ def refresh_access_token() -> str:
     }
     if os.environ.get("KAKAO_CLIENT_SECRET"):
         payload["client_secret"] = os.environ["KAKAO_CLIENT_SECRET"]
-    resp = requests.post(TOKEN_URL, data=payload, timeout=20)
+    resp = _post(TOKEN_URL, data=payload)
     if resp.status_code != 200:
         raise RuntimeError(f"카카오 토큰 갱신 실패 {resp.status_code}: {resp.text}")
     tok = resp.json()
@@ -35,11 +49,10 @@ def refresh_access_token() -> str:
 
 
 def _send(access_token: str, template: dict) -> None:
-    resp = requests.post(
+    resp = _post(
         MEMO_URL,
         headers={"Authorization": f"Bearer {access_token}"},
         data={"template_object": json.dumps(template, ensure_ascii=False)},
-        timeout=20,
     )
     if resp.status_code != 200 or resp.json().get("result_code") != 0:
         raise RuntimeError(f"카카오 메시지 전송 실패 {resp.status_code}: {resp.text}")

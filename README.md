@@ -47,3 +47,4 @@ powershell -ExecutionPolicy Bypass -File scripts\setup_secrets.ps1
 - 보도량 반영 비중: `src/config.py`의 `COVERAGE_WEIGHT`(기본 0.4), `COVERAGE_CAP`(6곳이면 만점), `CANDIDATE_ISSUES`(Gemini 1차 후보 15개)
 - 모델: `src/config.py`의 `MODELS` (앞에서부터 시도)
 - 도착 시각: 06:45 시작 예약. GitHub 스케줄은 수십 분 늦어질 수 있어 보통 7시 전후 도착
+- 카톡 재시도: 카카오 서버에 연결이 안 되면 같은 서버에서 3번 더, 그래도 안 되면 새 GitHub 서버에서 최대 2번 더 보냅니다 (`src/kakao.py`의 `RETRY_WAITS`, 워크플로의 `kakao-retry-*`). 모두 실패한 날만 Actions 실행이 실패로 표시됩니다
