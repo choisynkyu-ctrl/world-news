@@ -50,6 +50,8 @@ jobs:
 
       - name: 카카오톡 전송
         id: kakao
+        # 저장소 변수 COMBINED_BRIEF=true 이면 국내 저장소가 '아침 브리핑' 한 메시지로 같이 보내므로 여기서는 보내지 않는다
+        if: vars.COMBINED_BRIEF != 'true'
         continue-on-error: true   # 실패하면 아래 kakao-retry 작업이 다른 서버에서 다시 보낸다
         env:
           KAKAO_REST_API_KEY: ${{ secrets.KAKAO_REST_API_KEY }}
