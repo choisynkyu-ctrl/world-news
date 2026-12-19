@@ -22,11 +22,10 @@ h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
 .digest .lbl{font-size:12px;font-weight:700;text-align:center;background:var(--chip);border-radius:6px;padding:3px 0}
 .digest p{margin:0;font-size:15px}
 .digest .row:first-child p{font-size:17px;font-weight:600}
-.digest .span{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.points{margin:0;padding-left:18px;font-size:15px;display:grid;gap:3px}
+.points li::marker{color:var(--muted)}
+.digest .span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 @media (max-width:520px){.digest .row{grid-template-columns:1fr;gap:4px}.digest .lbl{justify-self:start;padding:2px 8px}}
-nav.days{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-nav.days a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-nav.days a:hover{color:var(--text);border-color:var(--muted)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 16px}
 .filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
@@ -53,8 +52,7 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
 <header>
   <div class="eyebrow">World Briefing · 2026년 12월 19일 (토)</div>
   <h1>오늘의 세계 주요 뉴스 TOP 10</h1>
-  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>미국의 대중국 반도체 통제 파문과 중동 호르무즈 해협 위조 긴장 속에서 주요국의 안보·통화 정책이 대전환을 맞고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><p>최근 일주일 동안 미국 상무부가 엔비디아의 우회 수출 의혹과 관련해 대규모 무역 제재 블랙리스트를 지정하고 의회 차원의 공방이 이어졌으며, 이란이 호르무즈 해협에서 유조선을 잇달아 공격하면서 국제 유가와 중동 내 군사적 긴장이 최고조에 달했습니다. 한편, 일본은 방위비를 대폭 증액하고 기준금리를 인상하여 디플레이션 종식을 선언했으며, 미국 의회는 트럼프 대통령의 거부권을 무력화하고 &#x27;엡스타인 파일&#x27; 공개법을 통과시켰습니다.<span class="span">최근 7일</span></p></div><div class="row"><span class="lbl">월간</span><p>지난 한 달간 미국 트럼프 행정부의 관세 부과와 대중국 반도체 수출 규제가 본격화된 가운데, 엔비디아 젠슨 황 CEO의 의회 청문회 출석과 대중 밀수 의혹 조사가 전 세계 기술 시장에 큰 파장을 일으켰습니다. 중동 지역에서는 예멘 후티 반군과 이란의 공세로 호르무즈 해협과 사우디 핵심 시설이 잇달아 피격되며 에너지 공급 불안이 가중되었습니다. 또한 유럽에서는 독일 극우 정당 AfD의 역사적인 주정부 집권과 이에 맞선 연방 차원의 견제가 대두되었고, 이스라엘에서는 가디 아이젠코트 신임 총리가 취임하며 베냐민 네타냐후 전 총리의 장기 집권 체제가 막을 내렸습니다.<span class="span">최근 30일 중 25일치</span></p></div></section>
-  <nav class="days"><a href="index.html">최신</a><a href="archive/2026-12-18.html">12/18</a><a href="archive/2026-12-17.html">12/17</a><a href="archive/2026-12-16.html">12/16</a><a href="archive/2026-12-15.html">12/15</a><a href="archive/2026-12-14.html">12/14</a><a href="archive/2026-12-13.html">12/13</a><a href="archive/2026-12-12.html">12/12</a><a href="archive/2026-12-11.html">12/11</a><a href="archive/2026-12-10.html">12/10</a><a href="archive/2026-12-09.html">12/9</a><a href="archive/2026-12-08.html">12/8</a><a href="archive/2026-12-07.html">12/7</a><a href="archive/2026-12-06.html">12/6</a></nav>
+  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>미국의 대중국 반도체 통제 파문과 중동 호르무즈 해협 위조 긴장 속에서 주요국의 안보·통화 정책이 대전환을 맞고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><div><ul class="points"><li>최근 일주일 동안 미국 상무부가 엔비디아의 우회 수출 의혹과 관련해 대규모 무역 제재 블랙리스트를 지정하고 의회 차원의 공방이 이어졌으며, 이란이 호르무즈 해협에서 유조선을 잇달아 공격하면서 국제 유가와 중동 내 군사적 긴장이 최고조에 달했습니다.</li><li>한편, 일본은 방위비를 대폭 증액하고 기준금리를 인상하여 디플레이션 종식을 선언했으며, 미국 의회는 트럼프 대통령의 거부권을 무력화하고 &#x27;엡스타인 파일&#x27; 공개법을 통과시켰습니다.</li></ul><span class="span">최근 7일</span></div></div><div class="row"><span class="lbl">월간</span><div><ul class="points"><li>지난 한 달간 미국 트럼프 행정부의 관세 부과와 대중국 반도체 수출 규제가 본격화된 가운데, 엔비디아 젠슨 황 CEO의 의회 청문회 출석과 대중 밀수 의혹 조사가 전 세계 기술 시장에 큰 파장을 일으켰습니다.</li><li>중동 지역에서는 예멘 후티 반군과 이란의 공세로 호르무즈 해협과 사우디 핵심 시설이 잇달아 피격되며 에너지 공급 불안이 가중되었습니다.</li><li>또한 유럽에서는 독일 극우 정당 AfD의 역사적인 주정부 집권과 이에 맞선 연방 차원의 견제가 대두되었고, 이스라엘에서는 가디 아이젠코트 신임 총리가 취임하며 베냐민 네타냐후 전 총리의 장기 집권 체제가 막을 내렸습니다.</li></ul><span class="span">최근 30일 중 25일치</span></div></div></section>
 </header>
 <div class="filters"><button data-cat="all" aria-pressed="true">전체<span class="n">10</span></button><button data-cat="정치/외교" aria-pressed="false">정치/외교<span class="n">3</span></button><button data-cat="분쟁/안보" aria-pressed="false">분쟁/안보<span class="n">4</span></button><button data-cat="경제/금융" aria-pressed="false">경제/금융<span class="n">2</span></button><button data-cat="기술/과학" aria-pressed="false">기술/과학<span class="n">1</span></button></div>
 <main class="grid">

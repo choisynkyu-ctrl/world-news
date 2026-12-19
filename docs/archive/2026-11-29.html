@@ -22,11 +22,10 @@ h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
 .digest .lbl{font-size:12px;font-weight:700;text-align:center;background:var(--chip);border-radius:6px;padding:3px 0}
 .digest p{margin:0;font-size:15px}
 .digest .row:first-child p{font-size:17px;font-weight:600}
-.digest .span{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.points{margin:0;padding-left:18px;font-size:15px;display:grid;gap:3px}
+.points li::marker{color:var(--muted)}
+.digest .span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 @media (max-width:520px){.digest .row{grid-template-columns:1fr;gap:4px}.digest .lbl{justify-self:start;padding:2px 8px}}
-nav.days{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-nav.days a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-nav.days a:hover{color:var(--text);border-color:var(--muted)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 16px}
 .filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
@@ -53,8 +52,7 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
 <header>
   <div class="eyebrow">World Briefing · 2026년 11월 29일 (일)</div>
   <h1>오늘의 세계 주요 뉴스 TOP 10</h1>
-  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>중동과 동유럽의 분쟁이 격화하고 각국 정치 지형이 요동치는 가운데, 에너지와 인공지능(AI)을 둘러싼 글로벌 패권 경쟁이 전방위로 확산하고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><p>미국이 중국과 유럽연합 등 14개국을 겨냥한 신규 관세 조치를 단행하고 대중국 반도체 규제를 대폭 강화하면서 글로벌 무역 갈등이 고조되었습니다. 중동 지역에서는 이란과 연계된 후티 반군의 드론 공격과 호르무즈 해협의 선박 공격으로 유가와 항공유가 급등하며 유럽 저비용 항공사가 파산하는 등 실물 경제에 충격이 확산했습니다. 또한, 우크라이나와 러시아가 상대국 인프라를 상호 폭격하며 혹한 속 전황이 격화되었고, 유럽연합은 예산안 합의에 실패하며 내부 균열을 드러냈습니다.<span class="span">최근 7일 중 5일치</span></p></div></section>
-  <nav class="days"><a href="../index.html">최신</a><a href="../archive/2026-12-19.html">12/19</a><a href="../archive/2026-12-18.html">12/18</a><a href="../archive/2026-12-17.html">12/17</a><a href="../archive/2026-12-16.html">12/16</a><a href="../archive/2026-12-15.html">12/15</a><a href="../archive/2026-12-14.html">12/14</a><a href="../archive/2026-12-13.html">12/13</a><a href="../archive/2026-12-12.html">12/12</a><a href="../archive/2026-12-11.html">12/11</a><a href="../archive/2026-12-10.html">12/10</a><a href="../archive/2026-12-09.html">12/9</a><a href="../archive/2026-12-08.html">12/8</a><a href="../archive/2026-12-07.html">12/7</a><a href="../archive/2026-12-06.html">12/6</a></nav>
+  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>중동과 동유럽의 분쟁이 격화하고 각국 정치 지형이 요동치는 가운데, 에너지와 인공지능(AI)을 둘러싼 글로벌 패권 경쟁이 전방위로 확산하고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><div><ul class="points"><li>미국이 중국과 유럽연합 등 14개국을 겨냥한 신규 관세 조치를 단행하고 대중국 반도체 규제를 대폭 강화하면서 글로벌 무역 갈등이 고조되었습니다.</li><li>중동 지역에서는 이란과 연계된 후티 반군의 드론 공격과 호르무즈 해협의 선박 공격으로 유가와 항공유가 급등하며 유럽 저비용 항공사가 파산하는 등 실물 경제에 충격이 확산했습니다.</li><li>또한, 우크라이나와 러시아가 상대국 인프라를 상호 폭격하며 혹한 속 전황이 격화되었고, 유럽연합은 예산안 합의에 실패하며 내부 균열을 드러냈습니다.</li></ul><span class="span">최근 7일 중 5일치</span></div></div></section>
 </header>
 <div class="filters"><button data-cat="all" aria-pressed="true">전체<span class="n">10</span></button><button data-cat="정치/외교" aria-pressed="false">정치/외교<span class="n">5</span></button><button data-cat="분쟁/안보" aria-pressed="false">분쟁/안보<span class="n">4</span></button><button data-cat="사회" aria-pressed="false">사회<span class="n">1</span></button></div>
 <main class="grid">

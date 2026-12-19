@@ -22,11 +22,10 @@ h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
 .digest .lbl{font-size:12px;font-weight:700;text-align:center;background:var(--chip);border-radius:6px;padding:3px 0}
 .digest p{margin:0;font-size:15px}
 .digest .row:first-child p{font-size:17px;font-weight:600}
-.digest .span{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.points{margin:0;padding-left:18px;font-size:15px;display:grid;gap:3px}
+.points li::marker{color:var(--muted)}
+.digest .span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 @media (max-width:520px){.digest .row{grid-template-columns:1fr;gap:4px}.digest .lbl{justify-self:start;padding:2px 8px}}
-nav.days{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-nav.days a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-nav.days a:hover{color:var(--text);border-color:var(--muted)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 16px}
 .filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
@@ -53,8 +52,7 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
 <header>
   <div class="eyebrow">World Briefing · 2026년 12월 8일 (화)</div>
   <h1>오늘의 세계 주요 뉴스 TOP 10</h1>
-  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>이스라엘 정권 교체 위기와 빅테크발 경영·금융 격변 속에 글로벌 안보와 경제의 불확실성이 심화하고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><p>최근 일주일간 엔비디아 젠슨 황 CEO의 대중국 반도체 유출 의혹에 대한 미 의회 증언과 AI 기반 암호 체계 무력화 우려가 겹치며 기술주와 가상자산 시장이 큰 충격을 받았습니다. 정치·안보 분야에서는 이스라엘 야당 지도자 가디 아이젠코트의 연정 구성 선언으로 네타냐후 총리의 실각 위기가 현실화되었고, 우크라이나 키이우를 향한 러시아의 집중 공습과 사우디 리야드를 겨냥한 후티 반군의 공격으로 무력 충돌 긴장이 고조되었습니다. 아울러 북·중 정상회담 개최, 뉴욕증시의 23시간 거래 개시, 테슬라와 스페이스X의 합병 결렬 등 주요 지정학 및 경제 이벤트가 잇따랐습니다.<span class="span">최근 7일</span></p></div><div class="row"><span class="lbl">월간</span><p>지난 한 달간 미국의 대중국 반도체 수출 통제 강화와 14개 교역국 상대 신규 관세 발표 속에, 엔비디아 청문회 후폭풍과 AI 기술의 암호 해독 우려가 부각되며 글로벌 금융·기술 시장의 불확실성이 확대되었습니다. 중동에서는 호르무즈 해협 위기와 사우디 리야드를 겨냥한 예멘 후티 반군의 공습이 이어진 가운데, 이스라엘에서는 야권의 연립정부 구성 발표로 네타냐후 총리의 장기 집권이 중대 기로에 섰습니다. 또한 러시아의 우크라이나 에너지·도시 인프라 공습이 심화되었으며, 스페인 총선 야권 승리와 극우 정당 약진 등 전 세계적으로 정치적 지형 재편이 가속화되었습니다.<span class="span">최근 30일 중 14일치</span></p></div></section>
-  <nav class="days"><a href="../index.html">최신</a><a href="../archive/2026-12-19.html">12/19</a><a href="../archive/2026-12-18.html">12/18</a><a href="../archive/2026-12-17.html">12/17</a><a href="../archive/2026-12-16.html">12/16</a><a href="../archive/2026-12-15.html">12/15</a><a href="../archive/2026-12-14.html">12/14</a><a href="../archive/2026-12-13.html">12/13</a><a href="../archive/2026-12-12.html">12/12</a><a href="../archive/2026-12-11.html">12/11</a><a href="../archive/2026-12-10.html">12/10</a><a href="../archive/2026-12-09.html">12/9</a><a href="../archive/2026-12-07.html">12/7</a><a href="../archive/2026-12-06.html">12/6</a></nav>
+  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>이스라엘 정권 교체 위기와 빅테크발 경영·금융 격변 속에 글로벌 안보와 경제의 불확실성이 심화하고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><div><ul class="points"><li>최근 일주일간 엔비디아 젠슨 황 CEO의 대중국 반도체 유출 의혹에 대한 미 의회 증언과 AI 기반 암호 체계 무력화 우려가 겹치며 기술주와 가상자산 시장이 큰 충격을 받았습니다.</li><li>정치·안보 분야에서는 이스라엘 야당 지도자 가디 아이젠코트의 연정 구성 선언으로 네타냐후 총리의 실각 위기가 현실화되었고, 우크라이나 키이우를 향한 러시아의 집중 공습과 사우디 리야드를 겨냥한 후티 반군의 공격으로 무력 충돌 긴장이 고조되었습니다.</li><li>아울러 북·중 정상회담 개최, 뉴욕증시의 23시간 거래 개시, 테슬라와 스페이스X의 합병 결렬 등 주요 지정학 및 경제 이벤트가 잇따랐습니다.</li></ul><span class="span">최근 7일</span></div></div><div class="row"><span class="lbl">월간</span><div><ul class="points"><li>지난 한 달간 미국의 대중국 반도체 수출 통제 강화와 14개 교역국 상대 신규 관세 발표 속에, 엔비디아 청문회 후폭풍과 AI 기술의 암호 해독 우려가 부각되며 글로벌 금융·기술 시장의 불확실성이 확대되었습니다.</li><li>중동에서는 호르무즈 해협 위기와 사우디 리야드를 겨냥한 예멘 후티 반군의 공습이 이어진 가운데, 이스라엘에서는 야권의 연립정부 구성 발표로 네타냐후 총리의 장기 집권이 중대 기로에 섰습니다.</li><li>또한 러시아의 우크라이나 에너지·도시 인프라 공습이 심화되었으며, 스페인 총선 야권 승리와 극우 정당 약진 등 전 세계적으로 정치적 지형 재편이 가속화되었습니다.</li></ul><span class="span">최근 30일 중 14일치</span></div></div></section>
 </header>
 <div class="filters"><button data-cat="all" aria-pressed="true">전체<span class="n">10</span></button><button data-cat="정치/외교" aria-pressed="false">정치/외교<span class="n">2</span></button><button data-cat="분쟁/안보" aria-pressed="false">분쟁/안보<span class="n">2</span></button><button data-cat="경제/금융" aria-pressed="false">경제/금융<span class="n">3</span></button><button data-cat="기술/과학" aria-pressed="false">기술/과학<span class="n">2</span></button><button data-cat="사회" aria-pressed="false">사회<span class="n">1</span></button></div>
 <main class="grid">

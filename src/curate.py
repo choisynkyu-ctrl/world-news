@@ -106,6 +106,11 @@ def _call(model: str, prompt: str) -> dict:
     raise RuntimeError(f"오류 {r.status_code}: {r.text[:300]}")
 
 
+def is_points(v) -> bool:
+    """핵심 Comment 형식(비어 있지 않은 문자열 배열)인지."""
+    return isinstance(v, list) and bool(v) and all(isinstance(x, str) and x.strip() for x in v)
+
+
 def _validate(data: dict) -> None:
     stories = data.get("stories")
     if not isinstance(stories, list) or len(stories) < 5:

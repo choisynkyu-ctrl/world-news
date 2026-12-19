@@ -22,11 +22,10 @@ h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
 .digest .lbl{font-size:12px;font-weight:700;text-align:center;background:var(--chip);border-radius:6px;padding:3px 0}
 .digest p{margin:0;font-size:15px}
 .digest .row:first-child p{font-size:17px;font-weight:600}
-.digest .span{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.points{margin:0;padding-left:18px;font-size:15px;display:grid;gap:3px}
+.points li::marker{color:var(--muted)}
+.digest .span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 @media (max-width:520px){.digest .row{grid-template-columns:1fr;gap:4px}.digest .lbl{justify-self:start;padding:2px 8px}}
-nav.days{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-nav.days a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-nav.days a:hover{color:var(--text);border-color:var(--muted)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 16px}
 .filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
@@ -53,8 +52,7 @@ footer{margin-top:40px;font-size:12px;color:var(--muted)}
 <header>
   <div class="eyebrow">World Briefing · 2026년 12월 14일 (월)</div>
   <h1>오늘의 세계 주요 뉴스 TOP 10</h1>
-  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>G20 개막을 앞두고 미·러·중 긴장과 중동 및 발칸반도의 안보 위기가 교차하고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><p>이스라엘에서는 가디 아이젠코트 신임 총리가 취임하며 베냐민 네타냐후 극우 정권이 교체된 반면, 우크라이나 전선에서는 연말 임시 휴전과 대규모 포로 교환 합의가 추진되는 등 안보 지형의 변화가 나타났습니다. 경제 및 기술 분야에서는 미국 연방준비제도가 고착화된 인플레이션에 대응해 기준금리를 인상한 가운데, 엔비디아의 대중국 AI 칩 밀반출 의혹에 대한 사법 당국의 기소와 미 의회의 조사가 이어지며 시장 불안이 심화되었습니다. 또한 독일에서 극우 정당인 &#x27;독일을 위한 대안(AfD)&#x27;이 전후 최초로 주정부 권력을 장악하고, 세르비아 방산공장 연쇄 폭발과 예멘 후티 반군의 사우디 수도 공습 등 지정학적 위기가 지속되었습니다.<span class="span">최근 7일</span></p></div><div class="row"><span class="lbl">월간</span><p>지난 한 달간 세계 정세는 이스라엘에서 네타냐후 총리가 실각하고 아이젠코트 중심의 새 정부가 출범했으며, 우크라이나 전선에서는 상호 공습 격화 끝에 연말 임시 휴전 협상이 모색되는 등 중대한 전환점을 맞았습니다. 미국발 대중국 반도체 통제와 엔비디아를 둘러싼 의회 조사 및 AI 안보 논란이 기술주를 흔들었고, 인플레이션 압박 속에 단행된 연준의 금리 인상과 미국의 신규 관세 발표는 글로벌 금융·무역 환경의 불확실성을 키웠습니다. 아울러 독일 극우 정당의 역사적인 주정부 집권, 스페인 정국 혼란, 예멘 후티 반군의 사우디 핵심 시설 공격 등 주요 지역의 정치·군사적 불안정이 지속적으로 이어졌습니다.<span class="span">최근 30일 중 20일치</span></p></div></section>
-  <nav class="days"><a href="../index.html">최신</a><a href="../archive/2026-12-19.html">12/19</a><a href="../archive/2026-12-18.html">12/18</a><a href="../archive/2026-12-17.html">12/17</a><a href="../archive/2026-12-16.html">12/16</a><a href="../archive/2026-12-15.html">12/15</a><a href="../archive/2026-12-13.html">12/13</a><a href="../archive/2026-12-12.html">12/12</a><a href="../archive/2026-12-11.html">12/11</a><a href="../archive/2026-12-10.html">12/10</a><a href="../archive/2026-12-09.html">12/9</a><a href="../archive/2026-12-08.html">12/8</a><a href="../archive/2026-12-07.html">12/7</a><a href="../archive/2026-12-06.html">12/6</a></nav>
+  <section class="digest" aria-label="뉴스 흐름 요약"><div class="row"><span class="lbl">일간</span><p>G20 개막을 앞두고 미·러·중 긴장과 중동 및 발칸반도의 안보 위기가 교차하고 있습니다.</p></div><div class="row"><span class="lbl">주간</span><div><ul class="points"><li>이스라엘에서는 가디 아이젠코트 신임 총리가 취임하며 베냐민 네타냐후 극우 정권이 교체된 반면, 우크라이나 전선에서는 연말 임시 휴전과 대규모 포로 교환 합의가 추진되는 등 안보 지형의 변화가 나타났습니다.</li><li>경제 및 기술 분야에서는 미국 연방준비제도가 고착화된 인플레이션에 대응해 기준금리를 인상한 가운데, 엔비디아의 대중국 AI 칩 밀반출 의혹에 대한 사법 당국의 기소와 미 의회의 조사가 이어지며 시장 불안이 심화되었습니다.</li><li>또한 독일에서 극우 정당인 &#x27;독일을 위한 대안(AfD)&#x27;이 전후 최초로 주정부 권력을 장악하고, 세르비아 방산공장 연쇄 폭발과 예멘 후티 반군의 사우디 수도 공습 등 지정학적 위기가 지속되었습니다.</li></ul><span class="span">최근 7일</span></div></div><div class="row"><span class="lbl">월간</span><div><ul class="points"><li>지난 한 달간 세계 정세는 이스라엘에서 네타냐후 총리가 실각하고 아이젠코트 중심의 새 정부가 출범했으며, 우크라이나 전선에서는 상호 공습 격화 끝에 연말 임시 휴전 협상이 모색되는 등 중대한 전환점을 맞았습니다.</li><li>미국발 대중국 반도체 통제와 엔비디아를 둘러싼 의회 조사 및 AI 안보 논란이 기술주를 흔들었고, 인플레이션 압박 속에 단행된 연준의 금리 인상과 미국의 신규 관세 발표는 글로벌 금융·무역 환경의 불확실성을 키웠습니다.</li><li>아울러 독일 극우 정당의 역사적인 주정부 집권, 스페인 정국 혼란, 예멘 후티 반군의 사우디 핵심 시설 공격 등 주요 지역의 정치·군사적 불안정이 지속적으로 이어졌습니다.</li></ul><span class="span">최근 30일 중 20일치</span></div></div></section>
 </header>
 <div class="filters"><button data-cat="all" aria-pressed="true">전체<span class="n">10</span></button><button data-cat="정치/외교" aria-pressed="false">정치/외교<span class="n">4</span></button><button data-cat="분쟁/안보" aria-pressed="false">분쟁/안보<span class="n">3</span></button><button data-cat="경제/금융" aria-pressed="false">경제/금융<span class="n">2</span></button><button data-cat="기술/과학" aria-pressed="false">기술/과학<span class="n">1</span></button></div>
 <main class="grid">

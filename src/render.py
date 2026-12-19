@@ -1,5 +1,6 @@
 """날짜별 JSON으로 대시보드 HTML을 만든다."""
 import json
+import re
 from collections import Counter
 from datetime import date
 from html import escape
@@ -34,11 +35,10 @@ h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
 .digest .lbl{font-size:12px;font-weight:700;text-align:center;background:var(--chip);border-radius:6px;padding:3px 0}
 .digest p{margin:0;font-size:15px}
 .digest .row:first-child p{font-size:17px;font-weight:600}
-.digest .span{font-size:12px;color:var(--muted);margin-left:6px;white-space:nowrap}
+.points{margin:0;padding-left:18px;font-size:15px;display:grid;gap:3px}
+.points li::marker{color:var(--muted)}
+.digest .span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
 @media (max-width:520px){.digest .row{grid-template-columns:1fr;gap:4px}.digest .lbl{justify-self:start;padding:2px 8px}}
-nav.days{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
-nav.days a{font-size:13px;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px}
-nav.days a:hover{color:var(--text);border-color:var(--muted)}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 16px}
 .filters button{font:inherit;font-size:13px;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:999px;padding:6px 14px;cursor:pointer}
 .filters button[aria-pressed=true]{background:var(--accent);color:var(--bg);border-color:var(--accent)}
@@ -93,34 +93,46 @@ def _card(s: dict) -> str:
 </article>"""
 
 
+def _points(v) -> list[str]:
+    """핵심 Comment 목록. 예전 데이터(문장으로 된 문자열)는 문장 단위로 나눈다."""
+    if isinstance(v, str):
+        v = re.split(r"(?<=다\.)\s+", v)
+    return [x.strip() for x in v or [] if x.strip()]
+
+
+def _points_html(points: list[str]) -> str:
+    """'핵심어: 내용' 꼴이면 핵심어를 굵게."""
+    def item(p: str) -> str:
+        key, sep, rest = p.partition(": ")
+        return f"<b>{escape(key)}</b> {escape(rest)}" if sep and len(key) <= 14 else escape(p)
+    return '<ul class="points">' + "".join(f"<li>{item(p)}</li>" for p in points) + "</ul>"
+
+
 def _digest_html(data: dict) -> str:
-    """일간(오늘 헤드라인) · 주간 · 월간 요약. 예전 데이터처럼 주간·월간이 없으면 일간만 보인다."""
-    rows = [("일간", data.get("headline_of_day", ""), "")]
+    """일간(오늘 헤드라인) 한 줄 + 주간 · 월간 핵심 Comment. 예전 데이터처럼 주간·월간이 없으면 일간만 보인다."""
+    body = ""
+    if data.get("headline_of_day"):
+        body = f'<div class="row"><span class="lbl">일간</span><p>{escape(data["headline_of_day"])}</p></div>'
     dg = data.get("digest") or {}
     for key, label, span in (("weekly", "주간", 7), ("monthly", "월간", 30)):
-        if key in dg:
-            n = dg[key]["days"]
-            note = f"최근 {span}일" + (f" 중 {n}일치" if n < span else "")
-            rows.append((label, dg[key]["text"], note))
-    body = "".join(
-        f'<div class="row"><span class="lbl">{lbl}</span><p>{escape(text)}'
-        + (f'<span class="span">{note}</span>' if note else "") + "</p></div>"
-        for lbl, text, note in rows if text
-    )
+        if key not in dg:
+            continue
+        points = _points(dg[key].get("points") or dg[key].get("text"))
+        if not points:
+            continue
+        n = dg[key]["days"]
+        note = f"최근 {span}일" + (f" 중 {n}일치" if n < span else "")
+        body += (f'<div class="row"><span class="lbl">{label}</span>'
+                 f'<div>{_points_html(points)}<span class="span">{note}</span></div></div>')
     return f'<section class="digest" aria-label="뉴스 흐름 요약">{body}</section>'
 
 
-def render_page(data: dict, d: date, root: str, all_dates: list[date]) -> str:
+def render_page(data: dict, d: date) -> str:
     counts = Counter(s["category"] for s in data["stories"])
     filters = '<button data-cat="all" aria-pressed="true">전체<span class="n">10</span></button>' + "".join(
         f'<button data-cat="{escape(c)}" aria-pressed="false">{escape(c)}<span class="n">{counts[c]}</span></button>'
         for c in CATEGORIES if counts[c]
     )
-    days = "".join(
-        f'<a href="{root}archive/{x.isoformat()}.html">{x.month}/{x.day}</a>'
-        for x in sorted(all_dates, reverse=True)[:14] if x != d
-    )
-    days_html = f'<nav class="days"><a href="{root}index.html">최신</a>{days}</nav>'
     cards = "\n".join(_card(s) for s in data["stories"])
     return f"""<!doctype html>
 <html lang="ko">
@@ -139,7 +151,6 @@ def render_page(data: dict, d: date, root: str, all_dates: list[date]) -> str:
   <div class="eyebrow">World Briefing · {_date_label(d)}</div>
   <h1>오늘의 세계 주요 뉴스 TOP 10</h1>
   {_digest_html(data)}
-  {days_html}
 </header>
 <div class="filters">{filters}</div>
 <main class="grid">
@@ -169,10 +180,10 @@ def render_all() -> None:
     for p, d in zip(files, all_dates):
         data = json.loads(p.read_text(encoding="utf-8"))
         (ARCHIVE_DIR / f"{d.isoformat()}.html").write_text(
-            render_page(data, d, "../", all_dates), encoding="utf-8")
+            render_page(data, d), encoding="utf-8")
     if files:
         latest = json.loads(files[-1].read_text(encoding="utf-8"))
         (DOCS / "index.html").write_text(
-            render_page(latest, all_dates[-1], "", all_dates), encoding="utf-8")
+            render_page(latest, all_dates[-1]), encoding="utf-8")
     (DOCS / ".nojekyll").touch()
     print(f"[render] {len(files)}개 날짜 페이지 생성")
