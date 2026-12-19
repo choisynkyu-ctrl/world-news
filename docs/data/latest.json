@@ -1,142 +1,19 @@
 {
-  "headline_of_day": "미국의 대중국 반도체 통제 파문과 중동 호르무즈 해협 위조 긴장 속에서 주요국의 안보·통화 정책이 대전환을 맞고 있습니다.",
+  "headline_of_day": "트럼프의 주한미군 감축 압박과 미국의 대중 기술 제재 강화 속에 글로벌 안보와 경제의 긴장이 고조되고 있습니다.",
   "stories": [
     {
       "rank": 1,
-      "category": "기술/과학",
-      "region": "미국",
-      "title": "미 상무부, 엔비디아 칩 유출 청문회 직후 47개 기업 블랙리스트 지정",
-      "short_title": "미, AI칩 유출 제재",
-      "summary": "미국 상무부는 엔비디아의 첨단 인공지능(AI) 칩이 중국으로 우회 유출되었다는 의혹으로 열린 의회 청문회 직후, 메가스피드 인도네시아 법인 등 47개 기관을 무역 제재 블랙리스트에 추가했습니다. 하워드 러트닉 상무장관은 의회에서 다른 행정부 인사들과 기업에 책임을 돌리며 설전을 벌였고, 미 의회는 엔비디아 이사진에 대한 조사와 청문회 출석을 요구하고 나섰습니다.",
-      "why_it_matters": "미·중 기술 패권 경쟁 속에서 핵심 AI 반도체의 우회 공급망 차단 조치가 더욱 거세지며 글로벌 반도체 및 테크 산업 전반에 막대한 영향을 미치고 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-          "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYT",
-          "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
-          "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html"
-        },
-        {
-          "name": "NYT",
-          "title": "The Costs of Lutnick’s Blame-Game Defense",
-          "link": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
-          "link": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Senators Ask Nvidia’s Board and Others to Testify",
-          "link": "https://www.nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-          "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
-          "link": "https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss"
-        },
-        {
-          "name": "CNBC",
-          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-          "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
-        },
-        {
-          "name": "CNBC",
-          "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-          "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
-        },
-        {
-          "name": "Los Angeles Times",
-          "title": "Commentary: Howard Lutnick just made the chips scandal look even worse",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYTNfNlNsTktybmlfOU13N1R5c21GeUVEbElaR3FyblRqWnQ1YkZTdDEyQmREeHlGZFBmdDZyRHlvcWtpbTZyb05LY0E1SHBSa3gtX1BRUE5PQmUwWVAtQmh6QWNHanREaUstYldkY2FMM3pGdExQdHROeGp0d25BeVQxdWd6RXBtWGtUVTRKd01OSmt2N3R4ZVl4SXg0b0Q3d3U3VDRwMA?oc=5"
-        },
-        {
-          "name": "Fortune",
-          "title": "Howard Lutnick gives Jensen Huang a $300 billion day — and Trump more headaches in Congress",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYlhqSTlodVBrVjVMREEzeDdwWnpEVXdEa1I4UU94NmFWTlVJNVRLOEhuTHFiZXNFdTA1dVVXbUxub3RJa1c4dE9rLVhXMWFTQjNDZWJUellWX2hxenlYdlJKUEVGV2prR1k1cFBPeXJFN3lnY0Q4azVDaDd1d29XNk80Z3lFRzRRZWNQUl9GSWZUOUZKSUxrZlBVYU9uWVBCaWlmaw?oc=5"
-        },
-        {
-          "name": "Axios",
-          "title": "Commerce Department adds dozens of foreign companies to blacklist",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5"
-        }
-      ],
-      "llm_rank": 1,
-      "outlets": 5,
-      "score": 0.92
-    },
-    {
-      "rank": 2,
-      "category": "정치/외교",
-      "region": "미국",
-      "title": "미 의회, 트럼프 거부권 무력화… 엡스타인 파일 공개법안 최종 확정",
-      "short_title": "엡스타인 파일 법 확정",
-      "summary": "미국 연방 상·하원이 도널드 트럼프 대통령의 거부권을 압도적인 초당적 찬성표로 뒤엎고 엡스타인 문서 투명성 법안(Epstein Files Transparency Act II)을 통과시켰습니다. 이에 따라 미공개 수사 기록의 강제 공개 및 피해자들의 소송 제기 길이 열렸으며, 미 법무부는 추가적인 법적 대응을 예고했습니다.",
-      "why_it_matters": "트럼프 2기 행정부 출범 이후 공화당 내 이탈표가 결합해 대통령 거부권을 무력화한 첫 대형 사건으로, 향후 대의회 권력 관계의 균열을 보여줍니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down",
-          "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NYT",
-          "title": "Epstein Victims Sue Justice Department to Slow Down Release of More Files",
-          "link": "https://www.nytimes.com/2026/12/17/business/epstein-victims-lawsuit-files-release.html"
-        },
-        {
-          "name": "DW",
-          "title": "What will happen to Epstein files after Congress overrides Trump veto?",
-          "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "DW",
-          "title": "US Congress overrides Trump's veto of Epstein files bill",
-          "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "CNBC",
-          "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-          "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        },
-        {
-          "name": "NPR",
-          "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPcHBqT0xlVU1INV9WMnlNN3ZGMDNSSmZTTlhYQl9FcEhGaEJ0NGJxSkVGWXpocDNHNEVEQ21objh3WFNBa0tJdTFVVHFFT1BHWHAxc2FkRWtvYmg3NjBYc3hiTDhTU2l2Z0lqUHgwc0h1WTZiazMwWF9RandJcjRXUFJnTno2S3BCYlBnV3BzSUJfUWFOOWhV?oc=5"
-        }
-      ],
-      "llm_rank": 3,
-      "outlets": 5,
-      "score": 0.834
-    },
-    {
-      "rank": 3,
       "category": "분쟁/안보",
       "region": "중동",
-      "title": "이란의 호르무즈 통제 선언 후 유조선 연쇄 피격… 국제유가 5% 급등",
-      "short_title": "호르무즈 유조선 피격",
-      "summary": "이란 혁명수비대가 전략적 요충지인 호르무즈 해협에 대한 새로운 관리 통제를 선언한 직후 최소 6척 이상의 유조선이 공격을 받았습니다. 주요 상선 피격 사태로 국제 유가는 이번 주에만 5% 이상 급등했으며, 독일과 영국 등 주요국은 베를린에서 긴급 다자회담을 열고 민간 선박 공격 중단과 외교적 해결을 촉구했습니다.",
-      "why_it_matters": "세계 원유 수송의 동맥인 호르무즈 해협 봉쇄 위기가 가시화되면서 글로벌 에너지 안보와 인플레이션 불안이 크게 고조되고 있습니다.",
+      "title": "이란의 유조선 공격 확대로 호르무즈 해협 위기 고조 및 유가 급등",
+      "short_title": "이란 해상 공격에 유가 급등",
+      "summary": "이란 혁명수비대가 호르무즈 해협을 넘어 묘박지 선박과 해상 환적 선박까지 표적으로 삼으면서 국제 유가가 주간 5% 이상 상승했습니다. 이에 독일 등 8개국 외교장관은 베를린에 모여 주요 해상 무역로에서의 상선 공격 중단을 촉구했습니다.",
+      "why_it_matters": "전 세계 원유 수송의 핵심 통로인 호르무즈 해협 일대의 불안정성이 심화되며 글로벌 에너지 시장과 물가에 직접적인 타격을 주고 있습니다.",
       "sources": [
         {
-          "name": "The Guardian",
-          "title": "Miliband warns US against renewing hostilities against Iran",
-          "link": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
+          "name": "Al Jazeera",
+          "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+          "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss"
         },
         {
           "name": "DW",
@@ -149,9 +26,9 @@
           "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
         },
         {
-          "name": "Euronews",
-          "title": "At least six tankers hit near Hormuz as IRGC announces tighter control",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0xxajJyazI5OWllTVc1R2puTzVZc2VrOFdWa3A0MVVjVnlvSGFUS2RTN1RIY0Z1NVRNS1loSEpudmMxcnUwZ25PenVWU2g5bDEtcHBjajZqSlQzb2RhQ09nX0w1VzlPeGxaUmtVdTk2dXhCTzhYR2pUNTU0WDJSanJVVVlPRlpmMjdXTUowZkUyU2Q2X1V0eTFqWEJ3R2NscGtQLVN4UE1FOTBLcng2cQ?oc=5"
+          "name": "New York Post",
+          "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5"
         },
         {
           "name": "Reuters",
@@ -159,67 +36,96 @@
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
         }
       ],
-      "llm_rank": 2,
+      "llm_rank": 3,
       "outlets": 4,
-      "score": 0.797
+      "score": 0.754
+    },
+    {
+      "rank": 2,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "미 상무부, 대중 반도체 우회 수출 차단 위해 수십 개 기업 블랙리스트 지정",
+      "short_title": "미, 대중 AI 반도체 제재",
+      "summary": "미국 상무부가 엔비디아의 첨단 AI 반도체 대중국 유출 의혹과 관련된 메가스피드를 비롯해 47개 대상을 무역 블랙리스트에 추가했습니다. 이번 조치는 미 의회 청문회에서 하워드 러트닉 상무장관이 반도체 수출 통제 실패를 두고 거센 비판을 받은 직후 단행됐습니다.",
+      "why_it_matters": "미국의 첨단 반도체 통제가 우회 경로까지 본격 겨냥하면서 글로벌 반도체 및 AI 공급망에 대한 규제가 한층 강화되고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+          "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+          "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+        },
+        {
+          "name": "Axios",
+          "title": "Commerce Department adds dozens of foreign companies to blacklist",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 3,
+      "score": 0.717
+    },
+    {
+      "rank": 3,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "트럼프, 한국에 무역적자 감축 없으면 주한미군 철수 경고",
+      "short_title": "트럼프 주한미군 철수 경고",
+      "summary": "도널드 트럼프 미국 대통령이 마러라고에서 열린 이재명 한국 대통령과의 회담에서 대미 무역흑자를 줄이고 방위비 분담금을 늘리지 않으면 주한미군을 철수하겠다고 압박했습니다. 또한 트럼프 대통령은 내년에 북한 김정은 국무위원장과 만날 계획이라고 밝혔습니다.",
+      "why_it_matters": "한미 동맹의 근간인 주한미군 주둔과 한미 간 통상 관계가 정면으로 연계되면서 한반도 안보와 한국 경제에 중대한 파장이 예상됩니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump presses South Korea on trade gap, troop costs at summit",
+          "link": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 2,
+      "score": 0.68
     },
     {
       "rank": 4,
       "category": "분쟁/안보",
-      "region": "동아시아",
-      "title": "일본, 중국 견제 위해 사상 최대 방위비 증액… 안보전략 전면 개정",
-      "short_title": "일본 사상 최대 방위비",
-      "summary": "일본 정부가 중국을 '최대 전략적 도전'으로 규정하고 방위비를 54% 늘린 역대 최대 규모인 4,100억 달러로 책정하는 새로운 국가안전보장전략 개정안을 승인했습니다. 일본 정부는 대만해협 긴장과 우크라이나 전쟁 등을 이유로 장기적 충돌 가능성에 대비해야 한다며 드론 도입과 무기 수출 확대를 선언했습니다.",
-      "why_it_matters": "일본의 평화헌법 체제 탈피와 방위력 대확충은 동아시아 내 군비 경쟁을 가속화하고 대만 유사시 등 지역 안보 구도에 중대한 변화를 예고합니다.",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-          "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
-        },
-        {
-          "name": "NYT",
-          "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-          "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Drones, arms exports: What’s in Japan’s new national security strategy?",
-          "link": "https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"
-        },
-        {
-          "name": "DW",
-          "title": "China warns Japan to 'stop crossing the line' on Taiwan",
-          "link": "https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-world-4025-rdf"
-        }
-      ],
-      "llm_rank": 5,
-      "outlets": 4,
-      "score": 0.669
-    },
-    {
-      "rank": 5,
-      "category": "경제/금융",
-      "region": "동아시아",
-      "title": "일본은행, 기준금리 추가 인상… 31년 만에 최고치로 탈디플레 선언",
-      "short_title": "일본은행 금리 추가인상",
-      "summary": "일본은행(BOJ)이 인플레이션 대응을 위해 올해 들어 세 번째로 기준금리를 인상하며 1989년 이후 연간 기준 최다 금리 인상을 단행했습니다. 일본의 근원 인플레이션이 1년 만에 최고치인 2.5%로 치솟으면서, 일본은행은 오랜 기간 이어진 디플레이션 시대가 종식되었음을 공식화했습니다.",
-      "why_it_matters": "초저금리와 엔저에 의존하던 일본 금융 정책의 완전한 정상화 전환은 엔화 환율 변동과 글로벌 자금 흐름(엔 캐리 트레이드)에 큰 파급효과를 부릅니다.",
+      "region": "유럽",
+      "title": "루마니아 해역서 상선 3척 드론 피격… 러시아 소행 지목",
+      "short_title": "나토 해역 상선 3척 피격",
+      "summary": "나토 회원국인 루마니아의 흑해 영해 인근에서 화물선 세 척이 드론 공격을 받아 나토 전투기가 대응 출격하는 사건이 발생했습니다. 루마니아 당국은 러시아의 소행으로 규정하고 강력히 규탄했으며 유럽 전역에서 러시아의 하이브리드 위협에 대한 경계감이 커지고 있습니다.",
+      "why_it_matters": "나토 영해 내 민간 상선이 직접 공격 표적이 되면서 러시아와 나토 간의 직접 충돌 위험이 급격히 높아지고 있습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "NYT",
-          "title": "Japan Declares Its Deflationary Days Over",
-          "link": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html"
+          "name": "The Guardian",
+          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+          "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
         },
         {
-          "name": "CNBC",
-          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+          "name": "Politico",
+          "title": "Three ships hit by drones off Romania’s Black Sea coast",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGZaeHB2ZEVLaGdSQTZtZjY4OGFZTERTZDlKWUdDVGE0R2VZamxRYlVnbC1hQTlqQW5NdkhKTmsyUGNuOGZzbE9oQ21IdHVEbUttLVNFTlhCOGxLU1F5dW9CQzg5OE5qT3M2ZVBWOUhFU0c5eDNjUFhQcVhWNXdWLVN2SkRVdjlNSHc?oc=5"
+        },
+        {
+          "name": "The Independent",
+          "title": "Russia is preparing for war with Nato, Estonian defence minister claims",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkVVTjFCa3FiQlJjVGJDbFI0Qmx3by0xTzVSSU1IS3NPUVkxUDh0ZDNTM2kySDFQOXdHbTVPVExJbmw0bXRaZ1V0a2NIY2JLaXJPM3FqZ083VENTMndvQklIeG9icno1MFY0eGNTQ1ZHcmt1Zi1SdThHbDJoTU1uR3BhbzktZGVVSFZYU2x5Q0RRd1VBakRaUl8xbUNNVlRXaVNyQg?oc=5"
         }
       ],
       "llm_rank": 4,
@@ -227,205 +133,189 @@
       "score": 0.631
     },
     {
-      "rank": 6,
-      "category": "경제/금융",
-      "region": "미국",
-      "title": "미 의회, 2042년까지 15년간 중국산 커넥티드 차량 판매 금지 가결",
-      "short_title": "미, 중국 차량 판매 금지",
-      "summary": "미국 의회가 안보 우려와 자국 자동차 산업 보호를 위해 중국 기업의 커넥티드 차량 판매를 최소 2042년까지 전면 금지하는 법안을 가결해 트럼프 대통령에게 이송했습니다. 이번 조치는 기존 고율 관세를 넘어 중국산 자동차 소프트웨어 및 차량 유입을 장기간 원천 차단하는 초강경 보호주의 법안입니다.",
-      "why_it_matters": "전기차와 자율주행 등 미래 모빌리티 시장에서 미·중 간 공급망 분리가 입법을 통해 15년 이상 장기화 국면에 돌입했음을 의미합니다.",
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "동아시아",
+      "title": "일본, 중국 견제 위해 방위비 4,100억 달러 역대 최대 증액",
+      "short_title": "일본 방위비 4100억弗 편성",
+      "summary": "다카이치 사나에 일본 총리가 중국의 군사적 팽창에 대응하기 위해 방위 예산을 54% 늘린 역대 최대 규모인 4,100억 달러로 확대하고 안보 정책을 전면 개편했습니다. 일본 정부는 이번 조치를 통해 자위대의 억지력과 방위 역량을 근본적으로 강화하겠다고 발표했습니다.",
+      "why_it_matters": "전후 일본의 방위 정책 기조가 대대적으로 전환되면서 동북아시아 내 군비 경쟁과 안보 긴장이 크게 고조될 전망입니다.",
       "sources": [
         {
-          "name": "BBC",
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-          "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "NYT",
-          "title": "Congress Sends Bill Banning Chinese Cars to Trump",
-          "link": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html"
+          "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+          "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
         },
         {
-          "name": "CNBC",
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-          "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+          "name": "Japan Times",
+          "title": "Japan approves sweeping overhaul of its security policy",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 2,
+      "score": 0.509
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "우크라이나 '철의 장군' 잘루즈니 대사 사임… 대선 출마설",
+      "short_title": "우크라 잘루즈니 대사 사임",
+      "summary": "우크라이나 군 총사령관 출신인 발레리 잘루즈니 주영 대사가 최근 대선 여론조사에서 젤렌스키 대통령을 앞서는 지지율을 기록한 뒤 전격 사임했습니다. 젤렌스키 대통령의 최대 정치적 라이벌로 꼽히는 그의 사임으로 전격적인 대권 도전 가능성이 거론되고 있습니다.",
+      "why_it_matters": "전쟁이 장기화되는 가운데 우크라이나 군부와 정권 내부의 권력 재편 및 차기 지도부를 둘러싼 정국 혼란이 가시화되고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
         },
         {
-          "name": "Fortune",
-          "title": "Banning Chinese cars for 15 years won’t fix Detroit’s real problem—and may leave it further behind, says auto analyst",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPampmV3h3aHdlTVJXWEtKZGViZVhFazNSbXJyMXRmWERWVEVlRUNtQXg2d1JVWWw0Ujk2NUE0OEo4SmVDcC02WmpiNHdrdEwyQ1QzNGFiVS1jd2FRQklkOEI0T28wTC1UbXg0NDhuenRwdGhhUEtNOHp0cHhkclV3N1MxbEt4dw?oc=5"
+          "name": "Bloomberg",
+          "title": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2M4Um5mTWllV0NfeEtlNjg2YjhNUkNjVy15eFdsNnN1TjZDcFhuRjFrLU5tekdfdWZ6SDJvUGlQR2h3OUpqSVJWUU90dmNYakhWbExXRFhjcmtXNDRYb0dueGU3eUxNWkxlMHJ3c21FNURRakdhYTdOc0lVTG5OdFZSUkhFRE1ydTVsUmVXWUNyRERjdjl1NG9VQ3lxcFhoM0JlVG1lSjJ4SEkzOFhHSg?oc=5"
         }
       ],
       "llm_rank": 6,
-      "outlets": 3,
-      "score": 0.546
+      "outlets": 2,
+      "score": 0.466
     },
     {
       "rank": 7,
-      "category": "분쟁/안보",
-      "region": "중동",
-      "title": "유엔 안보리, 레바논 평화유지군 단계적 철수 결의 채택",
-      "short_title": "유엔 레바논 평화군 철수",
-      "summary": "유엔 안전보장이사회는 거의 50년간 레바논 남부에 주둔해 온 평화유지군(UNIFIL)의 임무 종료에 발맞춰 2027년 말까지 단계적 철수를 진행하는 결의안을 채택했습니다. 레바논 정부는 안보 공백 방지를 환영하면서도 항구적 휴전 부재를 우려했으며, 베이루트에서는 헤즈볼라 지지자들의 도심 봉쇄 시위가 이어지고 있습니다.",
-      "why_it_matters": "이스라엘과 헤즈볼라 간 무력 충돌의 완충 지대 역할을 하던 국제 평화유지군이 철수를 시작함에 따라 레바논 남부 안보가 중대한 시험대에 올랐습니다.",
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "AI 악용 대규모 사이버 공격 확산… 전 세계 주요 인프라 타격",
+      "short_title": "AI 무기화 사이버 공격 비상",
+      "summary": "공격 경로를 스스로 설계하는 차세대 AI 해킹 도구가 확산되면서 스페인 국철(Renfe) 등 세계 각국의 공공 서비스와 대기업들이 잇따라 해킹 피해를 입었습니다. 보안 전문가들은 사이버 보안 인력이 한계에 도달했다며 전례 없는 위협 수준을 경고하고 있습니다.",
+      "why_it_matters": "AI 기술이 사이버 테러에 전면 도입되면서 국가 기간 인프라와 기업 보안에 치명적인 안보 위협으로 부상하고 있습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-          "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "NYT",
-          "title": "Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots",
-          "link": "https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Hezbollah Demonstrations Shut Down Beirut Streets",
-          "link": "https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html"
+          "name": "The Guardian",
+          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+          "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
         },
         {
           "name": "Al Jazeera",
-          "title": "Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal",
-          "link": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss"
+          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+          "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
         },
         {
-          "name": "Al Jazeera",
-          "title": "Garbage piles up in Beirut amid Hezbollah protests",
-          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss"
-        },
-        {
-          "name": "AP",
-          "title": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5"
+          "name": "WSJ",
+          "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5"
         }
       ],
-      "llm_rank": 8,
+      "llm_rank": 10,
       "outlets": 4,
-      "score": 0.54
+      "score": 0.454
     },
     {
       "rank": 8,
       "category": "정치/외교",
-      "region": "유럽",
-      "title": "영국 총리, 700년 된 비선출 상원 폐지 및 선출직 상원 대체 발표",
-      "short_title": "영국 700년 상원 폐지",
-      "summary": "앤디 번햄 영국 총리가 10개년 국가 개혁안의 일환으로 세습 및 종신 임명직 귀족들로 구성된 700년 역사의 '상원(House of Lords)'을 폐지하겠다고 밝혔습니다. 대신 간선제 방식의 '국가·지역 상원'으로 대체할 계획이며, 총리는 버킹엄궁이 제기한 우려를 직접 조율하겠다고 강조했습니다.",
-      "why_it_matters": "수세기 동안 유지되어 온 영국의 불문헌법적 의회 권력 구조와 왕실-의회 관계를 근본적으로 뒤흔드는 대규모 헌정 개혁 시도입니다.",
+      "region": "동아시아",
+      "title": "필리핀 상원, 두테르테 부통령 탄핵 인용… 전격 파면",
+      "short_title": "필리핀 두테르테 부통령 파면",
+      "summary": "필리핀 상원이 출처 불명의 재산 증식 혐의 등으로 사라 두테르테 부통령에 대한 탄핵안을 가결하며 최종 파면을 결정했습니다. 유력 대권 주자였던 두테르테 부통령은 파면 결정을 수용하며 지지자들에게 평화 유지를 당부했으나 정치 가문 간 갈등은 지속될 전망입니다.",
+      "why_it_matters": "차기 대선 유력 후보의 낙마로 필리핀 정국의 권력 구도가 급변하고 동남아 정세에도 중대한 영향을 미치게 되었습니다.",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-          "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-          "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "name": "NYT",
-          "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-          "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html"
-        },
-        {
-          "name": "NYT",
-          "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
-          "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html"
+          "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
         },
         {
           "name": "Al Jazeera",
-          "title": "How tricky will it be to scrap the House of Lords?",
-          "link": "https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss"
-        },
-        {
-          "name": "NPR",
-          "title": "Britain's prime minister proposes abolishing the unelected House of Lords",
-          "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords"
-        },
-        {
-          "name": "NBC News",
-          "title": "British PM Andy Burnham vows to work with King Charles to replace historic House of Lords",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTFBfT0hEMm1WZ3dOWTlsbktlOTZHZGt6LUVHZ0NLZXBnUXo0aXhxdzRSZTRLTWpDcHM0REg3OEg1VThPd2ZQWkNBNklEQzJxYnRBYXQzUmpJVEJDU09CTnBjNVUtZmtfdlNnSjJqVjBuSEppUUc2NzlhUUpyb3dUZlBzdjRZa3UzVlJLYU56UzdzTk1oRTU1bk1PWFhmNzlwd3B4U3BsRTBObGdSSy1SQUZoV19MSWZGSHA5aldHSVZ0dF9i?oc=5"
-        }
-      ],
-      "llm_rank": 10,
-      "outlets": 5,
-      "score": 0.534
-    },
-    {
-      "rank": 9,
-      "category": "분쟁/안보",
-      "region": "유럽",
-      "title": "우크라이나, 러시아 본토 연결 크름 철교 재타격… 열차 운행 중단",
-      "short_title": "우크라, 크름 철교 타격",
-      "summary": "우크라이나가 러시아 본토와 크름반도를 잇는 케르치 해협 횡단 철도교를 드론 등으로 다시 타격했다고 러시아 당국이 밝혔습니다. 지난달 도로교 붕괴에 이어 남은 철도 구간까지 공격받으면서 열차 운행이 임시 중단되었으며, 피해 규모에 대한 정밀 조사가 진행 중입니다.",
-      "why_it_matters": "크름반도와 남부 전선에 주둔 중인 러시아 군의 핵심 보급로가 다시 차단되면서 흑해 일대 군사 작전과 물류에 직접적인 타격을 입히고 있습니다.",
-      "sources": [
-        {
-          "name": "BBC",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-          "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
-        },
-        {
-          "name": "CBS News",
-          "title": "Ukraine again strikes Kerch bridge linking Russia to Crimea, Moscow-appointed governor says",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHl3OW1PLUR1YnlaTXRNektEbDE5UzB2SGFPS1NrYkI1dVg5WmdTWFd5V0sxdlFLMFp0Q0FheFB4VlhLYjlJRGJvSktodzRNOXk4N3JreFBwYXhoMmNYUlFKVGVWVHNKU2stZWFRLWtqQlk5TjZraEhaMV9ZVlRNcDBGY0Q?oc=5"
+          "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDg0YmxmTXlYbkYtcUdUS2NOOE5pNDY3a3lYSDBvV0kwdWV6SmVQekJpeXU0ZmhZZ3R2cW4yeFE2ZWNPZlNLZVZpLUQ0amtlRjgwRFR1dHFZWXAtUEVsUmhaWjNjaUxwOTJydmtkYnB4Q1NzSlBQVDhZc19WZG1ucV9qNHBEVzhOMzVlcGF2NW1ZVjhUSmREWW9NZDAwWW9WelVMU0N5d0lkS2pycXZYY1ZaY9IBuAFBVV95cUxNX0NsMFluekQ4V1Y0QnRzQVJyZ2U5N00xUVQ5NTh2b2NPc29paVR3amR0cElZRk85QWYyVWJ5aFJ6SWpHd1ZuN3FsOHM3b3ZWdl92a21uOF8yVjZLeF9GZXJ2NUc1Y1J3TFpxVEhfbjVLelM1TVh6bkZESWlkNWw1WVJGd2F4M2R2ZGhwRmNZaDNHUjlMSGdEYWFVbEw3SGJxWUc4VFQ2eC1SaS15SVZxVUFpRVRVY2ZO?oc=5"
         }
       ],
       "llm_rank": 7,
-      "outlets": 3,
-      "score": 0.503
+      "outlets": 2,
+      "score": 0.423
     },
     {
-      "rank": 10,
-      "category": "정치/외교",
-      "region": "유럽",
-      "title": "독일 12개 주, 극우 정당 AfD '위헌 정당 해산 심사' 추진 합의",
-      "short_title": "독일 극우 AfD 해산검토",
-      "summary": "독일 연방상원(분데스라트)에서 16개 연방주 중 12개 주가 극우 정당인 '독일을 위한 대안(AfD)'의 위헌 정당 해산 청구가 헌법적으로 가능한지 검토하는 실무위원회를 구성하기로 의결했습니다. 주 선거 승리로 돌풍을 일으키고 있는 AfD에 대한 법적 제재 움직임이지만, 지지층 결집 등 정치적 역풍을 우려하는 목소리도 높습니다.",
-      "why_it_matters": "유럽 전역에서 급부상 중인 극우 포퓰리즘에 맞서 독일 민주주의 체제가 정당 해산이라는 극단적 법적 방어 카드를 본격 검토하기 시작했습니다.",
+      "rank": 9,
+      "category": "기후/환경",
+      "region": "글로벌",
+      "title": "슈퍼 엘니뇨로 남미 전역에 기록적 폭우와 산사태… 수십 명 사망",
+      "short_title": "엘니뇨로 남미 재난 속출",
+      "summary": "강력한 엘니뇨 현상으로 페루에서 대규모 산사태가 발생해 20명 이상이 숨지고, 에콰도르에서는 홍수로 12명 이상이 목숨을 잃었습니다. 파라과이에서는 3만 가구 이상이 침수 피해로 대피했으며, 피지 등 태평양 섬나라들도 극심한 가뭄으로 국가비상사태를 연장했습니다.",
+      "why_it_matters": "전 지구적 기상이변이 가속화되며 인명 피해는 물론 농작물 생산 및 글로벌 원자재 공급망 교란으로 이어지고 있습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "title": "German states appoint working group to examine possible AfD ban",
-          "link": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
         },
         {
           "name": "NYT",
-          "title": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-          "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html"
-        },
-        {
-          "name": "DW.com",
-          "title": "German states approves commission to explore legal grounds for banning the far-right AfD party",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUTRVcWxHU3NyekI3MWxzU01mSEp6NHpTZWlhaVluUGo5SnJWWFhFQzlJTzZHYTE2cm01cHBvOElDLWo4Zy16MDV0bk4yd0FEQ2hqaG4xMFlpN1FGd0Vtdzd0Ni1HUkQwTWxILXFYbmhodTh1NlhhbThCalZCdHBkSVUzQUJXTmNSZVJobzZNN21qZm5VczBEelNPOFpyTzjSAZ8BQVVfeXFMUEdxaWUtakJ3QmVYSFV4T0VHUzJQSjRiaGhzb3pCVTJOTlA2cWVUMHpENy11Y1duaWNmSzlCQlNwUmZQWERBZVczSkg4VVhrdW1jRmVDUmRiOVMwSC1RdlRKUzdTTGJ4WUpSZDU2RFQ3UkszdnUtdTJTZnVhVGNIa1JhZjZGWFhmY0twUmkwNmZYN2dvZXl0TVVuaFd5VHZj?oc=5"
+          "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+          "link": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
         }
       ],
       "llm_rank": 9,
       "outlets": 3,
       "score": 0.417
+    },
+    {
+      "rank": 10,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "AI 스타트업 앤스로픽, 주가 12% 폭등하며 시총 2조 달러 첫 돌파",
+      "short_title": "앤스로픽 시총 2조弗 돌파",
+      "summary": "인공지능 모델 클로드를 개발한 앤스로픽의 주가가 하루 만에 12% 급등하며 상장 후 처음으로 시가총액 2조 달러를 넘어섰습니다. 최근 반도체 공급망 논란과 안전성 우려 속에서도 AI 인프라 구축과 소프트웨어에 대한 월가의 신뢰가 지수를 견인했습니다.",
+      "why_it_matters": "빅테크 중심의 AI 버블 우려 속에서도 차세대 생성형 AI 플랫폼 기업들의 금융시장 내 영향력이 천문학적으로 확대되고 있음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+          "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeURFMnhjU19zZDNXTnFvSUhDOS1UdS1LTWRaZmp6N2NBYnc1dzAxc0pkZ1ZSVUw2QzFISERxRnpDcTAycnJadjhiNGJwMTZQaXNtV0g3OVNCSEpBb2ppLVZ4dmxOcFFOUHo2WHBlTFdqTUM5bzNvbnRnajVBZWZDY0dJQjVfM0cyLUJnZjMxSXVjaS1sYmVhV28tQQ?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 1,
+      "score": 0.3
     }
   ],
   "digest": {
     "weekly": {
-      "text": "최근 일주일 동안 미국 상무부가 엔비디아의 우회 수출 의혹과 관련해 대규모 무역 제재 블랙리스트를 지정하고 의회 차원의 공방이 이어졌으며, 이란이 호르무즈 해협에서 유조선을 잇달아 공격하면서 국제 유가와 중동 내 군사적 긴장이 최고조에 달했습니다. 한편, 일본은 방위비를 대폭 증액하고 기준금리를 인상하여 디플레이션 종식을 선언했으며, 미국 의회는 트럼프 대통령의 거부권을 무력화하고 '엡스타인 파일' 공개법을 통과시켰습니다.",
+      "points": [
+        "호르무즈 위기: 이란의 유조선 연쇄 공격에 유가 급등 및 해상 안보 불안",
+        "반도체 패권: 엔비디아 칩 유출 규탄과 美 정부의 대중 블랙리스트 지정",
+        "우크라이나전: 개전 후 최대 규모 포로 교환과 G20 성명 갈등 속 서방 균열",
+        "사이버 안보: AI 기반 신종 해킹 확산에 따른 글로벌 정부망 및 인프라 마비"
+      ],
       "days": 7
     },
     "monthly": {
-      "text": "지난 한 달간 미국 트럼프 행정부의 관세 부과와 대중국 반도체 수출 규제가 본격화된 가운데, 엔비디아 젠슨 황 CEO의 의회 청문회 출석과 대중 밀수 의혹 조사가 전 세계 기술 시장에 큰 파장을 일으켰습니다. 중동 지역에서는 예멘 후티 반군과 이란의 공세로 호르무즈 해협과 사우디 핵심 시설이 잇달아 피격되며 에너지 공급 불안이 가중되었습니다. 또한 유럽에서는 독일 극우 정당 AfD의 역사적인 주정부 집권과 이에 맞선 연방 차원의 견제가 대두되었고, 이스라엘에서는 가디 아이젠코트 신임 총리가 취임하며 베냐민 네타냐후 전 총리의 장기 집권 체제가 막을 내렸습니다.",
-      "days": 25
+      "points": [
+        "이스라엘 정국: 네타냐후 극우 정권 퇴진과 아이젠코트 신임 총리 정부 출범",
+        "반도체 제재: 엔비디아 칩 대중 밀수출 파문과 美 정부의 전방위 규제 강화",
+        "글로벌 금융: 끈질긴 인플레이션에 맞선 美 연준 및 주요국의 금리 인상 기조",
+        "우크라이나전: 격렬한 전황 속 연말 휴전 모색과 역대 최대 포로 교환 성사"
+      ],
+      "days": 26
     }
   },
-  "date": "2026-12-19"
+  "date": "2026-12-20"
 }

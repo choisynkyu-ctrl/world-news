@@ -1,0 +1,321 @@
+{
+  "headline_of_day": "트럼프의 주한미군 감축 압박과 미국의 대중 기술 제재 강화 속에 글로벌 안보와 경제의 긴장이 고조되고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이란의 유조선 공격 확대로 호르무즈 해협 위기 고조 및 유가 급등",
+      "short_title": "이란 해상 공격에 유가 급등",
+      "summary": "이란 혁명수비대가 호르무즈 해협을 넘어 묘박지 선박과 해상 환적 선박까지 표적으로 삼으면서 국제 유가가 주간 5% 이상 상승했습니다. 이에 독일 등 8개국 외교장관은 베를린에 모여 주요 해상 무역로에서의 상선 공격 중단을 촉구했습니다.",
+      "why_it_matters": "전 세계 원유 수송의 핵심 통로인 호르무즈 해협 일대의 불안정성이 심화되며 글로벌 에너지 시장과 물가에 직접적인 타격을 주고 있습니다.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+          "link": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "link": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC",
+          "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+          "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        },
+        {
+          "name": "New York Post",
+          "title": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 4,
+      "score": 0.754
+    },
+    {
+      "rank": 2,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "미 상무부, 대중 반도체 우회 수출 차단 위해 수십 개 기업 블랙리스트 지정",
+      "short_title": "미, 대중 AI 반도체 제재",
+      "summary": "미국 상무부가 엔비디아의 첨단 AI 반도체 대중국 유출 의혹과 관련된 메가스피드를 비롯해 47개 대상을 무역 블랙리스트에 추가했습니다. 이번 조치는 미 의회 청문회에서 하워드 러트닉 상무장관이 반도체 수출 통제 실패를 두고 거센 비판을 받은 직후 단행됐습니다.",
+      "why_it_matters": "미국의 첨단 반도체 통제가 우회 경로까지 본격 겨냥하면서 글로벌 반도체 및 AI 공급망에 대한 규제가 한층 강화되고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+          "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
+          "link": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+        },
+        {
+          "name": "Axios",
+          "title": "Commerce Department adds dozens of foreign companies to blacklist",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTHlVY1NWSDFzelBjd3RtTmFJLWZkakdRUDJodXVxM2hpZlJDTi1DN0ZNaHlLRUdWZWN4dFhBUThydFJ6VmI0YTNBOUhBLVlaYnkyQk9XU2dBd2NnZ3RmT21uNmE2bnBwdmZmM0ZQN2tSeU1TWmhaVXFjd3hjaGVmaGNTRndFakRVSHJ0ajktbw?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 3,
+      "score": 0.717
+    },
+    {
+      "rank": 3,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "트럼프, 한국에 무역적자 감축 없으면 주한미군 철수 경고",
+      "short_title": "트럼프 주한미군 철수 경고",
+      "summary": "도널드 트럼프 미국 대통령이 마러라고에서 열린 이재명 한국 대통령과의 회담에서 대미 무역흑자를 줄이고 방위비 분담금을 늘리지 않으면 주한미군을 철수하겠다고 압박했습니다. 또한 트럼프 대통령은 내년에 북한 김정은 국무위원장과 만날 계획이라고 밝혔습니다.",
+      "why_it_matters": "한미 동맹의 근간인 주한미군 주둔과 한미 간 통상 관계가 정면으로 연계되면서 한반도 안보와 한국 경제에 중대한 파장이 예상됩니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump presses South Korea on trade gap, troop costs at summit",
+          "link": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 2,
+      "score": 0.68
+    },
+    {
+      "rank": 4,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "루마니아 해역서 상선 3척 드론 피격… 러시아 소행 지목",
+      "short_title": "나토 해역 상선 3척 피격",
+      "summary": "나토 회원국인 루마니아의 흑해 영해 인근에서 화물선 세 척이 드론 공격을 받아 나토 전투기가 대응 출격하는 사건이 발생했습니다. 루마니아 당국은 러시아의 소행으로 규정하고 강력히 규탄했으며 유럽 전역에서 러시아의 하이브리드 위협에 대한 경계감이 커지고 있습니다.",
+      "why_it_matters": "나토 영해 내 민간 상선이 직접 공격 표적이 되면서 러시아와 나토 간의 직접 충돌 위험이 급격히 높아지고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+          "link": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+        },
+        {
+          "name": "Politico",
+          "title": "Three ships hit by drones off Romania’s Black Sea coast",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGZaeHB2ZEVLaGdSQTZtZjY4OGFZTERTZDlKWUdDVGE0R2VZamxRYlVnbC1hQTlqQW5NdkhKTmsyUGNuOGZzbE9oQ21IdHVEbUttLVNFTlhCOGxLU1F5dW9CQzg5OE5qT3M2ZVBWOUhFU0c5eDNjUFhQcVhWNXdWLVN2SkRVdjlNSHc?oc=5"
+        },
+        {
+          "name": "The Independent",
+          "title": "Russia is preparing for war with Nato, Estonian defence minister claims",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSkVVTjFCa3FiQlJjVGJDbFI0Qmx3by0xTzVSSU1IS3NPUVkxUDh0ZDNTM2kySDFQOXdHbTVPVExJbmw0bXRaZ1V0a2NIY2JLaXJPM3FqZ083VENTMndvQklIeG9icno1MFY0eGNTQ1ZHcmt1Zi1SdThHbDJoTU1uR3BhbzktZGVVSFZYU2x5Q0RRd1VBakRaUl8xbUNNVlRXaVNyQg?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 3,
+      "score": 0.631
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "동아시아",
+      "title": "일본, 중국 견제 위해 방위비 4,100억 달러 역대 최대 증액",
+      "short_title": "일본 방위비 4100억弗 편성",
+      "summary": "다카이치 사나에 일본 총리가 중국의 군사적 팽창에 대응하기 위해 방위 예산을 54% 늘린 역대 최대 규모인 4,100억 달러로 확대하고 안보 정책을 전면 개편했습니다. 일본 정부는 이번 조치를 통해 자위대의 억지력과 방위 역량을 근본적으로 강화하겠다고 발표했습니다.",
+      "why_it_matters": "전후 일본의 방위 정책 기조가 대대적으로 전환되면서 동북아시아 내 군비 경쟁과 안보 긴장이 크게 고조될 전망입니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+          "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html"
+        },
+        {
+          "name": "Japan Times",
+          "title": "Japan approves sweeping overhaul of its security policy",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV3FrYV9ScnJoOFk5ZGVRTHpIajU4bWJBM3QxS05EMUNnN01qZDZSWXJOQjhqbll0dmM0c2RGbGt4dFFSUlJUaEdlUzhsa2FicUFuSWd5b2d3a0xPYzZod241MzlvM0ZGX0FMUWZVVGx2eDZKenY5VFUyU3BGOGtBbmdKNmM4QVZQUWZBeEJSX0tNU0x6Y29OenN1ZGhJWDVjQl9Bcw?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 2,
+      "score": 0.509
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "유럽",
+      "title": "우크라이나 '철의 장군' 잘루즈니 대사 사임… 대선 출마설",
+      "short_title": "우크라 잘루즈니 대사 사임",
+      "summary": "우크라이나 군 총사령관 출신인 발레리 잘루즈니 주영 대사가 최근 대선 여론조사에서 젤렌스키 대통령을 앞서는 지지율을 기록한 뒤 전격 사임했습니다. 젤렌스키 대통령의 최대 정치적 라이벌로 꼽히는 그의 사임으로 전격적인 대권 도전 가능성이 거론되고 있습니다.",
+      "why_it_matters": "전쟁이 장기화되는 가운데 우크라이나 군부와 정권 내부의 권력 재편 및 차기 지도부를 둘러싼 정국 혼란이 가시화되고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Zelenskyy Rival Quits With Eye on Ukrainian Presidential Run",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd2M4Um5mTWllV0NfeEtlNjg2YjhNUkNjVy15eFdsNnN1TjZDcFhuRjFrLU5tekdfdWZ6SDJvUGlQR2h3OUpqSVJWUU90dmNYakhWbExXRFhjcmtXNDRYb0dueGU3eUxNWkxlMHJ3c21FNURRakdhYTdOc0lVTG5OdFZSUkhFRE1ydTVsUmVXWUNyRERjdjl1NG9VQ3lxcFhoM0JlVG1lSjJ4SEkzOFhHSg?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 2,
+      "score": 0.466
+    },
+    {
+      "rank": 7,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "AI 악용 대규모 사이버 공격 확산… 전 세계 주요 인프라 타격",
+      "short_title": "AI 무기화 사이버 공격 비상",
+      "summary": "공격 경로를 스스로 설계하는 차세대 AI 해킹 도구가 확산되면서 스페인 국철(Renfe) 등 세계 각국의 공공 서비스와 대기업들이 잇따라 해킹 피해를 입었습니다. 보안 전문가들은 사이버 보안 인력이 한계에 도달했다며 전례 없는 위협 수준을 경고하고 있습니다.",
+      "why_it_matters": "AI 기술이 사이버 테러에 전면 도입되면서 국가 기간 인프라와 기업 보안에 치명적인 안보 위협으로 부상하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "We have never seen this many cyber-attacks. This is why they're happening",
+          "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+          "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+          "link": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
+        },
+        {
+          "name": "WSJ",
+          "title": "Cyberattacks Are Suddenly Everywhere—and CEOs Are Freaking Out",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc05ZSUpicDl1Nm1EZlItSkMweWNTZXNFd1NNandkY2htYU1zRXBHS01kRGw0TFVlRy12aGlDVDdMSTNXYllHQ19vR3ZGSlZaSHhPZW9tVGtPMGtjaXFDTnJkWG1KRzZDMF84UUx4U2FGNmRDT1BzWWVWY0ZaM0xadzAtT0xveXpEZEJLZ2FzVkducTFkV2hORkFnSVN1QTZrSktDQmsyT2ZUZ2draXc?oc=5"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 4,
+      "score": 0.454
+    },
+    {
+      "rank": 8,
+      "category": "정치/외교",
+      "region": "동아시아",
+      "title": "필리핀 상원, 두테르테 부통령 탄핵 인용… 전격 파면",
+      "short_title": "필리핀 두테르테 부통령 파면",
+      "summary": "필리핀 상원이 출처 불명의 재산 증식 혐의 등으로 사라 두테르테 부통령에 대한 탄핵안을 가결하며 최종 파면을 결정했습니다. 유력 대권 주자였던 두테르테 부통령은 파면 결정을 수용하며 지지자들에게 평화 유지를 당부했으나 정치 가문 간 갈등은 지속될 전망입니다.",
+      "why_it_matters": "차기 대선 유력 후보의 낙마로 필리핀 정국의 권력 구도가 급변하고 동남아 정세에도 중대한 영향을 미치게 되었습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+          "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Philippines’ ex-VP Duterte accepts removal, asks followers not to protest",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNDg0YmxmTXlYbkYtcUdUS2NOOE5pNDY3a3lYSDBvV0kwdWV6SmVQekJpeXU0ZmhZZ3R2cW4yeFE2ZWNPZlNLZVZpLUQ0amtlRjgwRFR1dHFZWXAtUEVsUmhaWjNjaUxwOTJydmtkYnB4Q1NzSlBQVDhZc19WZG1ucV9qNHBEVzhOMzVlcGF2NW1ZVjhUSmREWW9NZDAwWW9WelVMU0N5d0lkS2pycXZYY1ZaY9IBuAFBVV95cUxNX0NsMFluekQ4V1Y0QnRzQVJyZ2U5N00xUVQ5NTh2b2NPc29paVR3amR0cElZRk85QWYyVWJ5aFJ6SWpHd1ZuN3FsOHM3b3ZWdl92a21uOF8yVjZLeF9GZXJ2NUc1Y1J3TFpxVEhfbjVLelM1TVh6bkZESWlkNWw1WVJGd2F4M2R2ZGhwRmNZaDNHUjlMSGdEYWFVbEw3SGJxWUc4VFQ2eC1SaS15SVZxVUFpRVRVY2ZO?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 9,
+      "category": "기후/환경",
+      "region": "글로벌",
+      "title": "슈퍼 엘니뇨로 남미 전역에 기록적 폭우와 산사태… 수십 명 사망",
+      "short_title": "엘니뇨로 남미 재난 속출",
+      "summary": "강력한 엘니뇨 현상으로 페루에서 대규모 산사태가 발생해 20명 이상이 숨지고, 에콰도르에서는 홍수로 12명 이상이 목숨을 잃었습니다. 파라과이에서는 3만 가구 이상이 침수 피해로 대피했으며, 피지 등 태평양 섬나라들도 극심한 가뭄으로 국가비상사태를 연장했습니다.",
+      "why_it_matters": "전 지구적 기상이변이 가속화되며 인명 피해는 물론 농작물 생산 및 글로벌 원자재 공급망 교란으로 이어지고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+          "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+          "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+        },
+        {
+          "name": "NYT",
+          "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+          "link": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 3,
+      "score": 0.417
+    },
+    {
+      "rank": 10,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "AI 스타트업 앤스로픽, 주가 12% 폭등하며 시총 2조 달러 첫 돌파",
+      "short_title": "앤스로픽 시총 2조弗 돌파",
+      "summary": "인공지능 모델 클로드를 개발한 앤스로픽의 주가가 하루 만에 12% 급등하며 상장 후 처음으로 시가총액 2조 달러를 넘어섰습니다. 최근 반도체 공급망 논란과 안전성 우려 속에서도 AI 인프라 구축과 소프트웨어에 대한 월가의 신뢰가 지수를 견인했습니다.",
+      "why_it_matters": "빅테크 중심의 AI 버블 우려 속에서도 차세대 생성형 AI 플랫폼 기업들의 금융시장 내 영향력이 천문학적으로 확대되고 있음을 보여줍니다.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+          "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeURFMnhjU19zZDNXTnFvSUhDOS1UdS1LTWRaZmp6N2NBYnc1dzAxc0pkZ1ZSVUw2QzFISERxRnpDcTAycnJadjhiNGJwMTZQaXNtV0g3OVNCSEpBb2ppLVZ4dmxOcFFOUHo2WHBlTFdqTUM5bzNvbnRnajVBZWZDY0dJQjVfM0cyLUJnZjMxSXVjaS1sYmVhV28tQQ?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 1,
+      "score": 0.3
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "points": [
+        "호르무즈 위기: 이란의 유조선 연쇄 공격에 유가 급등 및 해상 안보 불안",
+        "반도체 패권: 엔비디아 칩 유출 규탄과 美 정부의 대중 블랙리스트 지정",
+        "우크라이나전: 개전 후 최대 규모 포로 교환과 G20 성명 갈등 속 서방 균열",
+        "사이버 안보: AI 기반 신종 해킹 확산에 따른 글로벌 정부망 및 인프라 마비"
+      ],
+      "days": 7
+    },
+    "monthly": {
+      "points": [
+        "이스라엘 정국: 네타냐후 극우 정권 퇴진과 아이젠코트 신임 총리 정부 출범",
+        "반도체 제재: 엔비디아 칩 대중 밀수출 파문과 美 정부의 전방위 규제 강화",
+        "글로벌 금융: 끈질긴 인플레이션에 맞선 美 연준 및 주요국의 금리 인상 기조",
+        "우크라이나전: 격렬한 전황 속 연말 휴전 모색과 역대 최대 포로 교환 성사"
+      ],
+      "days": 26
+    }
+  },
+  "date": "2026-12-20"
+}
