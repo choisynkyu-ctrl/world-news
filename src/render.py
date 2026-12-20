@@ -45,6 +45,7 @@ h1{font-size:30px;line-height:1.25;margin:6px 0 10px;letter-spacing:-.02em}
 .filters .n{opacity:.6;margin-left:4px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card[hidden]{display:none}
 .card.top{grid-column:1/-1}
 .card.top h2{font-size:24px}
 .meta{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
