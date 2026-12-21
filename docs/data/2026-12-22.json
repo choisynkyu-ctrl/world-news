@@ -1,0 +1,406 @@
+{
+  "headline_of_day": "미국의 대중 반도체 수출 통제 강화와 중동 해상 위협 고조로 글로벌 안보 및 기술 패권 경쟁이 격화하고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "미 의회, 엔비디아 사태 속 대중 AI 칩 수출 통제법 가결",
+      "short_title": "美 대중 반도체 통제",
+      "summary": "미국 상원과 하원이 엔비디아 칩의 중국 밀반입 의혹과 기술 유출 우려 속에 첨단 인공지능(AI) 칩의 수출 통제를 대폭 강화하는 법안을 통과시켜 대통령 서명으로 넘겼습니다. 젠슨 황 엔비디아 CEO가 의회 청문회에서 집중 추궁을 받은 뒤 신뢰 회복을 약속했으나, 중국은 미국의 통제 조치에 강력히 맞서 대응 조치를 취하겠다고 경고했습니다.",
+      "why_it_matters": "미·중 기술 패권 전쟁이 한층 격화되면서 글로벌 AI 및 반도체 공급망 전반에 미칠 파장이 불가피합니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US Senate passes export-control bill amid Nvidia concerns",
+          "link": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+        },
+        {
+          "name": "CNBC",
+          "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+          "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "AI trade in focus as Senate passes bill to tighten chip export controls",
+          "link": "https://www.cnbc.com/2026/12/21/briefing-room-chip-exports-nvidia.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+          "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "Huang tells Nvidia staff, ‘I let you down’ due to ‘my personal failings’",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzZCSlc0N2xjQXRtZGQzS0U1N1VXWUEzcE92NVlab1lEQUoyWUlQYXh2R0RCSng1Z1FBMTdlRHlxSHg1THVodEZKYi1qU3Rwd1VWTEJrbTB0U1A5V2FQdWRORWRITllEbWg5NUp0VWhhbUtNb1RnYXhJN3NNdzZULWVBRzVvVGdqbzd5eUFpSVRTZjdQ?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Senate passes chip export control legislation, House vote set for Monday",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSHNTNThTYmx0SktZOElrUEVzQ29aUjlqR0sxTXloUkFaMU95MnI0U0ZBX3VFNDJ4Z0s5dmZLcnl3aGt2bzgxaEc3MU5jSGp3bFZfeXJaMGsyelB4RE12cUJ5ell2ODV3blhhSm10MjZZX01jenc1VTFiQlBxSjZ6VkdZS2xRdGNncW1QaTg4aXQtNnZESUpDc2F0MXpzSWRuMjQwTjRSV3JSVkRtbFlaZ0d1RWhYTVRLZ0ZQWC1USWpEd1ZaTXdB?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 4,
+      "score": 0.84
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "우크라이나, 크림대교 재타격으로 러시아 철도 운송 완전 마비",
+      "short_title": "크림대교 철도망 피격",
+      "summary": "우크라이나군이 크림반도와 러시아 본토를 잇는 핵심 보급로인 케르치 해협 대교(크림대교)에 정밀 타격을 가해 철도 운행이 중단되었습니다. 우크라이나 측은 이번 공격으로 러시아 본토와 크림반도 사이의 핵심 수송로가 사실상 차단되었다고 밝혔습니다.",
+      "why_it_matters": "러시아군의 전방 군수 지원에 심각한 차질을 빚게 함으로써 크림반도와 우크라이나 남부 전황의 판도를 흔들 수 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+          "link": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"
+        },
+        {
+          "name": "NYT",
+          "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+          "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html"
+        },
+        {
+          "name": "DW",
+          "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+          "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "AP",
+          "title": "Rail traffic resumes on Crimea's Kerch Bridge a day after Ukrainian attack, Russian official says",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV09MTUpsalZSR1lPeWlqcE5laVdDdHppZHBxTGM2cmlqNllPSEJpWUtzTkEzSjlLbzZ0MmNVRi12eEJMR0dzQ18zdmNlcEJXTHA3amlqcVN2WEhNWEJOd0x3dldSOHJMOEdjSTVwOV9ZMVRvMERXajlEZlRTVm9iTURTZ0VFRjZmUkRvTDVlZUtfQmFrb2tLT3F6R3pldjJZNXc?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 5,
+      "score": 0.834
+    },
+    {
+      "rank": 3,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "호르무즈 해협과 이라크 연안 유조선 피격에 국제 유가 상승",
+      "short_title": "호르무즈 유조선 피격",
+      "summary": "호르무즈 해협 및 이라크 바스라 인근 해상에서 상선과 유조선들을 겨냥한 드론 공격이 잇따르며 역대 주간 최다 피격 기록을 세웠습니다. 예멘 후티 반군도 사우디아라비아 제다의 가스 시설을 공격하는 등 중동 공급망 불안이 커지면서 국제 원유 가격이 일제히 상승했습니다.",
+      "why_it_matters": "세계 최대 원유 수송로의 안보 위기가 심화되면서 글로벌 에너지 가격과 인플레이션에 직접적인 충격을 주고 있습니다.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+          "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "Yemen's Houthis hit Saudi gas company with drone",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWFN0V21fMG9ITE55eXQ5MEZGSWgwU19ERHFMT3dlVFdQSWFEZVlPMDBPT2dsYnV4MFpGQmhacVpZMFE0X1FESXJwbG9kd1NRZlZlMlZrS0lUSHVwNnoxamNRdGIta2J0akFfMnB3WHk4anBkNkJCSGJYdkRiUDBBVW5ET0Q2bkFPVVFEVURmWTJpeERGVUhlWEQtS3RNTXdaRkwxSmlGUm1oZFJjWWh6ZU5OSTVZSXYz?oc=5"
+        },
+        {
+          "name": "Fox News",
+          "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVl9SSDM4Znptc0NTb0p1MExJXzJoNXR4a29rQ1plZzZyMFhRWW5TX3hvdGtzRG5yQ1VYUldYSE11cjNKOHFDUE5oRExwaS03Q2RXWVNIbE5zTUhLUFRLbzVLaVAzek5QREJZcUh6UFh1c3BTLTdiR0RBZWN3WkJLN0U5ZGJtQ1ZnS2RSdUxvaGVoTTktenFUcXQ1bXg3RG0tMHFBUTlaUUhqNFYxQTBlY0lEMNIBuAFBVV95cUxPcC1vcVJGMTJYQmRVYzBpbFBERlBZSGR1SlI3dS1uUm9OVFpZMklwWU8wQ1hBdjNFMGVZV3E2bWJBMTlHd0NOVkxiOW9hUGtGWC1WX0lBaTNiOEw3bkpUdmU5ZmJlZmRJeWt2UFVjbm1BUk1Nelg4aXI1Sm5WejVEbGVuX2dFdkFCeVdBU001S0FOelFjNVBYQTVVRmp6d19CTlRId1VHMWpfUGZtQ1VqckFPdG0wNFlO?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYUVzTlhiZ1hISXRPazFncTF4R1p6d0dIbWltcXVCdjc0X0RIWEhyeTg0RzlFaXZ0YlZDM2ZDYnNkWl80dXRZUkpyaXNLUWRQYVBFQW5aSkZPVHhnbnhQcWNxZGdfVjNXMGZiUlFoeGdrV2xWR1ZHWlZkeG1VeXpTYjRiMmw1dW1iblkzempxdVd2M3JNZ09pVGNMaEpLSDl4VEI0SGVNdTgyWHliU3IwajBSaw?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 3,
+      "score": 0.717
+    },
+    {
+      "rank": 4,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "세르비아 폭약 공장 폭발에 16명 사망…러시아 공작설 조사 착수",
+      "short_title": "세르비아 공장폭발 조사",
+      "summary": "최소 16명이 사망한 세르비아 TNT 공장 폭발 사건과 관련해 미국 정보당국이 러시아 군사정보국(GRU)의 개입 가능성을 제기하면서 파장이 커지고 있습니다. 유럽연합(EU) 사법협력기구 유로저스트는 현지에 조사팀을 급파해 유럽 전역의 사보타주 공격 패턴과 연계해 진상 규명에 착수했습니다.",
+      "why_it_matters": "유럽 내 군수 인프라를 겨냥한 러시아의 하이브리드 공작 의혹이 사실로 확인될 경우 나토와 유럽 전역의 안보 위기감이 급격히 증폭됩니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "European investigators to help Serbia establish cause of deadly explosion",
+          "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "EU sends experts to Serbia to help investigate explosives factory blasts",
+          "link": "https://www.theguardian.com/world/2026/dec/21/eu-experts-serbia-investigate-explosives-factory-blasts"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Russia accused of involvement in deadly Serbia factory blasts",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/russia-accused-of-involvement-in-deadly-serbia-factory-blasts?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Russia rejects links to Serbia blast as EU investigators launch probe",
+          "link": "https://www.aljazeera.com/news/2026/12/21/russia-rejects-links-to-serbia-blast-as-eu-investigators-launch-probe?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Serbia seeks probe into blasts: Why is Russia being blamed?",
+          "link": "https://www.aljazeera.com/news/2026/12/21/serbia-seeks-probe-into-blasts-why-is-russia-being-blamed?traffic_source=rss"
+        },
+        {
+          "name": "Politico",
+          "title": "EU says it’s perturbed by reports linking Russia to Serbian explosion",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblRNd0VuQl9UTG5xUUhsV1NnWlp6Z3R3Sm5SMlJMdzFhd0hMN0NDWHN2SVNsMHJSVVVBTElhOGYtdTE3SjlGaGZMZlg3eG9aZDJvOVM1UjdsaGlVcVpnT1NqcjJhOXpkLXc1X3hrNEstSzFrd2N0Tl9FdWRvUzV1Q2Zzb2dxNkJjQlN4OTRCelZwakxGTUxCcGpUd2k?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 4,
+      "score": 0.711
+    },
+    {
+      "rank": 5,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "레바논 베이루트서 헤즈볼라 지지자 20만 명 대규모 반정부 시위",
+      "short_title": "헤즈볼라 대규모 시위",
+      "summary": "친이란 무장단체 헤즈볼라의 지지자 약 20만 명이 레바논 베이루트 도심에 모여 정부에 반대하는 대규모 시위를 벌였습니다. 헤즈볼라 지도부는 정부가 미국의 통제를 받고 있다고 비난하며 투쟁에 한계가 없을 것이라고 경고했고, 레바논 대통령이 이에 강하게 맞서며 긴장이 최고조에 달했습니다.",
+      "why_it_matters": "레바논 내전 종식 이후 최악의 국가 기구 간 충돌로 치달으며 취약한 중동 역내 안정이 더욱 위태로워졌습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Hezbollah chief vows ‘no limits’ as one killed at huge anti-government protest in Beirut",
+          "link": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+        },
+        {
+          "name": "NYT",
+          "title": "Hezbollah Supporters Protest Lebanese Government in Beirut",
+          "link": "https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Lebanon’s president hits back at Hezbollah as power struggle intensifies",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVWJIYUZBNDZFWk1rdnlHVmlqSWR3aUdfSXhiRmp5MkNwVy01c2k1Q0JlOHVNLXlidFRPNlVKRFFhYm9Cd2lWcDR5cVpIVTZOUHNRNjRBMC1aV1c2b0lyNk1kUnRGNUp3bkhGc2k0OVlMbGZZb0tUcWJIQ0dHTmJhTXNNUDAzcHc2SFR3NThDdExGMmlrblhNOHR4RkNqNlgzNXZ1Rmd3d3lRbjNUdzhtUm5WamlLTWfSAbwBQVVfeXFMT1RzazluZGxyU0ZZNFhfRlp0RHVuU25HTzVXRmFqaW5OMjl4NjdoTDBPZWw0UEI3dFg3aE1KVWRyaFNmcy1MU0xjcVQ2STk4UlNnSC13NGpjMHRtcFhKUTRTQUdXYW1lRWVKY2UzSFAxeVN4U3hwVEFZUFRYVUxuN2tfV2ZiUFdlZTk4S3pJamF2SDZWMWxYcFR4ME9tYW1PYnR2X0ozZ2R2OXBCc3VqVVlobGROV1pYT2p4dTc?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 4,
+      "score": 0.626
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "미 상원, 1.15조 달러 국방수권법 부결…60년 초당적 전통 중단",
+      "short_title": "美 국방수권법안 좌초",
+      "summary": "미국 상원에서 1조 1,500억 달러 규모의 연례 국방수권법(NDAA) 표결이 찬성 56표 대 반대 42표로 필리버스터 요건인 60표를 넘지 못해 부결되었습니다. 대이란 군사 개입 제한 등을 둘러싼 양당 갈등이 격화하면서 지난 60여 년간 이어진 연례 국방수권법 통과 전통이 중단 위기에 처했습니다.",
+      "why_it_matters": "미국의 군사 예산과 대외 군사 개입 정책의 불확실성이 커져 글로벌 안보 동맹 전반에 혼선을 초래할 수 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Senate Blocks $1.15 Trillion Defense Bill, Threatening to End Six-Decade Streak",
+          "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
+          "link": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Annual defense bill fails for first time in over six decades",
+          "link": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
+        },
+        {
+          "name": "USA Today",
+          "title": "In last-minute sprint before the holidays, Senate approves flurry of major bills",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRW1acXVXVTRoQ3M5bW44a3pNc21IZWFmeW1OREpnaFRKWEpSWVZUWUJtamZRNU9SMEswUkt0clRoLUI1SVhxQnBMc3FBd2c5YmxwV0M1dzJvT2JGRkZSLTU2X0VmSTRrOVphaUltMTQ2d2k5QkJZOVRlWlB2eFlHUUdDeldhQnU1dklELUZOSjBhdjJrLVRyQjRGUW1pWlphMzN1YUNDOVhTY3g0OXRQUnFCMk90dw?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 3,
+      "score": 0.589
+    },
+    {
+      "rank": 7,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "네타냐후 주도 극우 시위 격화…이스라엘 신정부 장관 암살 위협",
+      "short_title": "이스라엘 극우시위 격화",
+      "summary": "실각한 베냐민 네타냐후 전 총리의 지지자들이 거리로 쏟아져 나와 반아랍 구호를 외치며 폭력 시위를 벌였습니다. 새 정부의 야이르 골란 치안장관을 향한 구체적인 암살 위협이 제기되자 정부는 장관 경호를 대폭 강화하고 법치 수호 의지를 밝혔습니다.",
+      "why_it_matters": "전쟁 와중에 이스라엘 내부의 극심한 정치적 분열과 폭력 시위가 격화되며 중동 정세의 또 다른 변수로 부상했습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Israel tightens minister’s protection as he warns of ‘Netanyahu’s intifada’",
+          "link": "https://www.theguardian.com/world/2026/dec/21/israel-increases-protection-security-minister-yair-golan-violent-rightwing-protests"
+        },
+        {
+          "name": "NYT",
+          "title": "Israel Boosts Security Around Minister Amid Right-Wing Protests",
+          "link": "https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
+          "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Will Benjamin Netanyahu be able to make a comeback?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Jerusalem Daily: Israeli teens chant ‘Death to Arabs’ outside pharmacy",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/jerusalem-daily-israeli-teens-chant-death-to-arabs-outside-pharmacy?traffic_source=rss"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 3,
+      "score": 0.46
+    },
+    {
+      "rank": 8,
+      "category": "정치/외교",
+      "region": "글로벌",
+      "title": "영국·UAE 외교 갈등으로 유엔 사무총장 선출 차질…임시 체제 도입",
+      "short_title": "유엔 임시 총장 체제",
+      "summary": "차기 유엔 사무총장 인선을 둘러싸고 아랍에미리트 후보에 대해 영국이 거부권을 행사하며 양국 간 외교 갈등이 깊어졌습니다. 유엔 안전보장이사회는 정식 후임 선출 지연으로 인한 지도부 공백을 막기 위해 캐서린 폴라드를 임시 사무총장으로 지명하기로 결정했습니다.",
+      "why_it_matters": "국제사회의 분쟁 중재 기관인 유엔의 수장 선출이 마비되면서 국제기구의 리더십 공백과 다자주의 위기가 가시화되었습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "UN to appoint caretaker secretary general as UK row with UAE deepens",
+          "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+        },
+        {
+          "name": "NYT",
+          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+          "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html"
+        },
+        {
+          "name": "Security Council Report",
+          "title": "Secretary-General Selection Process: Consultations and Adoption of a Draft Resolution Recommending a Caretaker Secretary-General",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPckpWZ3ZHN2hkTllXRkZUNDZBeGQ5YjRMT3lSQVpidEdLbUJJWXljUXV2SEQtWEhPSElzNHpGWUF2cGtpZG91R1JYN19lZUlsckEwWmh3aldtVFBZcW4yal9GRklUQzFZRUk0amtYVzZnM3JYcGtlb1FMZWh0QXllMW8ya1RyVjc0VndCT1ZJQ3JJRkE5aDdITFp5Y1o1M19xbzgxT3hFa2xPX0xxQWNnbGQ4NXFSX2Nmdkk4cTlpeDJiaVFTUFZ1dDhCQkZMQlFWSXhBdzR1dXFoQ0s1VzFnY2xJUTZDMUtCOU45X043b1RMTzg4XzV4YmNQS1BmWVprc3BMNUtGcm1SSEFrTXlkTFZJSQ?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 9,
+      "category": "사회",
+      "region": "유럽",
+      "title": "영국 법원, 아내에게 약물 먹여 집단성폭행 교사한 남편에 무기징역",
+      "short_title": "英 약물성폭행 종신형",
+      "summary": "영국 법원이 아내에게 몰래 진정제를 먹여 의식을 잃게 한 뒤 온라인에서 모집한 남성들을 불러들여 성폭행하도록 한 필립 영에게 최소 24년 복역의 무기징역을 선고했습니다. 피해자인 조안 영이 익명성을 포기하고 세상에 진실을 알리면서 영국 경찰은 약물을 이용한 조직적 성범죄 네트워크에 대해 전면적인 수사 방식 전환을 선언했습니다.",
+      "why_it_matters": "프랑스의 펠리코 사건에 이어 디지털 네트워크와 약물을 결합한 조직적 성폭력의 심각성을 드러내며 국제적 법제 개선 요구로 이어지고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+          "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Catching chemical rapists requires paradigm shift in policing, official says",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/21/chemical-rapists-philip-young-paradigm-shift-police-nca"
+        },
+        {
+          "name": "NYT",
+          "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+          "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html"
+        },
+        {
+          "name": "NYT",
+          "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+          "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
+          "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss"
+        },
+        {
+          "name": "CBS News",
+          "title": "U.K. man gets 24 years in prison for drugging and raping wife, inviting other men to take part in abuse",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQk51bTMwelVYYkRUc0lZa21Rdm9wREljZ2JBdm5feGZzVTNNdk15RjlvODdJOF9QbEpNVWplVVFlWTdTZl9PeFRjZjFxVXFuVnlLSHVUVVFqaXVyRUxKWlpBQkEwRW42b1ZiOEdodWktSzVHbWVibzJ4dC1vOUFBVzFYYUUtMy1LNTdINVdzSHZxeVdWMUtZ?oc=5"
+        }
+      ],
+      "llm_rank": 12,
+      "outlets": 4,
+      "score": 0.369
+    },
+    {
+      "rank": 10,
+      "category": "보건",
+      "region": "동아시아",
+      "title": "중국서 10년 만에 메르스 환자 발생…신장 지역서 1명 사망",
+      "short_title": "중국 10년만에 메르스",
+      "summary": "중국 신장 위구르자치구 우루무치에서 중동호흡기증후군(MERS·메르스) 확진자 3명이 확인되었으며 이 중 기저질환을 앓던 1명이 사망했다고 세계보건기구(WHO)가 밝혔습니다. 중국 내에서 메르스 확진 사례가 보고된 것은 2015년 이후 10여 년 만에 처음입니다.",
+      "why_it_matters": "치명률이 높은 고위험 호흡기 감염병의 재출현으로 국경을 넘는 감염 확산에 대한 국제 방역망의 경계가 높아지고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "China confirms first Mers virus cases since 2015, including one death",
+          "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
+        },
+        {
+          "name": "NYT",
+          "title": "China Confirms 3 MERS Cases, Its First in More than a Decade",
+          "link": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 2,
+      "score": 0.337
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "points": [
+        "호르무즈 해협: 이란의 유조선 연쇄 공격으로 에너지 위기 심화 및 국제 유가 급등",
+        "미·중 기술 갈등: 엔비디아 AI 칩 유출 논란 속 미 의회 수출 통제법 가결",
+        "우크라이나전: 대규모 포로 교환 단행 속 크림대교 철도 피격으로 군사 충돌 지속",
+        "이스라엘: 아이젠코트 신정부 출범 이후 네타냐후 지지층의 격렬한 반정부 시위 격화"
+      ],
+      "days": 7
+    },
+    "monthly": {
+      "points": [
+        "이스라엘: 네타냐후 총리 실각과 아이젠코트 신정부 출범, 이에 따른 극심한 정국 혼란",
+        "글로벌 기술 패권: 엔비디아 대중국 칩 유출 파문과 미국의 AI 반도체 수출 통제 강화",
+        "중동 위기: 후티의 사우디 도심 공습과 이란의 호르무즈 유조선 공격으로 불안 고조",
+        "우크라이나전: 트럼프 중재 속 사상 최대 포로 교환 및 기간시설 상호 타격 격화"
+      ],
+      "days": 28
+    }
+  },
+  "date": "2026-12-22"
+}
