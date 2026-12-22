@@ -1,0 +1,426 @@
+{
+  "headline_of_day": "미국의 AI 칩 통제에 맞선 글로벌 반발과 우크라이나·중동의 전운 고조 속에 우주 기술과 전염병 위기가 교차하고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "미국의 AI 반도체 수출 통제 법안에 중국·유럽 반발… 반도체주 급락",
+      "short_title": "美 AI칩 통제 파장",
+      "summary": "미 의회가 첨단 AI 칩 수출을 추가로 제한하는 법안을 통과시키자 중국 상무부가 보복 조치를 경고하고 유럽과 일본 등 우방국들도 우려를 표명했습니다. 이에 따라 글로벌 반도체 주가가 급락했으며, S&P는 잠재적 수출 규제 위반과 내부 관리 문제를 이유로 엔비디아의 신용등급을 강등했습니다.",
+      "why_it_matters": "미·중 기술 패권 전쟁이 동맹국과 민간 기업에까지 광범위한 공급망 충격과 금융 리스크를 가하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "China and EU criticise US move to restrict AI chip exports",
+          "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+        },
+        {
+          "name": "NYT",
+          "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+          "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+        },
+        {
+          "name": "NPR",
+          "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+          "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+          "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure",
+          "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+          "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "New export controls put global AI chip industry on edge, rattling markets",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVkRKZjZrbXVMSm51czE1XzRNeXl1T0VFQ2Y4WmJWdW9UZVAwdGNUMDlyVEVoS1hGaFlpTEx2NmwzYmx4eHk0dlVzbHZVNk9tSGhscDRFTktqU1E5ckpobmRoVjhIOFF4M25aanBfeGtCR1FqNGZOdzVtQzN6NGV3MkJvZnVnaTFLaC0yMnZvNjZRMHNMX2tj?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZmQwS2djVjJiTjg5OS1fNllGT1BaQmtINnA3UU1mQ0oxaVYwZWlSV0pZcEJrRzZTSHhIMXp0eHNJM1dsVndHdDBxMlI2Tzc3amZ3TlBPRUNybklxdEh3X0JkQ3gxTnR2SzdEa3MwVXMwX1lsalh2MENodG55c1lpVXV0VHdJTjVEOGhTNDRfbmlVT1BFcWRYbml1SFNjSjktYTVyWlBFZzJmdy1DbE1NUUw5VQ?oc=5"
+        },
+        {
+          "name": "24/7 Wall St.",
+          "title": "'I Think AMD Does Fine and MU Does, Too,' Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX2RRNjBtN0RQeVFOTC13NU5kb0w0RmZGQ3NVcEZTZFR2SDJmbHRMUG5nSHZVeXR1WE0xWk9YTHAwMEtEMy1JV2FuXzBJZEw1aVQ2TTlNT2UycUxRb25kTEhnTm9wSVgtSVJlc01pcFJXdkoyZ0xiYTJmUFprWUlwQU0tNlozUklfVHgzZHVRQ3JYT2h2SUZxYkxhVFctbkV6NndYalJUNEUtT20yYTZaQWlJa3JvZzJFVkc0ZWlhTTFzY3ZMT2dPREVhbm9KOHVMVFYyVVVHbURjdkJNT1hWd0stcC1BN3dSM21vdnZ0eVE4azRoOGloUVBiR0JtZw?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 6,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "이스라엘 새 총리 아이젠코트 방미… 트럼프와 이란·가자 논의",
+      "short_title": "이스라엘 총리 방미",
+      "summary": "가디 아이젠코트 신임 이스라엘 총리가 취임 후 첫 해외 일정으로 미국 플로리다를 방문해 도널드 트럼프 대통령과 회동했습니다. 두 정상은 이란 견제와 가자지구 정전 체제 등 중동 안보 현안을 논의했으나, 네타냐후 전 총리는 미 방송에 출연해 새 정부 흔들기에 나섰습니다.",
+      "why_it_matters": "이스라엘의 정권 교체 이후 미국의 차기 중동 평화 구상과 대이란 강경책의 향방을 가늠할 핵심 분수령입니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html"
+        },
+        {
+          "name": "NYT",
+          "title": "What to Know About the Anti-Government Protests in Israel",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Live: Israel’s Eisenkot meets Trump, marking first foreign trip as PM",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+          "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html"
+        },
+        {
+          "name": "Axios",
+          "title": "Trump to size up Eisenkot and his staying power at their first meeting",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kV3NyMjR2UG5hWVRCTDVDSl9EYzBvX1F5MzNjWjBwSDRNVUdWR3VGYjRtOWt2NDdwcXV2RTA5WVBYYmtOWHBpLUhDWk5YcTRpcm1Vb3ZYX0tlZk9yaWV4MHZGSWNPa09weHU4YU5qLWlqaWs?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 6,
+      "score": 0.871
+    },
+    {
+      "rank": 3,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이라크 내 드론 공습으로 이란인 3명 사망… 이란 \"고통스런 보복\" 경고",
+      "short_title": "이란인 피격에 보복",
+      "summary": "이라크 남부에서 차량을 겨냥한 의문의 드론 공습으로 이란인 3명과 이라크인 1명이 목숨을 잃었습니다. 이란 당국은 이번 공습의 배후로 미국을 지목하며 영토 주권 침해에 대한 고통스러운 보복을 천명했고, 국제 유가는 즉각 3% 이상 급등했습니다.",
+      "why_it_matters": "미국과 이란 간의 대리전 위험이 직접적인 무력 충돌로 비화할 경우 전 세계 에너지 안보에 막대한 타격을 줄 수 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Iran blames US for deadly drone strike in Iraq",
+          "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq",
+          "link": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+        },
+        {
+          "name": "NYT",
+          "title": "Drone Strike in Iraq Kills Several Iranians",
+          "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
+          "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Iran says attack that killed Iranians in Iraq will not go unanswered",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOa2RzdTZDWG50MlRZNURSSUQ1UlNuWWI4aEhjV0FJbFdnZ1pqSldJa3BxRHk0cGtuUV96WFY5T3pMOXFlTE1oYWxZMUFXRlBJZS1vNWpNUlJxOG13QXBWb2QxUzF6TEVrbldCN0N3VzRfSDJwb29jNmN0VlhHVjFWalBod0VDY3RJaE8tR21GMDNHNHZzRWdQM2g2RGJBOFlaNFRtUzRlUklqMW1KQlE?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Oil prices up more than 3% on escalating Middle East attacks",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMnR5NUJEWVU0Z2pBWlpkY3F6dUhySTNSVW9aV0pGY1A1LVZvWnJBZ1NLd2JkZFB0cEZQb2l5LWNiMFpEZ2IxS19kQW41cEc0d0dQUzdvUkplN0JlWGk5dUdaT3NWaG1SWXZoYXVvc0VWVzA2NHE2ZjZBOTBUSlE?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 5,
+      "score": 0.749
+    },
+    {
+      "rank": 4,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "스페이스X, 스타십 추진체·우주선 사상 첫 동시 포획 성공",
+      "short_title": "스타십 동시 포획",
+      "summary": "스페이스X가 16번째 스타십 시험비행에서 1단 슈퍼헤비 부스터에 이어 2단 우주선 상단부까지 발사대 탑에서 성공적으로 회수했습니다. 궤도급 로켓의 상·하단 전체를 완전히 포획해 회수한 것은 인류 우주 개발 역사상 이번이 처음입니다.",
+      "why_it_matters": "우주 발사체의 완전한 재사용이 현실화되면서 인류의 심우주 탐사 비용이 획기적으로 낮아질 전기를 맞았습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "SpaceX successfully catches booster after Starship rocket launch",
+          "link": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+          "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
+          "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html"
+        },
+        {
+          "name": "CBS News",
+          "title": "SpaceX launches Starship to orbit and back in latest test of world's most powerful rocket",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaXpPVy12bnIxMlFGb1l2T2huQzBKM1g3aGFjNWk4LXZxUGpBOGF4YWhoT0ltZ3B1bXJocUVYUzQyRElhdEFpLTVURS1USS1jR1dDV1VobVFrd24wbDJUcVlPcGhDZzFSSUlaUG9tSUxGbE54U09VQ1haSXFtSjhJeU5oTWU5SG8xYUR1OWRVVy1GcnJTLVkxUUpDc1h6RXBwUnBCNTJwcFYtQmQzTUE?oc=5"
+        },
+        {
+          "name": "CNN",
+          "title": "Live updates: SpaceX catches Starship spacecraft safely at launch tower in major step toward ‘holy grail of rocketry’",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSjkySEV2VWszbTJ4cDVBT1FYTXd0WGc5WlcxaDRBLUNydUNvSUd3aDBURGhUZE5VQ0tWRjVfUExZVWJGSU1tQVpWYTdoWksxQk9OT1FQOHN3WHNvVDdiV3NyUTJLM2M1YVJmQ09fa0RuNUFpNWpSZkRHcU44XzBuZW5IMEExT290RGRscE9TdENhYS1BVkh6WUJfdw?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 3,
+      "score": 0.717
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "우크라이나, 자체 개발 탄도미사일 첫 실전 발사… 교량 타격전 격화",
+      "short_title": "우크라 국산 미사일",
+      "summary": "우크라이나가 독자 개발한 신형 탄도미사일로 러시아 목표물을 처음 타격했다고 젤렌스키 대통령이 공식 발표했습니다. 성탄 휴전을 앞두고 러시아가 자포리자를 분단시키기 위해 공습을 퍼붓는 가운데, 우크라이나도 크름반도 연결 교량을 타격하며 치열한 공방을 벌였습니다.",
+      "why_it_matters": "우크라이나의 장거리 정밀 타격 자립도가 높아지면서 종전 협상 국면에서도 전장의 주도권 셈법이 복잡해졌습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "At least six killed in Zaporizhzhia by Russian attacks as Kyiv also hit",
+          "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "name": "CBS News",
+          "title": "Ukraine strikes Russia with domestically produced ballistic missile for the first time, Zelenskyy says",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVxQldtUXZIaFFQX3hINFJTRWxmd3lOa2xtZl9xNXh3UDlDYTVPbDFnOFhjWWF1R2dYellVYVdNdjJodmhVQVdub1d5emhCSG1DcGNfSG53Z1ptdUhjSXhZNWIwTEU5RXdpbzlKLUxtYzE1VEp5TUF0VXlROGM5dzhOaWdMNm9jTFlSRk1LdjZValRuMlhrQTZWUHVYTlRkSlZxcg?oc=5"
+        },
+        {
+          "name": "The Moscow Times",
+          "title": "Ukraine Hits Bridge Between Annexed Crimea and Occupied Ukraine, Official Says",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMFlFbG5md0FxeHMwRVVZX1JCZ0FWMXF5cjJuN0Z0OE8weWRPeEV1SlI3TjFha1ZsSENPWmJzZHRIS0RHR1VCVVNNUkVNbnU2ZW9BQUl0NU9XcWRjaUJmcF8wc1U0TmlrSTFQcTlrejNGLUs4VWlhSFZkeGVuOEdVb3EyRXNqQkZQMmREQmJrODM4dnNfMHljV3dvWFAxMFV1enhQNVJ3OUFvMGdYR0F2NjQ5YUFVV2ZXaHRBQmVzbEpkU1dUMVE?oc=5"
+        },
+        {
+          "name": "The Kyiv Independent",
+          "title": "Russia aims to split Zaporizhzhia into 2 parts, Zelensky says",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYkthUUxOOEQtSjQyZGZxTnFhNjRZbVFhdUwwZVhyQWdNSjVEX2paOTZhZjBva0kwTFRxUG5JV19fc21kNGxiWW1hRF84QkhpT0kzQTR6a1VMd29JNnhQdmtzY1VWRGJablItYzNtRTk2QmZ3NUcyaWI0S2Y0REVLRWVlSFZlZHl2LTNhcno2NV9YRFU?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 3,
+      "score": 0.674
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "글로벌",
+      "title": "유엔 사무총장 선출 무산… 65년 만에 캐서린 폴라드 '대행 체제' 돌입",
+      "short_title": "유엔 사무총장 대행",
+      "summary": "차기 유엔 사무총장 인선을 둘러싸고 영국이 UAE 후보에 반대하는 등 안보리 내 대립이 격화되면서 정식 수장을 확정하지 못했습니다. 이에 따라 안전보장이사회는 가이아나 출신의 캐서린 폴라드를 향후 2개월간 임시 사무총장으로 지명했습니다.",
+      "why_it_matters": "국제사회의 분쟁을 중재해야 할 유엔 수뇌부의 공백은 전 세계 다자외교 기능의 심각한 마비를 방증합니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+          "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+        },
+        {
+          "name": "NYT",
+          "title": "United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms",
+          "link": "https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html"
+        },
+        {
+          "name": "Washington Post",
+          "title": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdllieC1zTDJZQzVMaTFLa3dyUTl1ajMxRHZpd3dkYmRxZUFlMFRjXzNuMERtNHBCU2FUZVF6dHpQVFRyb0JrLWl2bEFTTVlWUm8zTnFRWDV2T2ZYQl9rX2pURlVSbDNHZXZSYTJ4WTltYUxPb2tsekZ4SDFzV2ZNTnJuRVR4ME01cU9MM0s4NGIwUzItcE5lNmktSnJtemg4VXpjeEM4R3NnOVI4SGZYeGhJVkhTSk51R3cw?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 3,
+      "score": 0.503
+    },
+    {
+      "rank": 7,
+      "category": "보건",
+      "region": "동아시아",
+      "title": "중국서 10여 년 만에 메르스 환자 발생… 1명 사망해 비상",
+      "short_title": "중국 메르스 사망",
+      "summary": "중국 서북부 지역에서 중동호흡기증후군(MERS) 확진자 3명이 확인되었으며 이 중 1명이 사망했습니다. 중국 내 메르스 감염 사례는 2015년 이후 처음으로, 보건 당국은 바이러스의 유입 경로와 변이 여부를 긴급 조사하고 있습니다.",
+      "why_it_matters": "치명률이 높은 호흡기 감염병의 재출현은 코로나19 이후 또 다른 글로벌 보건 위기로 확산할 위험을 안고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "What to Know About the Mysterious New MERS Cases in China",
+          "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "MERS cases confirmed in China: Here’s what you need to know",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX056a0dJbERMaC1YbDdST3hEbFJ2VUg0ekViSTVWMHBmR0RFWTl2bDk0RjNHWW1yd1JLTWdKM1NRNnM2RVhHalItbEczbGxyZmQ5TEtoLUQ0WEtWemNxaExqbGNJQzJsVGZtUi1CUU81Smx4djFUcjZ5c3dkMkRVTFZEdmFJdUU2dWlETHVWMXZSTFp1STVtV0s4bThOZDly0gGmAUFVX3lxTE9MSzVzY05MSW00alFvX0JuVUdSaG9JcHBBR01ZdFI1S2xYRThZLVFFVGstdUNQNmUtaFFYcVZwNFVZUEhPOXZ1bHlYenZ3LWVocnlKeGg1SWQ4N3VRUWw3MHJXVE0wMFRFLVEwTi1YZ0RvTHdkMGdodkU2SUF0dklLemJTOW1nTmU1ZDFBb3h2a29HTi14cC0xTXFaSC1fdGZWOFNyQnc?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 2,
+      "score": 0.466
+    },
+    {
+      "rank": 8,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "세르비아 무기공장 폭발 사망 20명… 서방 \"러시아 사보타주 배후\"",
+      "short_title": "세르비아 공장 폭발",
+      "summary": "세르비아 베오그라드 인근 군수공장에서 발생한 의문의 폭발 참사로 사망자가 20명, 부상자가 1,700명 이상으로 늘어났습니다. 서방 정보당국은 유럽 내 군수 시설을 겨냥한 러시아의 계획적 사보타주 공작으로 보고 있으나, 크렘린궁은 이를 근거 없는 주장이라며 부인했습니다.",
+      "why_it_matters": "러시아가 하이브리드전을 통해 유럽 각국의 안보와 인프라를 직접 타격하고 있다는 우려가 커지고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+          "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+          "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Serbian ex-PM arrested for alleged corruption: Could Vucic be next?",
+          "link": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next?traffic_source=rss"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 3,
+      "score": 0.46
+    },
+    {
+      "rank": 9,
+      "category": "사회",
+      "region": "기타",
+      "title": "아르헨티나 법원, '축구 전설' 마라도나 사망 방치 의료진 6명에 유죄",
+      "short_title": "마라도나 의료진 유죄",
+      "summary": "아르헨티나 법원이 2020년 사망한 축구 영웅 디에고 마라도나의 의료진 6명에게 부작위 살인 및 과실치사 혐의로 유죄 판결을 내리고 최대 징역 10년형을 선고했습니다. 재판부는 의료진이 수술 후 회복 과정에서 필요한 최소한의 조치를 방치해 환자를 죽음에 이르게 했다고 판단했습니다.",
+      "why_it_matters": "전 세계적 스포츠 영웅의 석연치 않은 사망 원인이 6년 만에 사법적으로 규명되며 의료 책임의 엄중함이 부각되었습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Six members of Maradona's medical team guilty of contributing to his death",
+          "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+          "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Maradona’s medical team sentenced over football legend’s death",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/maradonas-medical-team-sentenced-over-football-legends-death?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Maradona doctors given prison terms of up to 10 years over his death",
+          "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 3,
+      "score": 0.374
+    },
+    {
+      "rank": 10,
+      "category": "사회",
+      "region": "미국",
+      "title": "美 FTC와 주 정부, '아동 성착취 방치' 로블록스에 소송 제기",
+      "short_title": "美 로블록스 제소",
+      "summary": "미국 연방거래위원회(FTC)와 각 주 정부가 인기 메타버스 게임 플랫폼 로블록스와 최고경영자를 상대로 소송을 냈습니다. 당국은 로블록스가 안전 기능을 허위 광고하며 수익을 위해 아동 대상 성적 착취와 프라이버시 침해 위험을 방치했다고 지적했습니다.",
+      "why_it_matters": "어린이들이 널리 이용하는 글로벌 메타버스 플랫폼의 안전 규제와 기업 책임에 중대한 법적 선례가 될 전망입니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Roblox sued for 'empty promises' over child safety",
+          "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Federal Trade Commission (.gov)",
+          "title": "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPX2MyTEdCSFY2SkJOS1pILTBXVDAyNmxEMTV6TGlyMW9tZGFDYnlfNHdjb2EzZDhES2dfdlVqM2wtcTFGazkxZzcyTkk5OU5ybHgzc3JiMlFwRDZ3YndIWWJkVVlWd194dExOOEhUM2hqVkg4OFlHYWNpSDdmakNQQnJXMjZCVG1vek9BZmtiMHNiOXlhZVl2djJsVmVqalM0UnVtNFZUeVVydmJVWVdTeUtRT2JIWkx2ZjdEU3pNbURDOHE3M1llUTh1OFpjY19KVjJFM3kwV2czLW5Ha1F1NnJBZktQMXczV1dmdQ?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 1,
+      "score": 0.257
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "points": [
+        "반도체 규제: 미 의회의 AI 칩 대중 수출 통제법 가결과 엔비디아 제재 파장",
+        "중동 분쟁: 이란의 호르무즈 유조선 연쇄 타격과 이라크 공습 속 국제 유가 급등",
+        "이스라엘 정국: 아이젠코트 신정부 출범과 네타냐후 지지층의 격렬한 반정부 시위",
+        "우크라이나전: 크림대교 철도망 재타격과 신형 탄도미사일 실전 투입으로 공방 격화"
+      ],
+      "days": 7
+    },
+    "monthly": {
+      "points": [
+        "이스라엘 정국: 네타냐후 실각과 아이젠코트 신정부 출범, 극우 지지층 반발 심화",
+        "기술 패권: 엔비디아의 대중 칩 유출 논란과 미국의 초강경 AI 반도체 규제 입법",
+        "중동 위기: 호르무즈 해협 유조선 연쇄 피격과 후티 반군의 사우디 공습 지속",
+        "우크라이나전: 트럼프 중재 휴전 논의 속 역대 최대 포로 교환과 기반시설 타격전"
+      ],
+      "days": 29
+    }
+  },
+  "date": "2026-12-23"
+}
