@@ -1,0 +1,486 @@
+{
+  "headline_of_day": "성탄 휴전을 앞둔 러시아의 우크라이나 맹폭과 미·중 간 반도체·희토류 충돌 경고 속에 세계 정세의 긴장이 고조되고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "미국의 AI 칩 추가 제재 법안에 중국 희토류 금수 맞불 검토",
+      "short_title": "칩 제재-희토류 맞불",
+      "summary": "미 의회가 중국행 첨단 AI 칩 수출 통제를 대폭 강화하는 초당적 법안을 통과시키자, 트럼프 대통령은 전면적인 무역전쟁을 촉발할 수 있다며 서명 여부를 저울질하고 있습니다. 이에 맞서 중국은 핵심 광물인 희토류의 전면 수출 금지 카드로 보복을 준비 중인 것으로 알려졌습니다. 유럽과 일본 등 미국의 동맹국들도 반도체 장비 규제 파장에 긴장하고 있습니다.",
+      "why_it_matters": "글로벌 테크 공급망의 핵심인 반도체와 희토류가 다시 충돌하면서 글로벌 IT 산업과 한국 기업에도 막대한 불확실성을 안기고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+          "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+        },
+        {
+          "name": "NYT",
+          "title": "U.S. Firms Fear Renewed Restrictions on Rare Earths From China",
+          "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+          "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html"
+        },
+        {
+          "name": "NYT",
+          "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
+          "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html"
+        },
+        {
+          "name": "DW",
+          "title": "Can the US and China preserve their brittle truce in 2027?",
+          "link": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CNBC",
+          "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+          "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+          "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+          "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "AI chip curbs await Trump’s call as China reportedly weighs retaliation",
+          "link": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump reportedly warns AI chip export curbs risk ‘large-scale trade war’",
+          "link": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 7,
+      "score": 0.957
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "우크라이나 성탄 휴전 직전 러시아 공습으로 20여 명 사망",
+      "short_title": "러, 휴전 직전 공습",
+      "summary": "러시아와 우크라이나가 합의한 연휴 휴전 개시를 불과 몇 시간 앞두고 러시아가 키이우와 자포리자 등지에 대규모 미사일과 드론 공격을 감행했습니다. 이 공격으로 우크라이나 전역에서 최소 19~20명이 숨지고 수도 키이우의 전력망이 파괴되어 수천 가구가 정전 피해를 입었습니다. 캐나다 대사관 직원 주거지까지 피격되면서 외교적 파장도 확산하고 있습니다.",
+      "why_it_matters": "일시적 인도주의적 휴전 협의에도 불구하고 전면전 수준의 공습이 지속되면서 양국 간 항구적 평화 정착이 여전히 험난함을 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+          "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
+          "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+        },
+        {
+          "name": "NYT",
+          "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+          "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/russia-refuses-to-compromise-ahead-of-ukraine-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Russian strikes kill at least 7 in Kyiv hours before Christmas ceasefire",
+          "link": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Russian missile attacks on Ukraine kill at least 19 people, hours before Christmas ceasefire",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 5,
+      "score": 0.92
+    },
+    {
+      "rank": 3,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "트럼프·아이젠코트 회담… \"이란 추가 타격 계획 없다\"",
+      "short_title": "트럼프, 對이란 숨고르기",
+      "summary": "도널드 트럼프 미 대통령이 새로 취임한 가디 아이젠코트 이스라엘 총리와 마러라고에서 첫 정상회담을 가졌습니다. 트럼프 대통령은 회담 직후 이란이 군사·경제적으로 큰 타격을 입은 상태라며 당장 추가적인 대이란 군사 공격을 감행할 계획은 없다고 밝혔습니다. 이 발언 이후 국제 유가는 급등세를 멈추고 3% 이상 급락했습니다.",
+      "why_it_matters": "네타냐후 퇴임 이후 이스라엘-미국 관계가 재정립되는 가운데 중동 내 무력 충돌의 단기적 확산 위험이 완화되며 국제 원유 시장이 안도했습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+          "link": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
+          "link": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+          "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+          "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+        },
+        {
+          "name": "NPR",
+          "title": "Former U.S. ambassador to Israel on Gadi Eisenkot's meeting with Trump",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6088894/former-u-s-ambassador-to-israel-on-gadi-eisenkots-meeting-with-trump"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+          "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump says 'no immediate plan' for new military action against Iran",
+          "link": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
+        },
+        {
+          "name": "The Times of Israel",
+          "title": "Mute beside Trump, voluble in Hebrew soon after: Eisenkot’s baffling, costly misjudgment",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQY1BrbUN4cmJhZXFON2RaVmRSWkhwY1VWdERpZFFiMDZGbElkcEk1U1JPZXRqejd5SEZPWllTMGdKcmpqOExtTGZWbXlZRTVBamRVVUdwUTFvYnd0bHVqVnpwdnhXR2NaMmV5WVBiam1nVlRReURsQndfemJ3Y2JTbzZ0TkJqSXRHV2pPQmxvaENndkhWUFdDazlMNnItUFNUazZFaWIzOGNzVUVfNENHVmdMNnNJQdIBuwFBVV95cUxQY0FuVE1FYTlMS2xrMXZQSDJsTV84OW1jNHdlbF9nVkV6RzhuUHBmWF9tWm5BN1ZLWEpBVm5JMG9FWi1TV3dIRnpUdm8tcTNJNHA3dHZWZ0d1cVF0d2Y1ZDFRYkE4YXNUWm9rM05FdXVDT0R4cmtad2xIZ2NQOFJaaEVCaDJLeURSYl92cF9scG5CSE52TEJfVzVBRE5ReFF0aXNGb1ZWXy04b2UwSkRXeHlTbmZsTk1zY0pN?oc=5"
+        },
+        {
+          "name": "Transport Topics",
+          "title": "Oil prices fall after Trump says no near plan to strike Iran",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1uOHlYMTlkWEpwMU5pSEtKaV9rNml4V05PWjZKbXpmMzFRQ2M2d3l0dlVIVWM2V1V6dFJTdnNCOC05Si1FT1kzcmhyUTdURGpuMXA4Y25IaXctWEV5aGM2LWFqSTAzSFF4RmtZQQ?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 5,
+      "score": 0.834
+    },
+    {
+      "rank": 4,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "레바논, 헤즈볼라 무장해제 반대 시위 격화로 베이루트 공항 마비",
+      "short_title": "레바논 공항 마비 시위",
+      "summary": "레바논 친헤즈볼라 시위대가 정부의 헤즈볼라 무장해제 추진에 반발해 수도 베이루트의 주요 도로를 점거하고 공항 진입로를 차단했습니다. 3주 넘게 이어진 시위 과정에서 성탄절 트리가 방화되는 등 종파 간 긴장이 극도로 고조되고 있습니다. 레바논 정부는 내전 재발 우려와 국제사회의 무장해제 요구 사이에서 극심한 딜레마에 빠졌습니다.",
+      "why_it_matters": "헤즈볼라의 거센 반발은 전후 레바논의 국가 정상화 시도를 무력화하고 또 다른 중동 내전으로 비화할 위험을 안고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+          "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "People in Lebanon adapt to protests and road closures",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss"
+        },
+        {
+          "name": "DW",
+          "title": "Hezbollah's protests grow as Lebanon, Israel push disarmament",
+          "link": "https://www.dw.com/en/hezbollah-s-protests-grow-as-lebanon-israel-push-disarmament/a-80277834?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "Washington Post",
+          "title": "Beirut’s Christmas tree goes up in flames during protests",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQy03QVlMcTh2amlkRmRNMk1WN3RTSko1UHY0WlhZUnJHWlFTR0pEdWV1OE85UUcySFNxcm5GdERKWklUNVFiay04dzRHU3pnRW02ZTVJUzg4TDI5cXdGQnJlTC1Gd0xRNUp1bkRjcF9tRncwakc4VTRhTmVvazZYeWM5cGV0Ui1HWDJtQWxOVGwydWZMTmdzczNXQjdQN3FPT1pr?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 5,
+      "score": 0.663
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "스페이스X \"우크라이나 무인기 오용 막으려 스타링크 감속\"",
+      "short_title": "스타링크 의도적 감속",
+      "summary": "스페이스X가 우크라이나군의 스타링크 위성인터넷 속도를 의도적으로 제한했다고 공식 인정했습니다. 사측은 민간 상용 서비스인 스타링크가 군용 드론 작전에 승인 없이 광범위하게 활용되는 것을 적발해 접속 제한 조치를 취했다고 설명했습니다. 이에 대해 우크라이나 정부 및 미 의회와의 갈등이 다시 불붙고 있습니다.",
+      "why_it_matters": "민간 빅테크 기업이 독점적 통신 인프라를 무기 삼아 국가 간 전쟁 작전에 직접 개입하고 통제할 수 있는 위험성이 재차 확인되었습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
+          "link": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
+        },
+        {
+          "name": "NYT",
+          "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
+          "link": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+          "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html"
+        },
+        {
+          "name": "Politico",
+          "title": "SpaceX says it throttled Ukraine’s drone forces",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdm1oX0RfSUNYOHZFZGZvU0QzV1d6bmZfMS14MjV5WDh3RGNJbEhpcDlDRGU5SUpnamxCd0I4QkN4TnAwajFHQ0c1aVRzemYyWEMxUjRuWFdxSHNZQjF1bm4zdXJ3V2ttOEhnclJKMEkyODNuNVFWVWV1eUlCSWNQdS13?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 4,
+      "score": 0.626
+    },
+    {
+      "rank": 6,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "미국 11월 근원 PCE 3.8% 상승… 끈질긴 물가에 금리 압박",
+      "short_title": "美 근원물가 3.8% 급등",
+      "summary": "미 연방준비제도가 가장 선호하는 인플레이션 지표인 11월 개인소비지출(PCE) 가격지수가 전년 동월 대비 3.8% 상승하며 3년 만의 최고 수준으로 가속화했습니다. 견고한 3분기 경제성장률(4.3%)과 맞물려 연준이 2027년 금리 인상에 나설 수 있다는 관측이 제기되었습니다. 지표 발표 후 미 10년물 국채 금리가 다시 5%를 돌파했습니다.",
+      "why_it_matters": "고물가 장기화에 따른 미국의 긴축 기조 재점화 우려는 전 세계 금융 시장과 환율, 글로벌 차입 비용에 직접적인 충격을 줍니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Price Increases Kept Pressure on U.S. Consumers in November",
+          "link": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+          "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+        },
+        {
+          "name": "MarketWatch",
+          "title": "Stock Market Today: Dow up 250 points, S&P 500 and Nasdaq gain as tech bounces and investors digest inflation data: live updates",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU3lDREhnQjZwN3BqNnVhZmZ5SDV3UEFNalQtV0lUSTlCMW5hSVZzSjUtdURIcUdsaFlrdW1uMHFTSWFWUU1Va0NUSVExZ0JSbzdLYzcxTEpmcUFtZmhqeFFuSkpLREpqcy00SmxIaXdGWUllemFrRi1xTGNxdVVVYnVKeXBEekxkNmpuUlE3OVdrVjJacktFVmhvZENRemI1RlVoQ2tpX0toYnpEUl9QRGZ3dHJqeE9kZnd3YlZncw?oc=5"
+        },
+        {
+          "name": "Kitco",
+          "title": "Gold falls below $3,580, silver sheds nearly 2% as U.S. Q3 GDP holds at 4.3% – Kitco AM Report",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONGVhQW5yYjhmdUZ0cE14SVM5MWt2ZUFOQ2R5VGVJSW9uQzNySzR3SjBZbE81ZHFGMzVScjRiZ2JFX1dIa2JCeDBTMktMMzFOamVZa0NJczdDajVBTklDT1JxQ1hzc3pza3V0NDZ1YTJ1WU5rZlRGS1owSzdWTk1WdzFyMGxaZlE5WXgxUXdIb1g3NmFELTFUUGF5T2pid01xVVlBWmhDMkFKRkxUenBKdk53LW9YampD?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Stock Market Today: Nasdaq Slips After Hot Inflation Reading as Trump Casts Uncertainty Over Chip Bill",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSENkZ3J2TXNkSndMbWg0UmdoZVJ6Ym14WlBOOUdaOGxrNXZUckNSMXJjVUt1WmEzbnhNVlFpOUZuQXl4SS1TbTdLNllRemszWnZVVTY2V2M5SlA2azJ3RktGb1JXQ3V4R3czUHRqMXNPVnBHazE3Y3R3MDF1OGcyZ3YyRTFLMkE?oc=5"
+        },
+        {
+          "name": "Fox Business",
+          "title": "US economy grew at a 4.3% pace in third quarter",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE04TENOaHd2STRyRV9YdkpvYm1CMEE0RkJ4bm53RzhQUU1MdDk0eWw0dkhEc05MZW5mNGpSQ3NwRHRjWk1wX0RrYUZzS2FEUkNOQTVNcURMZXdOSGRRN3RlQ3JYeFVyekRRSUpxRtIBckFVX3lxTFAzLTdlLWFETWVaV3BxQU83cmV3RDBva1BnSzllak5hMnlYMF9jVGh0aF9fT3FpeHMwVk5FSUlaNlM4OVY0UERWU3FDYjlfdHJsQWR4MzBOWUZIckZGR2R2akZfdF9xa1BHbnVhdk0yRkNCZw?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRENWVVFxQzlLX2hWUlVKemxOYVFLcmczWEtTdXJxbVV1R04xNXVycnc3TzI5djRTbG5PMS1FSHBuUl82RlRFSzg3RDdSWHRQZktpSlAxNGlGRkxNNUNTTGdxNUI1WGJEbEE1RzhTQWYwOWNpdDhEMF8teU9jWUROTGdPSWhnYzBxYU5iSTB5UEdPcmhWVFphRw?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 3,
+      "score": 0.589
+    },
+    {
+      "rank": 7,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "UAE 왕실, 민주당 의회 장악 앞두고 트럼프 가상자산 전격 철수",
+      "short_title": "UAE, 트럼프 코인 철수",
+      "summary": "아랍에미리트(UAE) 왕실의 핵심 실세인 셰이크 타흐눈 측이 트럼프 일가가 주도하는 가상자산 벤처 '월드 리버티 파이낸셜'의 지분 49%를 전격 처분했습니다. 이번 조치는 미 중간선거 이후 민주당이 의회 다수당을 탈환하며 트럼프 행정부의 이해충돌과 대외 유착에 대한 고강도 조사를 예고한 직후 단행되었습니다.",
+      "why_it_matters": "외국 정부와 트럼프 일가 간의 복잡한 금융 거래가 미 의회의 본격적인 감찰을 앞두고 급격히 정리되면서 미 정치권에 거센 파장을 일으키고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
+          "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+          "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "UAE investors donate stake in Trump-backed crypto venture as Democratic oversight looms",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeUQ1SzZQMW52MGNwQ2ZRbWR2S3lLSXhKZWNiVHFSYjhMNWF2SXBQVlU5ZXNxUGNLSGJiaVE4NkE5SXFhUHFralJUbV9GcVNDQlRxT09MRTBoRDNIN20taFowZ3otQlNUVzIwTDhqVi1KQTFPUzZ3LUZQVUVhbnRrQlB0RlBLTFRiRXhBV0lIZlpBa08tVHY4VUxuQWh6Ql9fTDhLNXcxbFVxYk1yTjdLSGZhVG1MNWV3?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "UAE investors are pulling stake in Trump family-linked crypto firm",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLTBEakxYa0lBbE14S2dHeU5iY0ZOVnp6aFEwYWhMa0Y5S3AtY2MyLWFXdXl3aWVyeFpkdzJYdDJyUGttSkdzYXZpYTFOY0ZZZU1nTzR3Nnp1Q050MXRrQWc2NVF4ZV9fb2pia2lhR2hZa2dvRmxibjJoUEM1Y3pnWHR3?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 4,
+      "score": 0.54
+    },
+    {
+      "rank": 8,
+      "category": "정치/외교",
+      "region": "동아시아",
+      "title": "홍콩 지미 라이 옥중 입원… 미·영 등 국제사회 석방 촉구",
+      "short_title": "지미 라이 옥중 입원",
+      "summary": "홍콩 국가보안법 위반 혐의로 20년형을 선고받고 복역 중인 전 빈과일보 사주 지미 라이(79)가 건강 악화로 병원에 입원했습니다. 영국 정부와 인권 단체들은 영국 국적을 보유한 라이의 즉각적인 석방을 중국 당국에 재차 강력히 촉구했습니다. 가족들은 수년간의 독방 수감으로 그의 생명이 위독할 수 있다고 경고하고 있습니다.",
+      "why_it_matters": "홍콩 민주주의의 상징적 인물인 지미 라이의 건강 악화는 서방과 중국 간 인권 및 외교적 대립을 다시 격화시키는 뇌관이 되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+          "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
+          "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital"
+        },
+        {
+          "name": "NYT",
+          "title": "UK Calls for Release of Jimmy Lai, the Hong Kong Pro-Democracy Media Tycoon",
+          "link": "https://www.nytimes.com/2026/12/23/world/asia/jimmy-lai-hong-kong.html"
+        },
+        {
+          "name": "FT",
+          "title": "Hong Kong’s Jimmy Lai hospitalised",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZzJQQUJrNVM1WWs0czRlTG1GZFpKS2lTQmZBWGNKS0lLWXFOZGlBZVdrZkg1d0tTZEpiZXh1VDlUUDVpOE1oTGVUVFRGSXVOTk42aks2dEN4aGdfaTlYRUVQbXFtVi0xSzZwTnhFc1pNQ3BwdWR6VXpkSkQtZlRYNXhBOWI?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 4,
+      "score": 0.497
+    },
+    {
+      "rank": 9,
+      "category": "기술/과학",
+      "region": "미국",
+      "title": "스페이스X 스타십, 발사체 상·하단 동시 회수 사상 최초 성공",
+      "short_title": "스타십 동시 회수 성공",
+      "summary": "스페이스X가 대형 우주선 스타십의 16번째 시험 비행에서 궤도 로켓 역사상 처음으로 상단 우주선과 하단 슈퍼헤비 부스터를 모두 공중 포획해 회수하는 데 성공했습니다. 지상 발사탑의 기계 팔로 상하단을 모두 온전히 회수하면서 완전 재사용 우주선 상용화에 성큼 다가섰습니다. 미 항공우주국(NASA)의 아르테미스 달 착륙 프로그램에도 탄력이 붙을 전망입니다.",
+      "why_it_matters": "우주 발사 비용을 획기적으로 낮추는 완전 재사용 발사체 구현이 현실화되면서 글로벌 우주 탐사와 위성 산업의 패러다임이 전환되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Space",
+          "title": "What's next for Starship? SpaceX's giant rocket is headed to the historic Space Coast in Florida for next launch",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZG9kQWVIUW9xRkdLMnJqQWlQbEVsUlNuTHdJY3oyM0tRV0d4MWY5c1VsRWZSTUZrQnVndm5XUDRrbWFNSGZiOTRWbHUtMlh4QUFqWjM5YmUzMTFHY2RWcnJhRkV0VU9LQ1BuWWVIZzh6S2VsQzVzYkJOYll0UTBCQmZwdWwtR1hVVXNlQnNFQkdodXdPTVROQlVzTEVab3daZHpmOGtJdUFDRWxxUklISXBKeXJhVTh1RVQzVG1Yem9pSERZUmwtMkJ2R0tyWmRf?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 1,
+      "score": 0.471
+    },
+    {
+      "rank": 10,
+      "category": "기후/환경",
+      "region": "중남미",
+      "title": "기록적 엘니뇨로 페루 산사태 참사 및 볼리비아 광부 고립",
+      "short_title": "엘니뇨發 남미 재난",
+      "summary": "사상 최고 강도의 엘니뇨 현상으로 남미 곳곳에 기록적 폭우가 쏟아지며 대형 참사가 이어지고 있습니다. 페루에서는 일주일 새 두 번째 대형 산사태가 발생해 고속도로를 덮치면서 최소 수십 명이 숨지고 100여 명이 다쳤습니다. 볼리비아에서는 금광이 침수돼 광부 수십 명이 지하에 갇혔고, 파라과이는 국가 기후 재난 사태를 선포했습니다.",
+      "why_it_matters": "기후변화로 심화된 엘니뇨가 남미 취약 계층의 생명과 인프라를 강타하며 글로벌 기후 위기의 비대칭적 피해를 여실히 드러냈습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Dozens killed in second deadly mudslide in Peru in a week",
+          "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+          "link": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Dozens dead in second landslide to hit Peru in a week",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
+        },
+        {
+          "name": "New York Post",
+          "title": "At least 23 dead, dozens injured after landslide buries cars, buses on Peru highway",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHNwRWRaVGlCel8xRVlzSUVQNkplZy13RzdlSFM4NlVoOVZFOHQ3UGJlc29xU3dnRFNYSHQ4RjVqQm5PcjB5WVVDaEZyUTFuaEZyVkFGc18yVVlqSWNFbWZ4OUF0OVJVWkZUWXh2R1Bnc0NNRUFJSU11X3RoN08xZzdOYWlrRWhqdmw3ZjlZS1NvNkpHX2ZHNHFlNWZPdktibFpKRmZ3?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "El Niño drought deepens in Pacific islands, prompting Australia, NZ to send aid",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYXBPYUR1bW5OQ1BkQlV5dUNXRUg2VzJkTzMxWmVSdTBXSmpRTFo1a19FRHJUVVA1MVlFenN3dm9YWVA0YjBPd3RtOEdZakx4OE8zaVJmSEtvTUwySFpQdERUSk5Odm5Ya0dVTnZObXY2b0tGLVF3Yy00OVJKa1VweVhzRTZlVkJxbmZJblRrOXNHaENNOWlrSTlVeDNFLWx1anZsVkx6OFJiQmZBbkljRGNBRV9oMXl0TVRtTEd4YWdSQ0ZIeFE?oc=5"
+        }
+      ],
+      "llm_rank": 11,
+      "outlets": 4,
+      "score": 0.411
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "points": [
+        "중동: 이란의 유조선 연쇄 공격과 호르무즈 해협 위기로 유가 급등",
+        "우크라이나: 성탄 휴전 합의 직전 러시아의 대규모 공습으로 피해 속출",
+        "미국: 엔비디아 대중국 칩 밀수 스캔들 속 대폭 강화된 AI 칩 수출 통제 법안 통과",
+        "우주: 스페이스X, 스타십 상·하단 로켓 공중 회수 사상 최초 성공"
+      ],
+      "days": 7
+    },
+    "monthly": {
+      "points": [
+        "중동: 예멘 후티 반군과 이란의 공세로 사우디 주요 시설 피격 및 긴장 고조",
+        "유럽: 독일 극우 AfD의 사상 첫 주정부 집권과 우파 정당의 약진",
+        "우크라이나: 대규모 포로 교환 및 임시 휴전 합의에도 공방 지속",
+        "경제: 미 연준의 금리 인상과 엔비디아 대중국 반도체 규제 논란으로 시장 요동"
+      ],
+      "days": 30
+    }
+  },
+  "date": "2026-12-24"
+}
