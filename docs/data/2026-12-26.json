@@ -1,0 +1,396 @@
+{
+  "headline_of_day": "크리스마스 휴전 직후 격화된 우크라이나 전황과 미·중 반도체 갈등 속에 세계 지도자들의 AI 경고가 잇따랐습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "경제/금융",
+      "region": "글로벌",
+      "title": "미국 대중 반도체 수출 규제 서명 예고에 중국 공급망 혼란 경고",
+      "short_title": "미중 반도체 갈등",
+      "summary": "도널드 트럼프 미국 대통령이 중국의 첨단 컴퓨팅 칩 접근을 제한하는 법안에 서명하겠다고 밝혔습니다. 중국 정부는 이 조치가 글로벌 산업 및 공급망에 대혼란을 초래할 것이라며 강하게 반발했고, 중화권 증시는 투자 심리 위축으로 하락세를 보였습니다.",
+      "why_it_matters": "글로벌 반도체 공급망의 재편과 미·중 무역 갈등 격화는 한국의 주력 수출 산업인 반도체 업계와 거시경제 전반에 직접적인 영향을 미칩니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "China warns of global economic chaos over US chip law",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Supply chain ‘chaos’: China warns US against signing export bill",
+          "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        },
+        {
+          "name": "CNBC",
+          "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+          "link": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
+        },
+        {
+          "name": "Axios",
+          "title": "China warns of \"chaos\" if Trump signs chip exports bill",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CM2VfZmJUbWxETl9LY0Z5TlI1UDlxX3RjYlltR0pPb09RMmNETV9EcFliZTJWZ016ZFNJLS1UM0cwbWtQMFZzVFc5YzBUREMybjhLdVVIdGp3M1BqRExPVVdOelVxYmVYRWtN?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 5,
+      "score": 0.92
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "핀란드 영공 침범한 러시아 순항미사일 격추 의혹에 나토 방어 강화",
+      "short_title": "러 미사일 핀란드 영공 침범",
+      "summary": "핀란드가 자국 영공에서 격추한 비행체가 러시아 순항미사일일 가능성이 높다고 발표하며 러시아 대사를 초치했습니다. 알렉산데르 스투브 핀란드 대통령은 의도적 공격은 아닌 것으로 보인다고 밝혔으나, 나토는 동부 전선의 방공 태세를 지속해서 강화하겠다고 선언했습니다.",
+      "why_it_matters": "나토 신규 회원국인 핀란드 영공으로의 전쟁 여파 확산은 나토와 러시아 간 직접적 충돌 위험을 높여 유럽 안보 지형을 더욱 불안하게 만듭니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        },
+        {
+          "name": "NYT",
+          "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Finland says it likely shot down an armed Russian cruise missile",
+          "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+          "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html"
+        },
+        {
+          "name": "Reuters",
+          "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 5,
+      "score": 0.877
+    },
+    {
+      "rank": 3,
+      "category": "사회",
+      "region": "글로벌",
+      "title": "교황과 영국 국왕, 크리스마스 메시지서 전쟁 비판 및 AI 위험 경고",
+      "short_title": "교황·국왕 성탄 메시지",
+      "summary": "교황 레오 14세와 영국 찰스 3세 국왕은 성탄절 메시지를 통해 우크라이나, 가자지구, 수단 등 분쟁지 아동들의 고통을 위로하고 전쟁 종식을 호소했습니다. 두 지도자는 동시에 인공지능(AI)의 급속한 발전이 인간의 존엄성과 온기를 가리지 않도록 경각심을 가져야 한다고 일제히 경고했습니다.",
+      "why_it_matters": "국제사회의 최고 영적·상징적 지도자들이 전 세계적인 무력 충돌 종식과 기술 만능주의에 대한 윤리적 통제를 한목소리로 강조했습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message",
+          "link": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
+        },
+        {
+          "name": "The Guardian",
+          "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        },
+        {
+          "name": "NYT",
+          "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "King Charles warns of technology’s potential for harm in Christmas message",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+        },
+        {
+          "name": "CBS News",
+          "title": "Pope Leo, in Christmas Day message, urges world to \"wake up\" for human dignity amid wars, rise in AI",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5LTUNIMWhHYzMzWlRkcjlsRFJwWENYMkxMbGdrT3hWVS0yZUpfQkZnYUM3bm82QVU2aDBUVG03REJUd2hKdmFRUmoxRWQ1ZEVMSXRJVDJ6dHVtS2I0TFFSTEI1OExtZ0k2UlJtOFpEWjRUSzJvLXY4?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "King Charles, in Christmas speech, says technology must not eclipse humanity or compassion",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEZMVjlnWU5QakY4TFd1eXVQWUZrRjdUSmdaLU9EV2VMc2dJeWE4ZEFJZU01X1RKdXJtaEtwTnluUWhmU0tVTFk0YU8wQ3pBdDlvVHp1Y28xZ0VfQ19Wb0JXc0daZ2dvYVpIRDJzT3piUlBnTm9FQU9tcTk3YVdOZ3ZMQmhIcTRzMHZCVDB6YXo3YlNk?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 6,
+      "score": 0.786
+    },
+    {
+      "rank": 4,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러·우 크리스마스 휴전 종료 직후 키이우에 대규모 미사일 공습",
+      "short_title": "우크라 휴전 종료 공습",
+      "summary": "연휴를 맞아 잠시 합의됐던 크리스마스 휴전이 종료되자마자 러시아가 우크라이나 수도 키이우를 미사일로 폭격했습니다. 양측은 휴전 기간 상호 위반을 주장하며 대립했고, 모스크바가 휴전 연장 요구를 거부하면서 전면 공방이 다시 시작됐습니다.",
+      "why_it_matters": "단기 휴전이 평화 협상으로 이어지지 못하고 적대 행위가 즉각 재개됨에 따라 장기전 피로와 민간인 피해가 계속 누적되고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+          "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russia and Ukraine ceasefire ends with accusations of breaches but no major strikes",
+          "link": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 4,
+      "score": 0.754
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "예멘 후티 거점 유류 항구 공습과 호르무즈 해협 긴장 고조",
+      "short_title": "홍해·호르무즈 긴장",
+      "summary": "예멘의 후티 반군이 장악한 라스이사 연료 항구가 공습을 받아 사상자가 발생하고 피란민이 급증했습니다. 한편 호르무즈 해협 인근에서는 유조선 화재와 기뢰 위협이 이어졌으며, 이란은 군사 행동이 재개될 경우 걸프 지역의 미국 연계 AI 기반시설까지 타격하겠다고 위협했습니다.",
+      "why_it_matters": "홍해와 호르무즈 해협이라는 양대 해상 원유 수송로의 위험성이 동시 고조되며 국제 유가와 글로벌 해운 물류망을 불안하게 만들고 있습니다.",
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "How is Iran exporting oil despite the US naval blockade?",
+          "link": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Air strike hits Yemen fuel port as Houthis claim gains in Taiz",
+          "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+        },
+        {
+          "name": "AP",
+          "title": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 2,
+      "score": 0.509
+    },
+    {
+      "rank": 6,
+      "category": "정치/외교",
+      "region": "동아시아",
+      "title": "일본, 주일미군 주둔비 50% 대폭 인상 수용 및 국방예산 사상 최대",
+      "short_title": "일본 주일미군 분담금 증액",
+      "summary": "일본 정부가 트럼프 행정부의 강한 압박 속에서 향후 5년간 주일미군 주둔비 분담금을 50% 증액하기로 전격 합의했습니다. 동시에 일본은 잠수함 수직발사대(VLS) 도입과 드론 전력 강화를 포함한 828억 달러 규모의 역대 최대 방위 예산안을 승인했습니다.",
+      "why_it_matters": "미국의 동맹국 방위비 분담금 인상 압박이 현실화하면서 향후 주한미군 방위비 분담 협상에도 중대한 파급효과를 미칠 전망입니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Japan Will Pay 50 Percent More for U.S. Troop Presence",
+          "link": "https://www.nytimes.com/2026/12/25/world/asia/japan-us-american-military-troops.html"
+        },
+        {
+          "name": "Naval News",
+          "title": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWDRuVnpSakdDMXhKdjBjWG9aLXREUm14TlpjLS1FWm5xQ0p3MHVDdlFaOUVFcEkwcnpBOThMYmdOYU1FNkF6MlRfcURiakkxNlRFc3Y2R2RUX21vNmt5WGxWdFFRZHh2SDd0alN3WGNxdEZfOEp3TmJNcTVFZDdpem1YQlZWMDZhdTFXS1FLMk1MenIzTHZNQg?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 1,
+      "score": 0.471
+    },
+    {
+      "rank": 7,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "세르비아 폭발 참사 원인 공방… 러시아 배후설에 트럼프 의문 제기",
+      "short_title": "세르비아 폭발 배후 공방",
+      "summary": "세르비아 화약 공장에서 치명적인 폭발이 발생한 가운데 배후로 러시아의 공작 가능성이 제기되어 유럽 내 긴장이 커지고 있습니다. 하지만 세르비아 대선 유력 후보는 조사를 더 지켜봐야 한다는 입장을 취했고, 트럼프 미국 대통령도 러시아 소행설에 의문을 나타내며 진실 공방이 벌어지고 있습니다.",
+      "why_it_matters": "발칸반도와 유럽 내 주요 인프라를 둘러싼 사보타주 위협과 그에 따른 지정학적 분열이 심화되고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/serbia-blasts-russia-armenia-moldova.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+          "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQVhycnFWWVoxR0VyUzBRYmM3cVJSZFFTcnhHSWFQQk16bUMzZ2R5eTlrcklhckNKVUV2ZHBpUVdYUlJkVXU3MFE2cU1HLUhqRlhYajRHeUVvYXdSclBQazJFbXZXRGxBdkx3Y20yNXJpOGFIMUhsTUZzemJneVhvZVpEdU1CN1hYX1FoYnQ2YUJscERqbmJfX3lWSWJTdlE?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 3,
+      "score": 0.46
+    },
+    {
+      "rank": 8,
+      "category": "기후/환경",
+      "region": "미국",
+      "title": "미국 전역 강타한 크리스마스 겨울 폭풍… 수십만 가구 정전·항공 대란",
+      "short_title": "미국 성탄절 겨울 폭풍",
+      "summary": "강력한 겨울 폭풍이 미국 동북부와 중부를 강타하며 크리스마스 연휴 동안 23만 가구 이상이 정전 피해를 입었습니다. 강풍과 폭설, 침수로 인해 전국적으로 2,700편 이상의 항공편이 지연되고 수백 편이 취소되어 대규모 귀경길 대란이 빚어졌습니다.",
+      "why_it_matters": "이상 기후로 인한 극한 동계 기상 현상이 연말 주요 물류 및 교통 인프라를 마비시키며 막대한 경제적 손실을 낳고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Potent US Christmas storm knocks out power and disrupts travel",
+          "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
+        },
+        {
+          "name": "DW",
+          "title": "Storms spark US holiday travel chaos",
+          "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf"
+        },
+        {
+          "name": "CBS News",
+          "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBSQ2t5N040cG80cTFwYUcyT3VpZ01iWllsaDlRZWJxSGxRNm9YYnI4UHBKWlpzS3A1Z1ZVcGZWTnBiQXB0TXhLTWZuZ1NBOWVPeHYyYmdSWFJQcnZfcTJHUmlGQWNXZzNpV2JFMkpab3NPWW02TW03LUpLM0FIZw?oc=5"
+        },
+        {
+          "name": "WMTW",
+          "title": "Track live: Tens of thousands lose power as Christmas storm batters Maine",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkNWdE1NTkVWNlpsUk5LelBvNlQyeWhRZVpGSFRNc2xZaHo1MVRtT21rQnpLVkc0M1BSR2Q5UExKV3lieEFidVBZbEpsZm5iYmd6NUZpa1ItMUJBY1YxR1o0anV0WDZOMy0xcHVzLWg3dWlmSWF6V2FfQ2N4al9aZWUtMkkxSXowa0dsRE15RE5BeXM1ZmZOdERR?oc=5"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 4,
+      "score": 0.454
+    },
+    {
+      "rank": 9,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "미국의 대쿠바 군사 행동 위협에 카리브해 국가들 긴장 고조",
+      "short_title": "미·쿠바 군사 긴장",
+      "summary": "도널드 트럼프 행정부의 잇따른 경제 제재와 군사 행동 위협으로 미국과 쿠바 간의 긴장이 최고조에 달했습니다. 이에 따라 인근 카리브해 국가인 트리니다드토바고가 쿠바 주재 외교관을 철수시키는 등 무력 개입 현실화에 대한 불안이 급격히 확산되고 있습니다.",
+      "why_it_matters": "미국의 군사적 압박이 가시화되면서 중남미·카리브해 지역의 지정학적 불안정이 새로운 국면으로 진입하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why talk of US military action against Cuba is growing",
+          "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 2,
+      "score": 0.423
+    },
+    {
+      "rank": 10,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "푸틴 러시아 대통령, 2027년 28만 6천 명 신규 징집령 서명",
+      "short_title": "러시아 대규모 징집령",
+      "summary": "블라디미르 푸틴 러시아 대통령이 2027년 28만 6천 명의 병력을 새로 징집하는 대규모 군 동원령에 서명했습니다. 이는 지난 10년 사이 두 번째로 큰 규모로, 우크라이나 전장에서 발생한 대규모 손실을 메우고 장기전을 이어가겠다는 의도로 풀이됩니다.",
+      "why_it_matters": "러시아가 군사력 증강을 지속하면서 평화 협상 기대감과는 달리 전쟁이 2027년에도 장기화할 것임을 예고합니다.",
+      "sources": [
+        {
+          "name": "The Moscow Times",
+          "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcGhNa01QZ0NlTlNtQ3dYU1dVam5UOVlpNm15Y0lLb1UxS19tdlBSSmRMWTVUT1JQRmNBSW5hczFUSnJFZm5jMUNxWldwd0wyU3o0WFMxR080TVdaTWlKcDNOSWR3QUFQbmhUbWJTTGt4LUo0R1JHbFZKQUlNUklNNU1idjJJeWpMZHZGSTNrdlZzeGlhRVJtN2VTbm9ra2txT1Q0TUVKQmQweWs?oc=5"
+        },
+        {
+          "name": "Defense Express",
+          "title": "1766 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOENfNzFaMDhMdThZWGZWUkxCUHVpTmxocFFCcTRJZ0ZqNndaMWwwdzNidE53VFp4clBGb2NweXFRLUJRX2VDOGJxdjQ0dm1DMVZidHZPWDFzUmpjamd4R1BLcnBFVEhvYjMyM2hNLXFMZmZ2V3NHNHMxQzdKT01rRzdVY3VHSGVTY0xxWFNZRERKNTVOZ2NaclJDVi1QSWZzSmZtTDl3?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 0,
+      "score": 0.257
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "points": [
+        "미·중 갈등: 미국의 AI 반도체 수출 통제 법안 서명 예고와 중국의 맞대응",
+        "중동 안보: 호르무즈 해협 유조선 연쇄 피격과 이란발 지정학적 긴장 고조",
+        "우크라이나전: 크리스마스 휴전 종료 직후 대규모 미사일 공습 재개",
+        "우주·기술: 스페이스X, 스타십 상하단 동시 공중 포획 사상 최초 성공"
+      ],
+      "days": 7
+    },
+    "monthly": {
+      "points": [
+        "미·중 갈등: 미국 트럼프 행정부의 광범위한 관세 및 대중국 반도체 규제 단행",
+        "중동 정세: 이스라엘 네타냐후 총리 실각 및 아이젠코트 신임 총리 정부 출범",
+        "우크라이나전: 러·우 개전 이후 최대 규모 포로 교환 및 겨울철 에너지망 공방",
+        "글로벌 경제: 미 연준의 금리 인상 단행 및 엔비디아 젠슨 황 청문회 후폭풍"
+      ],
+      "days": 30
+    }
+  },
+  "date": "2026-12-26"
+}
