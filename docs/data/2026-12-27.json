@@ -1,0 +1,426 @@
+{
+  "headline_of_day": "성탄 휴전 직후 우크라이나를 향한 러시아의 맹폭과 중동 전역의 무력 충돌로 연말 지구촌 안보 위기가 극도로 고조되고 있습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러시아, 성탄 휴전 끝나자 키이우 맹폭… 우크라 추가 공습 경고",
+      "short_title": "러, 휴전 직후 키이우 맹폭",
+      "summary": "미국 트럼프 행정부의 중재로 성사된 48시간 성탄절 휴전이 끝나자마자 러시아가 우크라이나 수도 키이우에 미사일 공격을 퍼부어 사상자가 발생하고 단수·정전 피해가 잇따랐습니다. 젤렌스키 대통령은 러시아가 북한산 미사일을 동원하고 있으며 연말을 앞두고 추가 대규모 공습을 준비 중이라고 경고했습니다.",
+      "why_it_matters": "성탄절 임시 휴전마저 무색하게 만든 대규모 공습은 향후 종전 협상의 험로와 유럽 내 겨울철 인도적 재앙의 심화를 예고합니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+          "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+          "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+        },
+        {
+          "name": "NYT",
+          "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+          "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+          "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+        },
+        {
+          "name": "CNBC",
+          "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+          "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html"
+        },
+        {
+          "name": "AP",
+          "title": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Russia Resumes Ukraine Attacks After Two-Day Christmas Truce",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVldKaXhQV2Q2QjRxbFd1T3l5RU5wRlAtSTZJSFVrSmJKRzFXbEFrbzNZYVUzVnJCN1Nhb3luMktyRFROMWgtV1dyRDVIamFVTklqWFAtQlJFVHRRb0lZZmFpRktQU0RuSmNGRm52LTFMRjAzTDVBU2dsY1NCc0lnWEVYZTh3cHJZYURqRU8wOW1naXc1YUpiWE1YeDBPR2trNm9rb3lwcGlnR09SRWlGNUpVS3o?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaDE2MGVlMEZLNENxdTZBbWdMNDZtajIzWmVBdXJHZzVrNnhoVUYxZDR6cmhRcHM3aEsxZ0ZLZzc1Yy1seFVMRktHem9za1FPRmlBMGp6LW9tOGpUNHdFaUVMV0V2cWJHTEJQeC1adjk4TTNXai1sN1JYTU9CWnVNZHo4c1VXT2J1NWlLVWtYX2lyUFJyYm1EcmZSTDV3TTNN?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 8,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이스라엘, 베이루트 인근 헤즈볼라 군 참모총장 표적 공습",
+      "short_title": "이스라엘, 헤즈볼라 표적 타격",
+      "summary": "이스라엘군이 레바논 수도 베이루트 인근의 헤즈볼라 최고 군사령관 빌랄 아부 이사를 표적 공습하며 6월 휴전 이후 가장 심각한 공습을 가했습니다. 이에 반발한 헤즈볼라 지지자들은 베이루트 공항 도로를 차단해 모든 항공편 운항이 중단되는 등 레바논 정정이 다시 극도로 악화하고 있습니다.",
+      "why_it_matters": "이스라엘 신임 총리 취임 이후 단행된 이번 지휘부 참수 작전은 가까스로 유지되던 레바논 휴전을 전면 무너뜨릴 위험이 큽니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+          "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Israel hits ‘military target’ near Beirut in worst breach of June ceasefire",
+          "link": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+        },
+        {
+          "name": "NYT",
+          "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
+          "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Hezbollah supporters block Beirut airport road as protests resume",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Israeli military says it struck Hezbollah's chief of staff",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 5,
+      "score": 0.877
+    },
+    {
+      "rank": 3,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러 순항미사일·드론 핀란드·폴란드 영공 침범… 나토 방위 강화",
+      "short_title": "러, 나토 영공 침범 파문",
+      "summary": "핀란드가 격추한 비행체가 러시아 순항미사일일 가능성이 높다고 밝힌 데 이어 추가 영공 침범을 조사 중이며, 폴란드 영토에서도 러시아 드론이 추락했습니다. 나토(NATO)는 이번 사태를 심각하게 받아들이며 동부 전선의 방공망과 방어 태세를 지속해서 강화하겠다고 발표했습니다.",
+      "why_it_matters": "러시아의 군사 도발이 나토 회원국의 국경을 직접적으로 침범하면서 나토와 러시아 간의 정면 충돌 위험을 고조시키고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Nato to bolster defences after suspected Russian missile shot down over Finland",
+          "link": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Finland Says Missile It Shot Down Dec. 23 Was Likely Russian",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlk5M0NOcS0xRDFrM3lMclR2OTBsYnNZenNrOHF4SXJZeGFoS0xScmNUelR1U2JLdV9jcE5CYUE2bzhaWjdyV1JIVnA1V2Z2b0x4Z0JBaUFSNmVpX04yZlpET21qTHpLNDZxTVhnZlk1aEFfX0tZTUh1dFRKa3FDQXdSc0hITmZoeHQtT0VydXJkOFdFNHBYN3Rrbml4MFBuY3M0emQwTHdha2tiSmtlODVnUl8?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Poland says Russian drone crashed on its territory",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 5,
+      "score": 0.791
+    },
+    {
+      "rank": 4,
+      "category": "정치/외교",
+      "region": "미국",
+      "title": "미 해군 군함 쿠바 근해 배치… 트럼프 군사 공격 우려 증폭",
+      "short_title": "미 군함 쿠바 근해 배치",
+      "summary": "트럼프 행정부가 쿠바에 대한 경제 제재와 군사적 위협 수위를 높이는 가운데 미 해군 군함이 쿠바 인근 해상에서 포착되었습니다. 도미니카 공화국이 미 당국의 지원을 받아 쿠바행 유류 선박을 압류하는 등 압박이 거세지자 미 의회에서는 라틴아메리카 내 군사 개입을 경고하는 목소리가 커지고 있습니다.",
+      "why_it_matters": "미국의 대쿠바 강경 압박이 카리브해 전반의 안보 지형과 대외 관계에 중대한 파장을 일으키고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+          "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+          "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 3,
+      "score": 0.674
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "예멘 후티 반군, 사우디 리야드 공습… 요격 파편에 2명 사망",
+      "short_title": "후티, 사우디 수도 타격",
+      "summary": "예멘의 친이란 후티 반군이 사우디아라비아 수도 리야드를 겨냥해 미사일 공격을 감행했으며, 요격된 미사일 파편으로 여성 2명이 숨졌습니다. 이는 지난 10월 리야드 공항 피격 이후 첫 사망 사례이며, 후티 반군은 예멘 내 타이즈의 피란민 학교에도 드론 공격을 가해 민간인 수십 명의 사상자를 냈습니다.",
+      "why_it_matters": "사우디 본토를 겨냥한 장거리 타격 재개는 홍해와 중동 전역의 안보 및 에너지 수송로에 심각한 불안을 가중시킵니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+          "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+        },
+        {
+          "name": "NYT",
+          "title": "Two Killed in Houthi Attack on Saudi Capital, Authorities Say",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/houthi-attack-deaths-saudi-arabia.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+          "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2EzWk4xZlU4Z2dmTEl0TU45cXpzZHhpUWt6Vm9abVJmOEd2TVpsbzZiX0xQWTdNUXMyVkVHODZfVkxDS0FRUHowTkUwakNZeTNiUFFlUno3N2R4cmJRMmo4YnpFZWt4eC1tTHJ5eUpSZ3ZCbVdteUNIX1BoY2UzQVVNVm9wSnJoMHBNZE9CNEhLc2NMNjlZOVIxcUlVV2cwSFlF?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 4,
+      "score": 0.54
+    },
+    {
+      "rank": 6,
+      "category": "기술/과학",
+      "region": "글로벌",
+      "title": "트럼프 대중 AI 반도체 수출통제 서명 예고에 중국 맞불 경고",
+      "short_title": "미중 AI 반도체 규제 충돌",
+      "summary": "트럼프 미국 대통령이 의회를 통과한 대중국 AI 칩 수출 통제 강화 법안에 서명하겠다고 밝히자 중국 정부는 세계 시장의 혼란과 상응하는 보복 조치를 경고했습니다. 한편 미국 내에서는 슈퍼마이크로 등 주요 서버 기업이 중국 구매자에게 통제 칩을 우회 판매한 정황에 대한 수사도 확대되고 있습니다.",
+      "why_it_matters": "반도체 공급망 통제 강화는 글로벌 테크 기업들의 실적뿐 아니라 한국 반도체 산업의 대중 수출 전략에도 직격탄이 될 수 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+          "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Can the US block China’s access to AI chips?",
+          "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss"
+        },
+        {
+          "name": "Gizmodo",
+          "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 2,
+      "score": 0.509
+    },
+    {
+      "rank": 7,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이라크 친이란 민병대 미 대사관 위협… 이라크군 비상 배치",
+      "short_title": "이라크 내 미 대사관 위협",
+      "summary": "이라크 내 친이란 무장단체 카타이브 헤즈볼라가 바그다드 주재 미국 대사관과 총리 연계 은행 인근 주민들에게 대피령을 내리며 공격을 경고했습니다. 이라크 정부가 민병대 무장 해제를 추진하는 과정에서 발생한 이번 위협에 대응해 이라크 보안군은 최고 수준의 경계 태세를 발령하고 병력을 전면 배치했습니다.",
+      "why_it_matters": "이라크 내 미군 및 외교 시설이 표적이 되면서 미국과 이란 간의 대리전 위험이 다시 임계점에 도달하고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+          "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss"
+        },
+        {
+          "name": "The Hill",
+          "title": "Iraq deploys security forces after Iran-backed militia threatens to target US embassy in Baghdad",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZVlnbW8tQTE3SjFuTXh3akRsSkZ4eFFDcXhBZnNRcURKMGd2ODdPeWZVd20xRWZRQldqWmg0V3MtMk5HT19sMHlHQ0drYWdVbWgyamoyNDFudno0UVEyR3FYLTlaYlloVEFFS2I2aW4yNjFzVU0ydDIzSjZvWHB5TGJ6UXpOclVtX0lsdEJ2RdIBlAFBVV95cUxPX0Y0Z21SVHh6Yms5cjBJMmd0Y1FhYjdXX2pJV1dja0ZxelNoWGRsWC1rMVNfV05kanJDS1VEQjlKSXFKRUVQZG5TbjFpb3JNVVVlX0tXVjMtQWcwcEhxMVAxMWF2c0V3YUR2UVVLTUdRMDFDVkZpenJ6MWJUbU13UnBsWVhING9Tc0VIZW5pbXF6bjNK?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 2,
+      "score": 0.466
+    },
+    {
+      "rank": 8,
+      "category": "정치/외교",
+      "region": "중동",
+      "title": "이스라엘 텔아비브 대규모 충돌, 네타냐후 지지층 내각 반대 폭력 시위",
+      "short_title": "이스라엘 내각 반대 시위",
+      "summary": "가디 아이젠코트 신임 총리가 이끄는 새 정부에 반대하는 네타냐후 전 총리 지지자 수천 명이 텔아비브 고속도로를 점거하고 경찰과 격렬히 충돌했습니다. 극우 성향 시위대는 바리케이드를 부수고 반아랍 구호를 외쳤으며, 진압 경찰은 섬광수류탄을 동원해 강제 해산에 나섰습니다.",
+      "why_it_matters": "전임 총리의 선동 속에 심화한 이스라엘의 극심한 내부 정치 분열은 안보 위기 속에서 국가적 마비를 심화시키고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
+          "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
+          "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html"
+        },
+        {
+          "name": "NYT",
+          "title": "What to Know About the Anti-Government Protests in Israel",
+          "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 3,
+      "score": 0.417
+    },
+    {
+      "rank": 9,
+      "category": "기후/환경",
+      "region": "기타",
+      "title": "엘니뇨발 기록적 폭우로 페루·에콰도르 산사태 참사… 대규모 사망",
+      "short_title": "남미 엘니뇨 폭우 산사태",
+      "summary": "강력한 엘니뇨 현상으로 인한 집중호우로 에콰도르 북부에서 산사태가 발생해 최소 17명이 목숨을 잃고 구조 작업이 진행 중입니다. 인접국 페루에서도 토사 붕괴로 인한 누적 사망자가 70명을 넘어서는 등 남미 대륙 전역이 극단적 기상이변으로 극심한 타격을 입고 있습니다.",
+      "why_it_matters": "기후변화와 결합한 엘니뇨의 파괴력이 남미 주요 취약 지역의 인프라와 민간인 생존을 직접 위협하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Rescuers search for survivors after deadly Ecuador landslides",
+          "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+          "link": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "link": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Ecuador landslides triggered by heavy rains kill 17",
+          "link": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html"
+        },
+        {
+          "name": "Euronews.com",
+          "title": "Ecuador floods and landslides linked to El Niño leave at least 17 dead",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdlB6dElVYXRTa2VRNFB6RFVUd25LZUNja3dXZGdKWHZSVU1oNzNtaXl3bFItUEg1UE01a2drS0NiUERSZm1MQWFBVUh3NXR2NzRQVmt1M0JTc0ExR3JxRGM5Nl9oSFRmeWlkdWdFQW4tbTZWcElPRWlIb1lwa2hoMmhrb3lEM1NLUWp0aDlyTjBoNGc2Y3BvV2tlUDFINDFicWc0aGFzZEtQQQ?oc=5"
+        }
+      ],
+      "llm_rank": 12,
+      "outlets": 4,
+      "score": 0.369
+    },
+    {
+      "rank": 10,
+      "category": "사회",
+      "region": "기타",
+      "title": "나이지리아, 성탄 구호품 배급소 연이틀 대규모 압사 참사",
+      "short_title": "나이지리아 배급소 압사",
+      "summary": "나이지리아 남부 칼라바르에서 성탄 선물과 식량을 받으려던 인파가 몰려 최소 19명이 사망한 데 이어, 다음 날 바우치주에서도 두 번째 압사 사고가 발생해 20명 이상이 목숨을 잃었습니다. 현지 주민들은 살인적인 생활고와 경제적 고통 속에서 무료 식량을 구하려다 비극을 맞았습니다.",
+      "why_it_matters": "심각한 경제난과 인플레이션 속에서 기본적 생존을 위협받는 개발도상국 서민층의 처절한 현실을 극명하게 드러냅니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+          "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu"
+        },
+        {
+          "name": "NYT",
+          "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+          "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+        },
+        {
+          "name": "CBS News",
+          "title": "20 women killed in second Nigeria stampede during Christmas food distribution",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUhrUGRaS0tZX19oQ3JuMUdpamNLNEwyWXoyWENRaWYwYjdnUWFabXBvejJFeks0LVNRR0RtT1J5eHBFa0lTUXhONG13QXFtM3E2R0haRVlzU0Mtc214X3c3cTV1RDFyeGtGc2VfVGNNdXVBQ21vX0pwLW45c2x3R3dGbkdRYTJlaDNJaEM5cXIwNF9RckozYkV3?oc=5"
+        }
+      ],
+      "llm_rank": 14,
+      "outlets": 5,
+      "score": 0.363
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "points": [
+        "미·중 반도체 갈등: 美 AI 칩 추가 제재 법안에 中 보복 경고",
+        "우크라 전쟁: 성탄 임시 휴전 종료 직후 러시아의 키이우 맹폭 재개",
+        "중동 정세: 이스라엘의 헤즈볼라 공습과 네타냐후 지지층 반정부 시위",
+        "미·쿠바 대립: 트럼프의 군사 개입 시사와 군함 배치로 긴장 고조"
+      ],
+      "days": 7
+    },
+    "monthly": {
+      "points": [
+        "이스라엘 정권 교체: 네타냐후 실각 및 아이젠코트 연립정부 공식 출범",
+        "AI 반도체 패권전: 엔비디아 대중 밀수 의혹 속 美 수출 통제 대폭 강화",
+        "우크라이나 전황: 러 대규모 공습 지속 속 연말 대규모 포로 교환 성사",
+        "글로벌 경제 긴축: 美 연준의 깜짝 기준금리 인상과 트럼프의 인하 압박"
+      ],
+      "days": 30
+    }
+  },
+  "date": "2026-12-27"
+}
