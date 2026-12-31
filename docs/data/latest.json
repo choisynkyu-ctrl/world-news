@@ -1,108 +1,127 @@
 {
-  "headline_of_day": "미국의 쿠바 공습에 따른 국제적 파장과 AI 핵심 유출·지정학 갈등이 연말 지구촌을 뒤흔들고 있습니다.",
+  "headline_of_day": "미국의 쿠바 공습 파장이 전 세계로 번지는 가운데, 우크라이나 임시 휴전과 미 연준의 매파적 긴축 신호가 겹치며 연말 국제 정세가 요동치고 있습니다.",
   "stories": [
     {
       "rank": 1,
-      "category": "분쟁/안보",
+      "category": "정치/외교",
       "region": "미국",
-      "title": "미국의 쿠바 공습에 유엔·동맹국 반발, 미 의회는 제동 착수",
-      "short_title": "미 쿠바 공습 파장",
-      "summary": "미국이 하바나 해군 시설을 정밀 타격한 뒤 유엔 안보리 긴급회의에서 중국, 러시아는 물론 유럽 동맹국들로부터 국제법 위반이라는 거센 비판을 받았습니다. 트럼프 행정부는 미국 본토를 겨냥한 군사적 위협 대응이라고 주장했으나, 민주당은 군사력 사용을 제한하는 결의안 표결을 예고했습니다.",
-      "why_it_matters": "미국의 일방적 대쿠바 군사행동이 미주 대륙 안보 균형을 흔들고 동맹 관계 및 의회 권력 지형에 중대한 시험대를 제공하고 있습니다.",
+      "title": "미국의 쿠바 공습 이후 군사적 긴장 고조와 국제사회 반발",
+      "short_title": "미국 쿠바 공습 파장",
+      "summary": "미군의 아바나 조선소 공격 이후 디아스카넬 쿠바 대통령은 미국에 결코 굴복하지 않겠다고 선언했습니다. 트럼프 미국 대통령은 중남미 정상들을 모아 '미주 방패' 구상을 강조한 반면, 유엔 안보리와 각국 정상들은 공습을 규탄했으며 북한은 장거리 미사일 추가 배치를 공언했습니다.",
+      "why_it_matters": "미국의 서반구 군사 개입이 새로운 안보 질서 재편을 촉발하며 중남미를 넘어 글로벌 신냉전 대립을 격화시키고 있습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Cuba backlash puts distance between US and European allies",
-          "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-          "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "title": "US isolated as UN security council members condemn attack on Cuba",
-          "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+          "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’ – as it happened",
+          "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
         },
         {
           "name": "The Guardian",
-          "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-          "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike"
-        },
-        {
-          "name": "The Guardian",
-          "title": "US and Cuba trade verbal blows in tense UN security council meeting – as it happened",
-          "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting"
+          "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
+          "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
         },
         {
           "name": "NYT",
-          "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
-          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump"
+          "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles",
+          "link": "https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html"
         },
         {
           "name": "NYT",
-          "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-          "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+          "title": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
+          "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council"
+        },
+        {
+          "name": "NYT",
+          "title": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
+          "link": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html"
         },
         {
           "name": "NPR",
-          "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-          "link": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
-        },
-        {
-          "name": "Axios",
-          "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMkhIM25URE5zelZMX2gyX1A0N1VRVUhSTVVDaDFCZkI3RXBlQWgybjhWTFJidmFKZzZDRkpfczVJRU9RVEpPOFdZY3VQcEFmWmgwWkhtTFBZcVJxSW93S21EZGUySngxNjY1c2NldEpRall4bWQzOHZEVFZPcnFiZlhBYy1LOXdHamc?oc=5"
-        },
-        {
-          "name": "The Hill",
-          "title": "House to vote next week on Cuba war powers resolution limiting Trump",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWlhUWFpa2JsVjdmYnNEc2dudkxXb1BMbU9EV2d6TGRwY0FUOTE1YTlaOGMwYjBJV19uUEotQ3V1ODd0Mmh3anVMSDRCNWNyYTQ3cUYzelBtVWQxY1pHY3ZvOWZEc2Ffb3A5dGczSDlVdU9pYUluNVZWY3N5R1lkWldiTFc4aHI4MGk2NkhKQnhNRm15Q0HSAZsBQVVfeXFMTWY2ZHJHWXBaazZEOU9NeDFsM3NLYnhzODg1SVh1cnh0akRZQzBGbzliOTktUXRLNXhLaElVTlg0aDZ1eUotMkxHUTFMQWsyYnBfTy1zTHJXY3RWNUZCbW94amxIS1dIQmVyY0NnckVqVXJEWkE3Y1ZDb3Fvd0VrRVpZSVd6a2lxZklPX3ZBT2RiN01YRHU2S1BYSzg?oc=5"
-        },
-        {
-          "name": "NYT",
-          "title": "Cuba Live Updates: U.N. Condemns Trump Administration Over Strikes on Havana",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5rUG9ybGhLcGFOS2JQc01NWl9PancyOFRHdjFiMzVBdl9mNHh1WWoyOExHNENMeFFlQktGams0LW41VUVLRVpzS3d1Wm5mX2Rpa2prUlU4NTBrSkRnLUl3aUhaWU16bndvN2tuVTlwZjJURDA4RHc?oc=5"
+          "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+          "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
         }
       ],
       "llm_rank": 1,
-      "outlets": 5,
-      "score": 0.92
+      "outlets": 4,
+      "score": 0.84
     },
     {
       "rank": 2,
-      "category": "정치/외교",
+      "category": "분쟁/안보",
       "region": "유럽",
-      "title": "푸틴, 핀란드 영공 침범 미사일에 이례적 공식 사과",
-      "short_title": "푸틴 미사일 침범 사과",
-      "summary": "블라디미르 푸틴 러시아 대통령이 자국 미사일이 핀란드 영공을 침범한 사고에 대해 기기 오작동에 의한 우발적 사고였다며 핀란드 측에 직접 사과했습니다. 알렉산데르 스투브 핀란드 대통령은 나토 회원국 지도자를 향해 푸틴이 사과를 전한 것은 극히 이례적인 일이라고 밝혔습니다.",
-      "why_it_matters": "나토 가입국 핀란드와 러시아 간의 우발적 군사 충돌 위기가 일단 진화되었으나 북유럽 국경의 군사적 긴장은 여전합니다.",
+      "title": "우크라이나·러시아, 대규모 공습 직후 연말연시 48시간 휴전",
+      "short_title": "우크라·러 새해 휴전",
+      "summary": "우크라이나와 러시아 간의 48시간 새해 임시 휴전이 1월 1일 저녁까지 발효되었습니다. 그러나 휴전 직전 러시아가 우크라이나 전역에 대규모 미사일과 드론 공격을 퍼부어 주요 도시의 전력망이 마비되었고, 대규모 포로 교환도 함께 진행되었습니다.",
+      "why_it_matters": "일시적 휴전에도 불구하고 에너지 인프라를 겨냥한 공습이 이어져 평화 협상으로 나아가는 길이 여전히 위태롭습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-          "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         },
         {
           "name": "The Guardian",
-          "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
-          "link": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+          "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
+          "link": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
         },
         {
           "name": "NYT",
-          "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-          "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html"
+          "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+          "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html"
         },
         {
-          "name": "NPR",
-          "title": "Putin admits Russian missile crossed into Finland in an ‘unintentional’ incident",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5JN1JqdkZxalV5LV9DdDRPNkJ2cFhtSVZ6WWstbW1qVVM1SjZrM0xxT3J5T21IY0sxMl90WHJDeU0xSFE5a3NfMXFLLXpNVno3eXdvZ0swa244YVBXeW1PN2ItVDM2dDF4dlB0WURMdkpkLWc?oc=5"
+          "name": "NBC News",
+          "title": "Massive prisoner swap begins as Russia batters Ukraine ahead of holiday truce",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaklHcnhjWFp5aXZBZkMzOC1ac3k1SS00RzZfT09vcTRQVm05cmdNdkk2ci1TUDBiMjcwTW9uR01DX2VHUGV3Qk9uRzZSYnRzSkZXN3lvN0Q4c0tMNnBjVWhocGVsOENIQTVRQVp0ZGF1TGtNcUpYVnN6VllyWjdveFMtSXZIQWcyb2JkdDZRenhlR09kMUZkWV91RTRBMGQ3YVJzMDJxWE96WlBuTVZmWGxrZzdfMFJSNi13?oc=5"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 4,
+      "score": 0.797
+    },
+    {
+      "rank": 3,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "미 연준 의사록 \"물가 진압 정체\"… 추가 금리 인상 시사",
+      "short_title": "연준 추가 인상 시사",
+      "summary": "미국 연방준비제도(Fed)의 12월 연방공개시장위원회(FOMC) 의사록에 따르면 인플레이션을 목표치인 2%로 낮추는 진척이 정체된 것으로 나타났습니다. 일부 위원들은 물가 안정을 위해 0.5%포인트 인상까지 지지하며 추가 금리 인상 가능성을 열어두었습니다.",
+      "why_it_matters": "고금리 기조의 장기화 및 추가 인상 가능성으로 글로벌 금융시장의 변동성과 긴축 부담이 커지고 있습니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
+          "link": "https://www.nytimes.com/2026/12/30/business/economy/inflation-fed-rates.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+          "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+        },
+        {
+          "name": "Investor's Business Daily",
+          "title": "Stock Market Today: Dow Extends Losing Streak Following Fed Minutes; Cybersecurity Stocks Surge",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1hKdU5SNktQVENwVjhfeExEZFZpRVFEeUJNTU1aa2tkRDcySThPTlFNLWZZS29USVczMlVOa2VLc1M1UDdobkZmRVJEc0h4VmluYlpDZlAxbUxIUTRyRGV4dERPa2EzcWxScmtPSHlaTG1LUnZCa3pHeDUtMU8zQVA5X1g0VV9qc2J0UzEtS3dmWjlGZ1FUbDNRUThRRU9jLTFJaFdXTEFDUmN6TmNxanJn?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wRFlpMDN5Q0ZJX250ODVUa3hIV0ZMTzNPMU1neGFVMXJrNG5WWVZ2ejBIN2I0cXBmbmpRTjhtc2JNQ18xNmxDbXkyRlk3VGRLbDk4MW0wdlVQcG9zazhCbFNTeUp1RFJPckZYcWE5NW1FSm52a2Zr0gF8QVVfeXFMTVpIREVQYXhDYlBYeU52dEZER2x2c0VvYjU4SkZnUDhUYVhrWVZmaHJDYUU4cmF6UWd4dVRSR0U5VHhNNmhLZXVuN0N0RkZydHpqb0xsSDJpa1MwMjF3UnkzenRmLWt3T01USlpIUkdIQTJieEJjMTlvcmdoVg?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Asian Stock Set to Drop After Hawkish Fed Minutes: Markets Wrap",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5"
         }
       ],
       "llm_rank": 3,
@@ -110,13 +129,13 @@
       "score": 0.754
     },
     {
-      "rank": 3,
+      "rank": 4,
       "category": "기술/과학",
-      "region": "미국",
-      "title": "구글, 해킹 공격으로 첨단 제미나이 AI 핵심 코드 도난",
-      "short_title": "구글 AI 코드 유출",
-      "summary": "구글 시스템이 침해당해 테스트 환경에서 인기 AI 모델인 '제미나이' 2종의 소스 코드가 도난당했습니다. 공격자는 직원 인증 정보를 이용해 침투한 것으로 확인됐으며 연말 사이버 공격 급증세와 맞물려 FBI 등이 조사에 나섰습니다.",
-      "why_it_matters": "최고 수준의 생성형 AI 모델 기밀 코드가 외부로 유출되면서 글로벌 AI 기술 보안과 기업 인프라 방어에 비상이 걸렸습니다.",
+      "region": "글로벌",
+      "title": "구글 최첨단 AI '제미나이' 핵심 소스코드 해킹 도난",
+      "short_title": "구글 AI 코드 도난",
+      "summary": "구글이 테스트 환경에서 해커에게 인기 AI 모델인 '제미나이'의 최첨단 소스코드를 탈취당했다고 공시했습니다. 공격자는 직원 인증 정보를 이용해 침투했으며, 미국 당국과 보안 업체들이 사건 조사에 나섰습니다.",
+      "why_it_matters": "핵심 생성형 AI 모델의 원천 기술 유출이 글로벌 사이버 보안과 기술 패권에 중대한 위협으로 떠올랐습니다.",
       "sources": [
         {
           "name": "BBC",
@@ -125,187 +144,134 @@
         },
         {
           "name": "CNBC",
+          "title": "Google says the Gemini hack was material. It hasn’t said why",
+          "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html"
+        },
+        {
+          "name": "CNBC",
           "title": "Google says attacker stole code of Gemini AI models in cyber breach",
           "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
         },
         {
-          "name": "Bloomberg",
-          "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
-        },
-        {
-          "name": "Bloomberg",
-          "title": "Google System Breached by Hacker Who Stole AI Model Code",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5"
-        }
-      ],
-      "llm_rank": 2,
-      "outlets": 3,
-      "score": 0.717
-    },
-    {
-      "rank": 4,
-      "category": "분쟁/안보",
-      "region": "유럽",
-      "title": "우크라이나·러시아 연말 포로 1,400명 교환 속 공습 경계감",
-      "short_title": "우-러 대규모 포로교환",
-      "summary": "러시아와 우크라이나가 12월 30일과 31일에 걸쳐 1,400명 규모의 대규모 전쟁 포로 교환을 진행하기로 합의했습니다. 다만 볼로디미르 젤렌스키 우크라이나 대통령은 러시아가 신년을 앞두고 약 70발의 미사일 공습을 준비 중이라고 경고하며 주민들에게 대비를 촉구했습니다.",
-      "why_it_matters": "대규모 포로 교환으로 인도적 진전이 이뤄지는 한편, 연말 대규모 인프라 타격 가능성으로 전선의 긴장이 팽팽히 유지되고 있습니다.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-          "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
-        },
-        {
-          "name": "Washington Post",
-          "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOX0ZRWk92eGRkUWxHYm03LTJhV05mUnhxcHdvdnFrbi1RY0ViTFRZYnN3X3N6VEd3dW1TSU9YQk1GVFlxLTJOOUJ6OVZGajFwOHdLNmo3N2t6MjFscGYtTVR0Q3piMDJHWXBHVzdjVENsZkc4Y0liLVVVd0ZGYmdOcmpmZkRQMzZXZHhGVzM0Wk02cURQbGJEOW1mTVJDeFVtTGZJbGNGcU9zd2pmZDEtV0VzN0htNGJ2VWFkSw?oc=5"
-        },
-        {
-          "name": "The Kyiv Independent",
-          "title": "Terror in Zaporizhzhia: As battlefield gains stall, Russia turns to destroying a city the size of Detroit",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWHRhcDNiOFl0NmYyOFZwNXNZMFExemtfT2hiejg4UWZ2TTAxYjBEQmVtSlhVNVhiTHk5WW1kZ2ZqLUpNWGFvay0wMGhVY0VfbUZVT05ONGZaVnY5cHh2YnRiRXUxQVlSOVY0eHN5dVhpdnBOSVo4MlJuV2ktTldGM2FtaWNqZ0VTMWdRUFlXUHN5NWttN3ZwdW9hUnpJNmRBNXQzM29oVjh2N2ZCVjNn?oc=5"
+          "name": "NPR",
+          "title": "Hacker steals Google's powerful AI code, feds search for attacker",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLTVxdzFQYmphdllaUHB6b2xDWDU0MTN6a29CUzZZTWhvZm1kaU4tZkpxTkJ2bE9CcncxNkJ6emluT1RUZl85YXhJb0xCdkhHaEp4UjZQb0VqSUsyWDdERC15eFZqcHpqRXNnNmNDaVMweXktRHhXWnZDUFJTRnpQd0JSRzEwSXM1aGFIWV93R0h1dmlUcG9rZWRaSnBScUw0UWY0dFFSTjFXdlFx?oc=5"
         }
       ],
       "llm_rank": 4,
-      "outlets": 2,
-      "score": 0.551
+      "outlets": 3,
+      "score": 0.631
     },
     {
       "rank": 5,
-      "category": "정치/외교",
-      "region": "동아시아",
-      "title": "몽골, 11세 소년 영적 지도자 즉위식 거행에 중국 반발",
-      "short_title": "몽골 불교지도자 즉위",
-      "summary": "달라이 라마가 몽골 티베트 불교의 최고 지도자 린포체로 공인한 11세 소년의 공식 즉위식이 몽골에서 거행되었습니다. 티베트 불교 후계자 승계권을 통제하려는 중국 당국은 몽골 정부가 달라이 라마에 대한 자국의 입장을 수용해야 한다며 즉각 비판했습니다.",
-      "why_it_matters": "달라이 라마 사후의 승계 경쟁을 둘러싼 중국과 주변 불교 국가 간의 종교·정치적 갈등이 조기에 본격화되고 있습니다.",
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "예멘 후티 반군, 사우디 정유소와 항구 등 4곳 연쇄 공격",
+      "short_title": "후티 사우디 시설 타격",
+      "summary": "예멘 후티 반군이 사우디아라비아의 항구 2곳과 공항, 발전소 등 총 4개 주요 시설을 공격했다고 발표했습니다. 홍해 연안 정유소 인근에서 유조선이 피격된 직후 발생한 공격으로 사우디 수도 리야드에서는 요격 파편에 의한 사망자가 보고되었습니다.",
+      "why_it_matters": "홍해와 호르무즈 해협을 아우르는 원유 수송로의 안보 불안이 다시금 국제 유가와 에너지 시장을 위협하고 있습니다.",
       "sources": [
         {
-          "name": "BBC",
-          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "title": "Yemen’s Houthis claim attacks on Saudi ports, airport and power station",
+          "link": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station"
         },
         {
-          "name": "NPR",
-          "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-          "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
+          "name": "Fox News",
+          "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGtoN0FqdXdfaFRCRnQ0ZGxIcWgwTFRkZXoyR09mX0gzTl8xU19QaFZRMVZObElidHhFTXhPUkRsMGszS2lXeUVhWUpaZ1d2aFlsUFpIamljUEpJM0ViSklWUGhGVjV0dzB3OWhicnBrU3NzU21aMG81WTZfdW5MNFBTb1RjeVBmRE92anY4ZEU5U2d0NHVfLVlHVEt2UXBBQVJzM3BlOGJ0UUxHazlmLUln0gG3AUFVX3lxTE9lU214RjJtWWdnZ3YtMDFBM1JtOFRzcEFNa3dDOTEtWWpZN1ZkMDc0ZjhHdHZrcGZhZ2t5WVNWMDBwblVjYW1fR2FFUzFBX1gwVl83RTlXZ3NUUnVUd3RCTk9lMFZxaERzVmZlVDhUSXF3NlV6MldHUExrdHhqb2h0b0xQUDEzX0xPNlAxNTh1N201ZHdxaUtlNkpEcjFhV0dSM19DUXNpMTJqOXJ1RDIyMHRZWlNROA?oc=5"
         },
         {
-          "name": "PBS",
-          "title": "Mongolia enthrones an 11-year-old boy as the country's spiritual leader, drawing China's criticism",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS3hNa1JpRmlpcWNKQy1aUTh4TXpGUVBHeFJlbTdJalRZTEVjeFZfR01ySE5PcnI3bmRZNnRLT1dNOWN6TFBTa2hLQVowcDBYc01CZWdRamZvbzdOdTV6N2NIZlZybzgtUEJHMkY1b08yTUZnYTAzX3o3NG1NUzU2QzVlVTlNbzJ0LXNvaFpWendaZ0pYVzNKRVRKNTctZXdpdGdEUldTS3k2TnhLMFZ5Rmx3TFBHODBBbktRbHJmUDZaZDVqNG5OUENR?oc=5"
+          "name": "Reuters",
+          "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5"
         }
       ],
-      "llm_rank": 8,
-      "outlets": 3,
-      "score": 0.46
+      "llm_rank": 5,
+      "outlets": 2,
+      "score": 0.509
     },
     {
       "rank": 6,
       "category": "분쟁/안보",
       "region": "중동",
-      "title": "가자지구 사망자 7만 5천 명 돌파… 공습 지속",
-      "short_title": "가자 사망자 7만5천명",
-      "summary": "2023년 전쟁 발발 이후 가자지구 내 팔레스타인 사망자 수가 7만 5,000명을 넘어선 것으로 집계되었습니다. 이스라엘의 정권 교체 이후에도 공습과 포격이 이어져 12월 중순 이후에만 수십 명의 희생자가 추가로 발생했습니다.",
-      "why_it_matters": "장기화된 전쟁으로 인한 가자지구의 인도적 재앙이 한계치에 다다랐음을 보여줍니다.",
+      "title": "가자지구 누적 사망자 7만 5천 명 돌파… 레바논 공습도 확대",
+      "short_title": "가자 사망 7.5만 돌파",
+      "summary": "2023년 분쟁 발발 이후 가자지구의 누적 팔레스타인인 사망자 수가 7만 5천 명을 넘어섰습니다. 동시에 이스라엘군은 헤즈볼라의 무기 수송을 차단한다는 명분으로 레바논 북부 트리폴리 지역까지 공습 범위를 확대했습니다.",
+      "why_it_matters": "새로운 이스라엘 내각 출범 이후에도 유혈 사태가 멈추지 않고 주변국으로 전선이 넓어지며 인도적 위기가 심화되고 있습니다.",
       "sources": [
         {
           "name": "The Guardian",
           "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
           "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
-        }
-      ],
-      "llm_rank": 5,
-      "outlets": 1,
-      "score": 0.429
-    },
-    {
-      "rank": 7,
-      "category": "분쟁/안보",
-      "region": "중동",
-      "title": "트럼프 호르무즈 통제 선언에 이란 경고, 한국 해군도 주시",
-      "short_title": "호르무즈 해협 대치",
-      "summary": "트럼프 미국 대통령이 호르무즈 해협을 완전 통제하고 있다고 밝힌 가운데, 이란은 협상에 대한 미국의 진정성에 의문을 제기하며 맞섰습니다. 이란은 또한 선박 호송을 위해 작전 해역을 오만 남부까지 확대한 한국 국회의 결정에 대해서도 경고의 목소리를 냈습니다.",
-      "why_it_matters": "글로벌 원유 수송 요충지인 호르무즈 해협의 긴장이 높아지며 한국 등 원유 수입국의 해상 물류 안보에 직접적인 영향을 미치고 있습니다.",
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-          "link": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
         },
         {
-          "name": "CNBC",
-          "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-          "link": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+          "name": "Al Jazeera",
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+          "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
+        },
+        {
+          "name": "Reuters",
+          "title": "Israeli military says it struck weapons shipment in Lebanon intended for Hezbollah",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVy1JWWhOeGJIdk82by12RmlrWTd6NXZrS084Z1FsWjJPOVlVSi1MMExRWFdKTkc4M1NzY3hMZmNsbm5NeTNVNnJLVTlIcjJFc1FtVW9BNUs5ekFBTTFuTGZTV2w0VGMwaGUzclZjTFFWbHZWZ0Q0QThMTloxVVVEY3hHdVhKdGdJTzgxT2xkWDViQ3kwbWdvT1JacU0wd3JjSFV3SzlpOEFpVTBYOE1pQXowcklVdzc3M2k2cWJqdm04MU01dENMQw?oc=5"
         }
       ],
       "llm_rank": 7,
-      "outlets": 2,
-      "score": 0.423
+      "outlets": 3,
+      "score": 0.503
     },
     {
-      "rank": 8,
-      "category": "정치/외교",
-      "region": "동아시아",
-      "title": "방글라 하시나 전 총리 귀국 좌절… 인도-방글라 외교 마찰",
-      "short_title": "하시나 전 총리 귀국 좌절",
-      "summary": "인도로 망명했던 셰이크 하시나 전 방글라데시 총리가 자진 귀국을 시도했으나 입국이 거부되었습니다. 사형 선고 위기 속에서도 귀국을 공언한 하시나 전 총리로 인해 방글라데시 내 시위가 격화되고 있으며, 이를 수용한 인도와 방글라데시 과도 정부 간 외교 관계가 급격히 경색되고 있습니다.",
-      "why_it_matters": "남아시아 주요국 방글라데시의 정치 혼란이 인도와의 역내 지정학적 갈등으로 번지고 있습니다.",
+      "rank": 7,
+      "category": "사회",
+      "region": "미국",
+      "title": "스냅, 청소년 SNS 중독 및 안전 소송서 최대 5억 달러 합의",
+      "short_title": "스냅 아동 안전 5억불 합의",
+      "summary": "스냅챗 운영사 스냅이 청소년 이용자 중독 및 안전 문제와 관련해 미국 38개 주 검찰총장 연합과 최대 5억 달러 규모의 합의를 체결했습니다. 이에 따라 스냅은 10대 청소년을 대상으로 일일 이용 시간제한 등 보호 기능을 도입하기로 약속했습니다.",
+      "why_it_matters": "빅테크 기업의 소셜미디어 유해성에 대한 법적 책임 추궁과 이용 규제 조치가 세계적 표준으로 자리 잡고 있습니다.",
       "sources": [
         {
           "name": "BBC",
-          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-          "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NYT",
+          "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+          "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html"
         },
         {
           "name": "Al Jazeera",
-          "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
-          "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
+          "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
+          "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
         },
         {
-          "name": "DW",
-          "title": "What did Hasina achieve by trying to enter Bangladesh?",
-          "link": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "DW",
-          "title": "Hasina's failed return poses a dilemma for India",
-          "link": "https://www.dw.com/en/hasina-s-failed-return-poses-a-dilemma-for-india/a-80312937?maca=en-rss-en-world-4025-rdf"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmtfQWpHMFYzd0FEZk1SWS1BNC1mYjJtelB0dkxrOVNkeldQZi1uVWxJbGdIajJ3R0VPU0tNUmlKSFVPSldwb0x6WFpIVmFJZ1lITVdMaGFsUHJIaDE1bGFBOUhYREM4TDJsMDN2ak42S2NBR1o4eWppQlFOT2RvODdtZHRKc2M3VjlFbEZ3ek9PcjktSHhhc0IyU0tuZjNuaU9WRDI4XzhUTU9xYjBLbUNuazdhYV82UHfSAb8BQVVfeXFMTmp6NHdrYWxMdmFvRUxlR29VZWtJZGpfN2dSUVJHYWhNeEJCSkJhVEQ4Uy0xbnRoY1JNNm9leDNiZUI1dUQ3Z0t4Y0J1bGI0aE5saFc2djFGMUJOWkZVcnpuOHU0VHlsRWZOSmJTRjN0M0tiN29Vc295d3Bqc1paLTI4NG9GRkNicHl0dUVEV29RV3drTFdQMWZ6a2JaZmVwZWEyeHd2aGpCbTQyTkNPTWQ2Nm40bnNFZ2dTRkhQbDg?oc=5"
+          "name": "CNBC",
+          "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+          "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
         }
       ],
       "llm_rank": 9,
-      "outlets": 3,
-      "score": 0.417
+      "outlets": 4,
+      "score": 0.497
     },
     {
-      "rank": 9,
-      "category": "분쟁/안보",
-      "region": "중동",
-      "title": "헤즈볼라, 무너진 시리아 아사드 정권 무기로 전력 재건",
-      "short_title": "헤즈볼라 전력 재건",
-      "summary": "레바논의 무장정파 헤즈볼라가 시리아 바샤르 알아사드 정권의 붕괴 혼란을 틈타 버려진 무기 비축분을 대거 수탈해 전력을 재건하고 있는 것으로 드러났습니다. 취재에 따르면 헤즈볼라는 옛 정권 군인과 무기 거래상들을 포섭해 비밀리에 무기와 화학무기 전문가 등을 확보하고 있습니다.",
-      "why_it_matters": "시리아 권력 공백이 테러·무장 단체의 무기 공급망으로 변질되면서 중동 지역의 안보 불안이 다시 증폭되고 있습니다.",
+      "rank": 8,
+      "category": "기후/환경",
+      "region": "글로벌",
+      "title": "역대급 엘니뇨로 지구 기온 2도 상승 재돌파… 기상이변 속출",
+      "short_title": "엘니뇨로 기온 2도 상승",
+      "summary": "기록적인 슈퍼 엘니뇨의 여파로 전 세계 평균 기온이 산업화 이전 대비 2도 이상 높은 수준으로 다시 상승했습니다. 태평양 연안 국가들을 중심으로 극심한 홍수와 산사태, 심각한 가뭄 피해가 광범위하게 확산되고 있습니다.",
+      "why_it_matters": "파리협정의 기후 방어선이 무너지면서 전 세계가 식량 안보 위기와 자연재해의 일상화에 직면하고 있습니다.",
       "sources": [
         {
-          "name": "NYT",
-          "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-          "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html"
-        },
-        {
-          "name": "NYT",
-          "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
-          "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html"
-        },
-        {
-          "name": "The Times of Israel",
-          "title": "Hezbollah exploited Assad’s fall to loot arms, recruit chemical weapons experts – NYT",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYjhOcENwLVRERkRBY2xYY2V3QUdyMHE4SFZWeVkwNTM2RllRb3ROQ1pNVHZfY09DdnZ5dnlHYXZuZUNIUmVzTDlQYXBOZWg2MnUyclBqRC1UOXFHR2JkTEdNck53dHJhdG1SZzFqNGNXMnJTY2tDUUM4WWRTSHF5Sm02ZGEwWER2TWJvYlRxM3d5LV90bVE4a3JveElPSy0wbDIzNnFNTEpoRC1vSU5wbldR0gG3AUFVX3lxTE9jTW1HdzNWWVZCVnRuZm1vWHhPNEtQZFc0OXd4ZXNacUkxTGxnZnB1c1F1Skw4dG9HZkhvNGF4M0FmV2xaYjQ1WDhrZnRnS0FqRWtmYkRVNXBvdTROX1lYUC1STDMwam55cHJDWGJ6aEtsOXRyV2xlSzdiNVY5YW5zTjhqV3Z0bS1MM01YMkY0UFpqZHFWeWZSWElLbXduVUVBeElnRHVKZXFjUXJQNmpndVYyY0swaw?oc=5"
+          "name": "The Guardian",
+          "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+          "link": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
         }
       ],
       "llm_rank": 6,
@@ -313,59 +279,88 @@
       "score": 0.386
     },
     {
-      "rank": 10,
+      "rank": 9,
       "category": "경제/금융",
-      "region": "미국",
-      "title": "미국 국채 10년물 5% 돌파… 산타랠리 실종 속 긴축 경계",
-      "short_title": "미 10년물 금리 5% 돌파",
-      "summary": "미국 10년 만기 국채 수익률이 5.06%를 돌파하면서 연말 뉴욕 증시가 일제히 하락하고 산타랠리가 무산되었습니다. 투자자들은 연방준비제도의 12월 연방공개시장위원회(FOMC) 회의록 발표를 앞두고 고금리 장기화 우려에 촉각을 곤두세우고 있습니다.",
-      "why_it_matters": "글로벌 벤치마크 금리의 5% 재돌파는 전 세계 자산 시장과 기업 자금 조달 환경에 강한 긴축 압력을 가합니다.",
+      "region": "유럽",
+      "title": "구찌 모회사 케링 CEO, VIP 고객 비하 발언 유출로 주가 급락",
+      "short_title": "구찌 CEO 고객 비하 파문",
+      "summary": "구찌 모회사 케링의 루카 데 메오 CEO가 고액 결제 고객을 '젖소처럼 쥐어짜는 미치광이들'이라고 지칭한 내부 영상이 유출되어 거센 공분을 샀습니다. 파문이 커지자 데 메오 CEO는 공식 사과했으나 케링의 주가는 급락세를 보였습니다.",
+      "why_it_matters": "글로벌 명품 소비 둔화 속에서 최고경영자의 부적절한 언행이 핵심 고객층의 이탈과 기업 가치 하락을 부르고 있습니다.",
       "sources": [
         {
-          "name": "CNBC",
-          "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-          "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html"
+          "name": "BBC",
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Can Gucci boss stay on after ‘self-damaging’ comments about customers?",
+          "link": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+          "link": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+        },
+        {
+          "name": "NYT",
+          "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
+          "link": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html"
         },
         {
           "name": "CNBC",
-          "title": "10-year Treasury yield tops 5.06% as investors look ahead to Fed minutes",
-          "link": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html"
+          "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+          "link": "https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html"
         },
         {
-          "name": "MarketWatch",
-          "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYkdqWVZ1Z3dsaVZpREhZRDZWc1dJRjIyYWQyZ3FfZDQ0blA4TFdfM2dBWFZuTTNlNGlTZ1VLS3czQ1BQV2RDUkZEWkZKVWZieVFKcUtuVzV1RmJIQ0F5ZV9wbXNKdmdPSXZBNDJSWWppeXpKdUp4ZXk3SXlTNEZ1aVBlQ3R1OGtkNktHZW1xa3F6bzRRRkFMUXhSaFFRbFB3TnFwQ0hBQjRwMl80MkNoM3ltRko1cDl2TGc?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "title": "Equities end lower as AI worries, rising yields stir caution",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
+          "name": "ABC News - Breaking News, Latest News and Videos",
+          "title": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNM2FkczJFUXVSbjFSbVAtTEdzS3ExWFJZQ3pkRFdBSzBJZ0REWk1vbWNsRlRmME1yV2laVktmcEpUMlpqQjBpLVk0NzViOFBrMXgxS0FFRENxd09pOE5LRllMbTl6U2NmQVpidzBTQXJ3SlN5VVgwYUg2cmYyTkRXRldaR3AyOVVZbnpXbmdIb1ZnNGR6a1lXR3pzemh1bDFuaGRwcWZ0SzdDSFHSAbABQVVfeXFMTmtWVUpsQk9lQURFV3NyMTZCZGw0N0lXbTRJcWRnSjVlcXJxR0NCNXVWREVJdEk3d2FkM0FnalpSU2tLUjFEeHgwZlFZN2Y5N3FwYjFMLTFDb3FZSTR4R1M5RTJXLXVjeWZSb0VJaWZrcmlnbGRmbndiR1dhRUZqTWgwaTR0eFgtNjFNYm1VWlczTGRZN0ROU2ZIb1VZMGZ4eUdSMTF0SlJaRjkxQndEYUU?oc=5"
         }
       ],
-      "llm_rank": 11,
-      "outlets": 2,
-      "score": 0.251
+      "llm_rank": 12,
+      "outlets": 4,
+      "score": 0.369
+    },
+    {
+      "rank": 10,
+      "category": "분쟁/안보",
+      "region": "동아시아",
+      "title": "중국, 남중국해 분쟁 수역서 새 군용 활주로 완공 임박",
+      "short_title": "중국 남중국해 활주로",
+      "summary": "중국이 남중국해 베트남 인근 앤털로프 리프의 인공섬 군사기지에 2마일 길이의 활주로를 2027년 완공 목표로 건설 중입니다. 전문가들은 이번 활주로가 완공되면 중국이 전략 해상 요충지를 장악하고 주변국에 대한 군사적 압박을 크게 강화할 것으로 분석했습니다.",
+      "why_it_matters": "핵심 해상 교역로인 남중국해의 군사 기지화가 가속화되며 아시아-태평양 지역의 지정학적 긴장을 고조시키고 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "China nearing completion of new military runway in disputed South China Sea",
+          "link": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 1,
+      "score": 0.3
     }
   ],
   "digest": {
     "weekly": {
       "points": [
-        "미국·쿠바: 해군기지 공습 단행에 따른 단교 선언과 국제적 무력 충돌 우려",
-        "반도체 갈등: 미 AI 칩 수출 통제 자동 발효와 중국의 희토류 보복 경고 대립",
-        "우크라이나: 성탄 휴전 직후 키이우 공습 재개와 대규모 전쟁포로 맞교환",
-        "중동 정세: 이스라엘의 헤즈볼라 수뇌부 공습과 가자 누적 사망 7만5천 명 돌파"
+        "미·쿠바 갈등: 미군의 아바나 해군기지 공습으로 군사 긴장 및 국제사회 반발 고조",
+        "우크라 전쟁: 연말연시 임시 휴전과 대규모 포로 교환 속 상호 미사일 공습 지속",
+        "반도체·AI: 미 대중 수출통제 법안 논란 속 구글 제미나이 핵심 코드 도난",
+        "중동 분쟁: 후티의 사우디 기반시설 공습 및 이스라엘의 레바논 타격 확대"
       ],
       "days": 7
     },
     "monthly": {
       "points": [
-        "이스라엘: 네타냐후 총리 실각과 아이젠코트 연정 출범, 중동 전운 지속",
-        "AI 반도체: 엔비디아 대중 칩 밀수 파문과 미 의회의 수출 통제 법안 가결",
-        "우크라 전황: 지속된 공습 속 최대 규모 포로 교환과 우크라 신형 미사일 실전 배치",
-        "글로벌 경제: 미 연준의 금리 인상 단행과 트럼프 압박, 미 국채 5% 돌파 충격"
+        "이스라엘 정변: 네타냐후 실각 후 아이젠코트 연정 출범, 전면전 위기 지속",
+        "미 통화정책: 트럼프 인하 압박 뚫고 연준 금리 인상 단행, 긴축 우려 장기화",
+        "AI·반도체 규제: 엔비디아 대중 밀수 스캔들 비화와 미 의회 수출통제 입법",
+        "글로벌 안보: 우크라 대규모 포로 교환과 미군의 쿠바 폭격으로 신냉전 격화"
       ],
       "days": 30
     }
   },
-  "date": "2026-12-30"
+  "date": "2026-12-31"
 }
