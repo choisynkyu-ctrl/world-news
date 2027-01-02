@@ -1,0 +1,461 @@
+{
+  "headline_of_day": "새해 벽두 미·이스라엘의 대이란 전격 공습과 미국의 보호무역 강화로 전 세계 안보와 경제의 불확실성이 최고조에 달했습니다.",
+  "stories": [
+    {
+      "rank": 1,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "미국과 이스라엘, 이란 전격 공습…이란 보복 미사일 발사",
+      "short_title": "미·이스라엘 이란 공습",
+      "summary": "도널드 트럼프 미국 대통령이 공습 재개를 발표한 직후 미국과 이스라엘이 테헤란 등 이란 전역에 대규모 미사일과 드론 공격을 감행했습니다. 이에 맞서 이란도 이스라엘 텔아비브와 예루살렘을 향해 보복 미사일을 발사했으며 쿠웨이트와 요르단 등 인근 국가들도 영공 위협에 대응하고 있습니다.",
+      "why_it_matters": "중동 전면전 위기가 현실화되면서 국제 유가 급등과 글로벌 공급망 차질로 전 세계 경제에 심각한 충격을 줄 수 있습니다.",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Middle East crisis live: Trump says US conducted major strikes on Iran",
+          "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+        },
+        {
+          "name": "The Guardian",
+          "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+          "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
+        },
+        {
+          "name": "NYT",
+          "title": "Kuwait says it is intercepting missile attacks from Iran.",
+          "link": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/kuwait-says-it-is-intercepting-missile-attacks-from-iran"
+        },
+        {
+          "name": "NYT",
+          "title": "Eisenkot to Israelis: Prepare for ‘Challenging Days’ of War With Iran",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-eisenkot-warning.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Explosions reported in Tel Aviv and Jerusalem",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+          "link": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Trump says US and Israel have resumed strikes on Iran",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+          "link": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "The U.S. and Israel have launched new strikes against Iran",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump says the U.S. has launched airstrikes against Iran",
+          "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        },
+        {
+          "name": "PBS",
+          "title": "Live updates: U.S., Israel launch new strikes against Iran",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSWg1UV9yN1dtSzlRbmFqZDRETUhGUklRSHNjOU4tMnZmQnkyN1FBcDZRSHAxNTlqemZzaF9aMFk2c2RQbnpSR2R0a2JSZ3o1LTR4NGEzdjYyaURfdEJGUmdaU1puSEU2SjBXeVVUajRUdkJISGY3blpNWkJETGo0enNQT21sbGZWQnFKNFctWXoxWXRq?oc=5"
+        }
+      ],
+      "llm_rank": 1,
+      "outlets": 6,
+      "score": 1.0
+    },
+    {
+      "rank": 2,
+      "category": "분쟁/안보",
+      "region": "글로벌",
+      "title": "미국, 쿠바 군사시설 폭격 여파…드론 위협 및 중·러 연계 의혹",
+      "short_title": "미국의 쿠바 공습 파장",
+      "summary": "미국의 아바나 해군 조선소 타격 이후 트럼프 대통령은 쿠바 드론이 미국 본토를 타격할 수 있다고 주장하며 대쿠바 제재법 집행을 지시했습니다. 반면 쿠바 당국은 폭격당한 기지의 드론이 순수 방어용이었다고 반박하는 가운데 미국 정보당국은 쿠바의 드론 프로그램에 중국과 러시아가 연루됐다고 지목했습니다.",
+      "why_it_matters": "미국과 쿠바의 군사적 충돌이 카리브해 안보 지형을 뒤흔들고 미·중 간 대립 구도를 중남미로 확대하고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Inside Havana shipyard targeted by US strikes",
+          "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+          "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "'The toughest year for Cubans' - BBC reports from Havana",
+          "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Raúl Castro expresses confidence that Cubans can ‘overcome all obstacles’",
+          "link": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+          "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
+        },
+        {
+          "name": "NYT",
+          "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+          "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Did Iran supply Cuba with drones? What we know about US claims",
+          "link": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Cuba relying on China to develop drones, US intel assessment claims",
+          "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
+        },
+        {
+          "name": "CNBC",
+          "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+          "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump officials say China, possibly Russia are helping Cuba with drones",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeUZ5Z0Z6X0xfaWI1RnY0cjRSQU1ndGZLeS1jNk00cjJZQ0ZRQ3k1OTR1RkZ1LWlnXzZLRTFJNG9PU0VGMmY1NW1rWmRnMEdaU2pib0VDZEs2bzBQQXlFT3FyN2hsNjZRa2Q1UE9zMDVJaHRTLWdFQ3ZNM0hqS1lwR01uYVJhOWhPME90SlAyT1BFaFU1ZkdORTBQTkpwZ25WUkxKRmdsUzlmSmxFangxaGZPVmlPbkM4bEJ5Unl3?oc=5"
+        },
+        {
+          "name": "AP",
+          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZktGYUM1bVZ4R21jZFRqSUVtUG5oeXVUei1lNUZLbVBKRTJYYmpvWVZ0Mk12eGNoWDYzbVBKQWwtNktrRnVNSURQQTlTX0RjOWxzODJxV3JEQ1gyMkExTjlTZ012NHNRMUY3d1FyN3NVVVR4M2k3MTFYLTU2aGlvNElTMi1RN1o3dFBRdw?oc=5"
+        },
+        {
+          "name": "The Hill",
+          "title": "Cuban drones could reach Mar-a-Lago, Trump says",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYTMxdFVxdzYxM3dHZ0RISF9rXzczaTJEZUMwWUR3aTRwTWprNEptb2FaTjNfMklwZEp3S2hEZi1vM1QzTWRmeWNOd3JaQWgzQk5IY3NfalVGMWtuV3R4dGtXNnFaN2otcmNQX0tENTBRZk5kQVduV0IwaTZrNnMxZkhCT1dSRXJXXzRFLXV3OGR0UmVaN2lCYzlBRWg0eE830gGmAUFVX3lxTE5zbGVHRExZSUNINVc1OXBzSjFFR2JKMFp1YzllUkgwYTZUQTJwcWY3SFhacHRBbmMzdTZOOHViLU5qcVJVVFRkVkZCX2tQOFgwaEhfODdnOFJqM0JSdTM4ZEFrQXRUdmk1UzltVHRDNW1zUGJfWmNOck11RWJ6aXo3ak1kbmlWcXVlSDhoV3BYT2JiZFJzbTRpRDRjSVEybzQ2TkhTT1E?oc=5"
+        }
+      ],
+      "llm_rank": 3,
+      "outlets": 7,
+      "score": 0.914
+    },
+    {
+      "rank": 3,
+      "category": "사회",
+      "region": "동아시아",
+      "title": "인도령 카슈미르 마을 덮친 대형 눈사태…최소 72명 사망",
+      "short_title": "카슈미르 눈사태 참사",
+      "summary": "인도령 카슈미르 히말라야 산간 오지 마을에서 대규모 눈사태가 발생해 군드 굴 셰이크 마을 등이 매몰되면서 최소 72명이 사망했습니다. 통신 두절과 폭설, 영하의 혹한으로 구조 작업이 지연되는 가운데 주민들은 사전 방벽 설치 요청이 묵살됐다며 분통을 터뜨리고 있습니다.",
+      "why_it_matters": "기후 이상으로 인한 산악 재해 위험과 취약 지역에 대한 인프라 대비 부실이 대규모 인명 피해로 이어졌습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Deep snow hampers rescue efforts in avalanche-hit Kashmir region",
+          "link": "https://www.theguardian.com/world/2027/jan/01/rescue-efforts-avalanche-gund-gul-sheikh-kashmir"
+        },
+        {
+          "name": "NYT",
+          "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+          "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
+          "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
+        },
+        {
+          "name": "NPR",
+          "title": "Avalanches kill dozens in the Indian Himalayas",
+          "link": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
+        },
+        {
+          "name": "France 24",
+          "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYkxnUV9HWnFNNkxTUHpncndUcWFiSjQtaTNKNzRscTd5QmE0TzZXVG1nREdkUW9GQWpiZkdMVXBqUHJjay1lWUVDbUZ1dGFuRDRyUUtPcFZKT0ZmSHJLN1ZzQzQzUkl5ZmhodEtKSF80M2ZrLWpIVXMxQ3owMHpTWEFlcGR3UlZzLVhWTlhGbDIyemNlN2NRd0kzRzV2QWhRQmxnYzVoUE4zTmhwV3RIczRCMzUzYUhzWk81MkRpSndyNnBwVkM5UnAybmw1YU1B?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5"
+        }
+      ],
+      "llm_rank": 5,
+      "outlets": 6,
+      "score": 0.829
+    },
+    {
+      "rank": 4,
+      "category": "경제/금융",
+      "region": "미국",
+      "title": "트럼프, 캐나다산 자동차 관세 35%로 인상…무역전쟁 재점화",
+      "short_title": "대캐나다 자동차 관세 인상",
+      "summary": "백악관은 캐나다산 승용차 및 자동차 부품에 대한 관세를 기존 25%에서 35%로 전격 인상한다고 발표했습니다. 미국 정부는 국가 안보 저해를 명분으로 내세웠으며, 캐나다 정부와 업계는 물러서지 않고 강력히 맞대응할 방침을 밝혀 북미 자동차 공급망의 큰 혼란이 우려됩니다.",
+      "why_it_matters": "세계 2위 규모인 북미 자동차 공급망이 흔들리면서 글로벌 완성차 및 부품 업계 전반에 연쇄적인 타격이 예상됩니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+          "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+          "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+        },
+        {
+          "name": "NYT",
+          "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+          "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+          "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html"
+        },
+        {
+          "name": "NYT",
+          "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+          "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "Trump hikes Canada auto tariffs to 35%",
+          "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
+        }
+      ],
+      "llm_rank": 2,
+      "outlets": 4,
+      "score": 0.797
+    },
+    {
+      "rank": 5,
+      "category": "분쟁/안보",
+      "region": "유럽",
+      "title": "러시아·우크라이나 신년 휴전 돌입…포로 교환 속 상호 위반 공방",
+      "short_title": "러·우 신년 휴전과 충돌",
+      "summary": "러시아와 우크라이나가 48시간의 신년 휴전에 합의하고 대규모 포로 교환을 진행했습니다. 그러나 양측 모두 전선에서 수천 건의 정전 위반이 있었다고 주장하고 있으며, 우크라이나 측은 휴전 첫날에도 공격으로 사망자가 발생했다고 밝혔습니다.",
+      "why_it_matters": "임시 정전조차 온전히 지켜지지 않으면서 전쟁 장기화에 따른 종전 협상의 험난한 경로를 보여줍니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "As war drags on, what are Russians' hopes and fears for 2027?",
+          "link": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+          "link": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends",
+          "link": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+          "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+        },
+        {
+          "name": "AP",
+          "title": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5"
+        }
+      ],
+      "llm_rank": 4,
+      "outlets": 4,
+      "score": 0.711
+    },
+    {
+      "rank": 6,
+      "category": "분쟁/안보",
+      "region": "중동",
+      "title": "이스라엘군, 가자지구 공습 지속…새해 첫날 최소 20명 사망",
+      "short_title": "가자지구 연쇄 공습",
+      "summary": "하마스 축출을 공언한 가디 아이젠코트 신임 총리 정부 출범 이후 이스라엘군의 가자지구 공격이 계속되며 최소 18~20명의 팔레스타인인이 숨졌습니다. 희생자 중에는 가자시티의 일가족 7명이 포함되었으며, 서안지구에서도 정착민과 군인 간 충돌이 발생했습니다.",
+      "why_it_matters": "이스라엘 새 내각의 강경 기조로 가자지구 내 인도주의 위기와 유혈 분규가 멈추지 않고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+          "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Israeli strikes in Gaza kill at least 20 Palestinians",
+          "link": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
+        },
+        {
+          "name": "NYT",
+          "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
+          "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html"
+        },
+        {
+          "name": "AP",
+          "title": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5"
+        },
+        {
+          "name": "The Jerusalem Post",
+          "title": "Five Hamas, Palestinian Islamic Jihad terrorists killed in New Year's Day strikes",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LejhFQW41OXQ2SVVNRlhORlZFU3ltWFBNVlpaOWtNZ0d3bXBjeHkyWks1OVBxZmM4eWJNeGxUZDh4bjQyTEVjS05SdmVpdGtJUlZZVUgtdUdLSncwVFNBeTFqRUZQaG9jdkJiSGNn?oc=5"
+        }
+      ],
+      "llm_rank": 6,
+      "outlets": 4,
+      "score": 0.626
+    },
+    {
+      "rank": 7,
+      "category": "기후/환경",
+      "region": "미국",
+      "title": "기습 겨울 폭풍 덮친 캘리포니아…로즈볼 등 100여년 만에 연기",
+      "short_title": "캘리포니아 겨울 폭풍",
+      "summary": "새해 첫날 강력한 겨울 폭풍이 미국 남부 캘리포니아를 덮쳐 돌발 홍수와 토네이도, 진흙사태가 잇따랐습니다. 이로 인해 100년이 넘는 역사를 지닌 '로즈볼' 경기와 '로즈 퍼레이드'가 사상 최초로 전격 연기되고 주민 대피령이 내려졌습니다.",
+      "why_it_matters": "기후변화로 인한 이례적 기상 이변이 미국 핵심 경제 지역의 주요 기반 시설과 행사를 마비시키고 있습니다.",
+      "sources": [
+        {
+          "name": "BBC",
+          "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+          "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "California hit by flash floods on New Year’s Day",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "New year storm hits California",
+          "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
+        },
+        {
+          "name": "AP",
+          "title": "New Year’s storm batters California with flash floods, tornadoes and a mountain blizzard",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS0VzMExIZy1xSVh5Y0t5UWJaaVFFSTY4M2VYempBMUZCZFpoSXN3Qk5HbERhRWdZWHJYeEMwS19mNGlXZmJUSHptZHlZMFpGa3IyNU1DV3ptQm9nam5naVczUlFGSmNKUmhQMkE1TTQzdlQ0RFBmNEhNY3pMcWNHYnBLbTV6QkVCNTlYQ3dvNG9fNXZkbHJZ?oc=5"
+        }
+      ],
+      "llm_rank": 9,
+      "outlets": 3,
+      "score": 0.417
+    },
+    {
+      "rank": 8,
+      "category": "경제/금융",
+      "region": "글로벌",
+      "title": "트럼프의 중국산 차 15년 금지법에 중국 맞대응 예고",
+      "short_title": "미·중 자동차 무역 갈등",
+      "summary": "트럼프 미국 대통령이 중국산 자동차 수입을 최소 15년간 전면 금지하는 법안에 서명하자 중국 정부가 강력한 보복 조치를 경고했습니다. 중국 전기차 기업들은 글로벌 시장 확장을 추진하고 있으나 서방의 무역 장벽 강화로 성장세 둔화에 직면하고 있습니다.",
+      "why_it_matters": "미국의 전방위적인 대중 무역 규제에 맞서 중국의 맞대응이 본격화되면 글로벌 모빌리티 산업 재편이 가속화됩니다.",
+      "sources": [
+        {
+          "name": "CNBC",
+          "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+          "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html"
+        },
+        {
+          "name": "The Hill",
+          "title": "China threatens countermeasures after Trump signs car import ban",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQmlrX19wZlZhaC1KQWttRkF0X2pPcm1DdVV2cnF1UnVsVU5vWXdUMkRwU0hrYUxyWjJuSXNvWE9xZm1SbzdBNEwzWTRUVllVTkpmSHNueTdWdGllSEgwQXNnenloWGc2Y0tvaVpFWjMxRUZGRDkwdWJYNVNpR0IzNnhB0gGHAUFVX3lxTE0tQ0Y5dXZILU9CUzVFUHVWcEoxQWY5aGc2NW92SksyYjROTHZVS0FGNnBkN3FkZ19KTFBhQlR5RzhKTkgwM2VhbVdncHYzb2dyNmg0aUxZUERSMkFxYUxYaG1DYTliSUJwVWdYcWE1QldtZ1NhZEpTNEZzMmFPWnRMaUpGV2t3cw?oc=5"
+        }
+      ],
+      "llm_rank": 7,
+      "outlets": 1,
+      "score": 0.343
+    },
+    {
+      "rank": 9,
+      "category": "경제/금융",
+      "region": "유럽",
+      "title": "EU, 러시아산 LNG 전면 수입 금지…에너지 탈동조화 가속",
+      "short_title": "EU 러시아 LNG 금지",
+      "summary": "유럽연합이 러시아산 액화천연가스(LNG) 수입 금지 조치를 발효하며 러시아와의 오랜 에너지 계약 관계를 완전히 단절했습니다. 유럽은 대체 공급망과 우크라이나 저장 시설 등을 활용할 계획이지만 천연가스 시장 재편에 따른 단기적 비용 부담을 떠안게 되었습니다.",
+      "why_it_matters": "유럽의 대러시아 에너지 결별이 확정되면서 글로벌 LNG 운송 항로와 천연가스 가격 체계에 큰 변화를 유발합니다.",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "title": "EU's Russian LNG ban marks a historic break with Moscow",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOU05URGpBNnY4UnJKTnAxc2pGdzlscEc5d3l2dEh3ZHNWaW0xdzVYOVpDVHhTNVZTT2hYcko4b1l3R3VBdUJIcVFReV9aS3VfTXM0TngxSVRDT19wQUZBTmNZdXBvMmlnalZqdHR2N1lDa1RXQnlIRHpYSTYzZ0NZSEVNUEdidXJyVEc0YzlmdFRzOTE4RkdzNHNNczVSM2FmNW1hRE9qamRzTFBVTV9tcDVNczhyWWU2YXU3UFA3MA?oc=5"
+        }
+      ],
+      "llm_rank": 8,
+      "outlets": 0,
+      "score": 0.3
+    },
+    {
+      "rank": 10,
+      "category": "보건",
+      "region": "유럽",
+      "title": "영국 '금연 세대' 법안 발효…2009년생부터 담배 구매 영구 금지",
+      "short_title": "영국 평생 금연법 발효",
+      "summary": "영국에서 2009년 1월 1일 이후 출생한 사람은 평생 합법적으로 담배를 구매할 수 없도록 규정한 획기적인 법안이 정식 시행되었습니다. 다음 세대의 흡연 진입을 원천 차단하겠다는 취지로, 세계 보건 및 공중위생 정책의 중대한 이정표로 평가받습니다.",
+      "why_it_matters": "세대 기반 담배 판매 금지가 법제화됨에 따라 전 세계 각국의 청소년 흡연 규제 정책에 강력한 선례가 될 것입니다.",
+      "sources": [
+        {
+          "name": "NYT",
+          "title": "What to Know About the UK’s New Smoking Ban, And Who It Affects",
+          "link": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html"
+        },
+        {
+          "name": "PBS",
+          "title": "Britain enacts groundbreaking law to create a smoke-free generation",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5"
+        }
+      ],
+      "llm_rank": 10,
+      "outlets": 2,
+      "score": 0.294
+    }
+  ],
+  "digest": {
+    "weekly": {
+      "points": [
+        "중동 분쟁: 미·이스라엘의 이란 전격 공습과 보복 타격으로 확전 위기 고조",
+        "미국-쿠바: 미군의 아바나 해군기지 공습과 단교 조치로 카리브해 긴장 격화",
+        "통상 통제: 트럼프의 캐나다산 자동차 35% 관세와 중국차 판매 금지 서명",
+        "우크라이나: 연말연시 임시 휴전과 포로 교환 속 러시아의 키이우 맹폭 지속"
+      ],
+      "days": 7
+    },
+    "monthly": {
+      "points": [
+        "이스라엘 정변: 네타냐후 극우 정권 퇴진과 아이젠코트 신임 총리 취임",
+        "AI 반도체 규제: 엔비디아 칩 대중 유출 파문과 미 의회의 수출 통제 법안 통과",
+        "걸프만 위기: 호르무즈 해협 유조선 연쇄 피격 및 미·이스라엘의 이란 타격",
+        "우크라이나 전황: 개전 후 최대 규모 포로 교환과 연말 임시 휴전 추진"
+      ],
+      "days": 30
+    }
+  },
+  "date": "2027-01-02"
+}
