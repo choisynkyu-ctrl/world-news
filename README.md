@@ -41,10 +41,12 @@ powershell -ExecutionPolicy Bypass -File scripts\setup_secrets.ps1
 4. 플랫폼 → Web 사이트 도메인 `https://<GitHub아이디>.github.io`
 
 ## 수동 실행 · 수정
-- 지금 바로 실행: 저장소 **Actions → Daily World News → Run workflow**
+- 지금 바로 실행: 저장소 **Actions → Daily World News → Run workflow**. 오늘 대시보드·카톡이 이미 있으면 건너뛰므로, 다시 만들고 보내려면 **force**를 체크하세요
 - 소스 변경: `src/config.py`의 `FEEDS`
 - 선정 기준·문체: `src/curate.py`의 `PROMPT`
 - 보도량 반영 비중: `src/config.py`의 `COVERAGE_WEIGHT`(기본 0.4), `COVERAGE_CAP`(6곳이면 만점), `CANDIDATE_ISSUES`(Gemini 1차 후보 15개)
 - 모델: `src/config.py`의 `MODELS` (앞에서부터 시도)
-- 도착 시각: 06:45 시작 예약. GitHub 스케줄은 수십 분 늦어질 수 있어 보통 7시 전후 도착
+- 도착 시각: 06:17 시작 예약, 같은 작업을 07:07·08:07에도 예약. GitHub 스케줄은 수십 분~몇 시간 늦어질 수 있어, 먼저 시작된 실행이 오늘 것을 만들면 나머지는 건너뜁니다 (대시보드는 `docs/data/오늘.json`, 카톡은 저장소 변수 `KAKAO_SENT_DATE`로 판단)
+- Gemini 시간 한도: 혼잡하면 기다렸다 다시 시도하되, 전체 30분(`GEMINI_BUDGET_MIN`)을 넘기면 실패 처리합니다. 하루 사용 한도가 소진된 모델(429 PerDay)과 없는 모델(404)은 바로 건너뜁니다
+- 묶음 발송(`COMBINED_BRIEF=true`) 중에는 이 저장소가 카톡을 보내지 않고, 카카오 토큰이 만료(2개월)되지 않도록 하루 한 번 토큰만 갱신합니다
 - 카톡 재시도: 카카오 서버에 연결이 안 되면 같은 서버에서 3번 더, 그래도 안 되면 새 GitHub 서버에서 최대 2번 더 보냅니다 (`src/kakao.py`의 `RETRY_WAITS`, 워크플로의 `kakao-retry-*`). 모두 실패한 날만 Actions 실행이 실패로 표시됩니다
